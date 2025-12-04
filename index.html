@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Expectancy by Country of Birth</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            background: #fafafa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .controls {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .control-group {
+            margin-bottom: 20px;
+        }
+
+        .control-group:last-child {
+            margin-bottom: 0;
+        }
+
+        label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: #444;
+        }
+
+        select {
+            width: 100%;
+            padding: 12px 16px;
+            font-size: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            background: white;
+            cursor: pointer;
+            transition: border-color 0.2s;
+        }
+
+        select:hover, select:focus {
+            border-color: #2196F3;
+            outline: none;
+        }
+
+        .result-card {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            padding: 30px;
+            color: white;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .result-country {
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .result-expectancy {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 4px;
+        }
+
+        .result-label {
+            font-size: 0.95rem;
+            opacity: 0.9;
+        }
+
+        .result-rank {
+            margin-top: 16px;
+            font-size: 1.1rem;
+            opacity: 0.95;
+        }
+
+        .comparison-section {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+        }
+
+        .comparison-section h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .stat-box {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 8px;
+        }
+
+        .stat-value {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #333;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 4px;
+        }
+
+        .stat-box.higher .stat-value {
+            color: #4CAF50;
+        }
+
+        .stat-box.lower .stat-value {
+            color: #f44336;
+        }
+
+        #chart {
+            width: 100%;
+            overflow: visible;
+        }
+
+        .bar {
+            transition: opacity 0.2s;
+        }
+
+        .bar:hover {
+            opacity: 0.8;
+        }
+
+        .bar.selected {
+            stroke: #333;
+            stroke-width: 2px;
+        }
+
+        .bar.higher {
+            fill: #4CAF50;
+        }
+
+        .bar.lower {
+            fill: #f44336;
+        }
+
+        .bar.same {
+            fill: #2196F3;
+        }
+
+        .bar.neutral {
+            fill: #bdbdbd;
+        }
+
+        .axis text {
+            font-size: 11px;
+            fill: #666;
+        }
+
+        .axis path,
+        .axis line {
+            stroke: #e0e0e0;
+        }
+
+        .tooltip {
+            position: absolute;
+            background: rgba(0,0,0,0.85);
+            color: white;
+            padding: 10px 14px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            pointer-events: none;
+            z-index: 100;
+            max-width: 250px;
+        }
+
+        .tooltip-country {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .tooltip-value {
+            opacity: 0.9;
+        }
+
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .legend-color {
+            width: 16px;
+            height: 16px;
+            border-radius: 3px;
+        }
+
+        .countries-list {
+            margin-top: 30px;
+        }
+
+        .countries-list h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .list-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+        }
+
+        .country-list {
+            background: #f8f9fa;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .country-list h4 {
+            font-size: 0.95rem;
+            font-weight: 600;
+            margin-bottom: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .country-list.higher h4 {
+            color: #4CAF50;
+        }
+
+        .country-list.lower h4 {
+            color: #f44336;
+        }
+
+        .country-item {
+            display: flex;
+            justify-content: space-between;
+            padding: 8px 0;
+            border-bottom: 1px solid #eee;
+            font-size: 0.9rem;
+        }
+
+        .country-item:last-child {
+            border-bottom: none;
+        }
+
+        .country-name {
+            color: #333;
+        }
+
+        .country-expectancy {
+            font-weight: 500;
+            color: #666;
+        }
+
+        .show-more {
+            display: block;
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            background: none;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.85rem;
+            color: #666;
+            transition: all 0.2s;
+        }
+
+        .show-more:hover {
+            background: #f0f0f0;
+            border-color: #ccc;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #999;
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: #666;
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.6rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .list-container {
+                grid-template-columns: 1fr;
+            }
+
+            .result-expectancy {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Life Expectancy by Country of Birth</h1>
+            <p class="subtitle">Select your country of birth to see how life expectancy compares around the world</p>
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="country-select">Select your country of birth</label>
+                <select id="country-select">
+                    <option value="">Choose a country...</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="result-card" id="result-card" style="display: none;">
+            <div class="result-country" id="result-country"></div>
+            <div class="result-expectancy" id="result-expectancy"></div>
+            <div class="result-label">years life expectancy</div>
+            <div class="result-rank" id="result-rank"></div>
+        </div>
+
+        <div class="comparison-section" id="comparison-section" style="display: none;">
+            <h2>How does your country compare?</h2>
+
+            <div class="stats-grid">
+                <div class="stat-box higher">
+                    <div class="stat-value" id="higher-count">0</div>
+                    <div class="stat-label">Countries with higher life expectancy</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-value" id="percentile">0%</div>
+                    <div class="stat-label">Your percentile rank</div>
+                </div>
+                <div class="stat-box lower">
+                    <div class="stat-value" id="lower-count">0</div>
+                    <div class="stat-label">Countries with lower life expectancy</div>
+                </div>
+            </div>
+
+            <svg id="chart"></svg>
+
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #4CAF50;"></div>
+                    <span>Higher life expectancy</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #2196F3;"></div>
+                    <span>Your country</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #f44336;"></div>
+                    <span>Lower life expectancy</span>
+                </div>
+            </div>
+
+            <div class="countries-list">
+                <h3>Countries by life expectancy</h3>
+                <div class="list-container">
+                    <div class="country-list higher">
+                        <h4>Higher than <span id="selected-country-name"></span></h4>
+                        <div id="higher-list"></div>
+                        <button class="show-more" id="show-more-higher" style="display: none;">Show more</button>
+                    </div>
+                    <div class="country-list lower">
+                        <h4>Lower than <span id="selected-country-name-2"></span></h4>
+                        <div id="lower-list"></div>
+                        <button class="show-more" id="show-more-lower" style="display: none;">Show more</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <p>Data from World Bank and WHO estimates (2022-2023)</p>
+            <p>Inspired by <a href="https://flowingdata.com" target="_blank">FlowingData</a></p>
+        </footer>
+    </div>
+
+    <div class="tooltip" id="tooltip" style="display: none;"></div>
+
+    <script>
+        // Life expectancy data by country (World Bank/WHO 2022-2023 estimates)
+        const lifeExpectancyData = [
+            { country: "Monaco", expectancy: 89.4, region: "Europe" },
+            { country: "Hong Kong", expectancy: 85.5, region: "Asia" },
+            { country: "Macao", expectancy: 85.4, region: "Asia" },
+            { country: "Japan", expectancy: 84.8, region: "Asia" },
+            { country: "Liechtenstein", expectancy: 84.4, region: "Europe" },
+            { country: "Switzerland", expectancy: 84.0, region: "Europe" },
+            { country: "Singapore", expectancy: 83.9, region: "Asia" },
+            { country: "Italy", expectancy: 83.8, region: "Europe" },
+            { country: "Spain", expectancy: 83.6, region: "Europe" },
+            { country: "Australia", expectancy: 83.5, region: "Oceania" },
+            { country: "Iceland", expectancy: 83.3, region: "Europe" },
+            { country: "Israel", expectancy: 83.2, region: "Asia" },
+            { country: "South Korea", expectancy: 83.2, region: "Asia" },
+            { country: "Sweden", expectancy: 83.1, region: "Europe" },
+            { country: "France", expectancy: 82.9, region: "Europe" },
+            { country: "Malta", expectancy: 82.8, region: "Europe" },
+            { country: "Norway", expectancy: 82.8, region: "Europe" },
+            { country: "Luxembourg", expectancy: 82.7, region: "Europe" },
+            { country: "Netherlands", expectancy: 82.4, region: "Europe" },
+            { country: "New Zealand", expectancy: 82.4, region: "Oceania" },
+            { country: "Austria", expectancy: 82.3, region: "Europe" },
+            { country: "Ireland", expectancy: 82.3, region: "Europe" },
+            { country: "Finland", expectancy: 82.0, region: "Europe" },
+            { country: "Canada", expectancy: 81.9, region: "North America" },
+            { country: "Belgium", expectancy: 81.8, region: "Europe" },
+            { country: "Portugal", expectancy: 81.8, region: "Europe" },
+            { country: "Greece", expectancy: 81.4, region: "Europe" },
+            { country: "Germany", expectancy: 81.3, region: "Europe" },
+            { country: "United Kingdom", expectancy: 81.2, region: "Europe" },
+            { country: "Slovenia", expectancy: 81.0, region: "Europe" },
+            { country: "Cyprus", expectancy: 80.9, region: "Europe" },
+            { country: "Denmark", expectancy: 80.9, region: "Europe" },
+            { country: "Costa Rica", expectancy: 80.7, region: "Central America" },
+            { country: "Chile", expectancy: 80.2, region: "South America" },
+            { country: "Taiwan", expectancy: 80.1, region: "Asia" },
+            { country: "Czech Republic", expectancy: 79.4, region: "Europe" },
+            { country: "United States", expectancy: 79.1, region: "North America" },
+            { country: "Cuba", expectancy: 79.0, region: "Caribbean" },
+            { country: "Croatia", expectancy: 78.9, region: "Europe" },
+            { country: "Estonia", expectancy: 78.6, region: "Europe" },
+            { country: "Poland", expectancy: 78.0, region: "Europe" },
+            { country: "Panama", expectancy: 77.9, region: "Central America" },
+            { country: "Albania", expectancy: 77.8, region: "Europe" },
+            { country: "Uruguay", expectancy: 77.6, region: "South America" },
+            { country: "Maldives", expectancy: 77.5, region: "Asia" },
+            { country: "Turkey", expectancy: 77.4, region: "Asia" },
+            { country: "Slovakia", expectancy: 77.3, region: "Europe" },
+            { country: "Argentina", expectancy: 77.2, region: "South America" },
+            { country: "Qatar", expectancy: 77.1, region: "Asia" },
+            { country: "Ecuador", expectancy: 77.0, region: "South America" },
+            { country: "China", expectancy: 77.0, region: "Asia" },
+            { country: "Thailand", expectancy: 76.9, region: "Asia" },
+            { country: "United Arab Emirates", expectancy: 76.8, region: "Asia" },
+            { country: "Lithuania", expectancy: 76.7, region: "Europe" },
+            { country: "Bosnia and Herzegovina", expectancy: 76.5, region: "Europe" },
+            { country: "Sri Lanka", expectancy: 76.4, region: "Asia" },
+            { country: "Hungary", expectancy: 76.4, region: "Europe" },
+            { country: "Vietnam", expectancy: 76.3, region: "Asia" },
+            { country: "Peru", expectancy: 76.2, region: "South America" },
+            { country: "Colombia", expectancy: 76.1, region: "South America" },
+            { country: "Malaysia", expectancy: 76.0, region: "Asia" },
+            { country: "Montenegro", expectancy: 76.0, region: "Europe" },
+            { country: "Serbia", expectancy: 75.9, region: "Europe" },
+            { country: "Morocco", expectancy: 75.8, region: "Africa" },
+            { country: "Tunisia", expectancy: 75.7, region: "Africa" },
+            { country: "Mexico", expectancy: 75.4, region: "North America" },
+            { country: "Saudi Arabia", expectancy: 75.3, region: "Asia" },
+            { country: "Brazil", expectancy: 75.3, region: "South America" },
+            { country: "Bahrain", expectancy: 75.2, region: "Asia" },
+            { country: "Romania", expectancy: 75.0, region: "Europe" },
+            { country: "Iran", expectancy: 74.9, region: "Asia" },
+            { country: "Armenia", expectancy: 74.8, region: "Asia" },
+            { country: "Jordan", expectancy: 74.7, region: "Asia" },
+            { country: "Latvia", expectancy: 74.5, region: "Europe" },
+            { country: "Bulgaria", expectancy: 74.3, region: "Europe" },
+            { country: "Nicaragua", expectancy: 74.2, region: "Central America" },
+            { country: "Algeria", expectancy: 74.1, region: "Africa" },
+            { country: "Jamaica", expectancy: 74.0, region: "Caribbean" },
+            { country: "North Macedonia", expectancy: 73.9, region: "Europe" },
+            { country: "Dominican Republic", expectancy: 73.7, region: "Caribbean" },
+            { country: "Paraguay", expectancy: 73.6, region: "South America" },
+            { country: "Georgia", expectancy: 73.5, region: "Asia" },
+            { country: "Egypt", expectancy: 73.3, region: "Africa" },
+            { country: "Bangladesh", expectancy: 73.2, region: "Asia" },
+            { country: "El Salvador", expectancy: 73.1, region: "Central America" },
+            { country: "Honduras", expectancy: 72.9, region: "Central America" },
+            { country: "Venezuela", expectancy: 72.8, region: "South America" },
+            { country: "Uzbekistan", expectancy: 72.7, region: "Asia" },
+            { country: "Azerbaijan", expectancy: 72.6, region: "Asia" },
+            { country: "Guatemala", expectancy: 72.4, region: "Central America" },
+            { country: "Belarus", expectancy: 72.3, region: "Europe" },
+            { country: "Nepal", expectancy: 72.1, region: "Asia" },
+            { country: "Indonesia", expectancy: 71.9, region: "Asia" },
+            { country: "Philippines", expectancy: 71.7, region: "Asia" },
+            { country: "Tajikistan", expectancy: 71.5, region: "Asia" },
+            { country: "Kyrgyzstan", expectancy: 71.3, region: "Asia" },
+            { country: "Bolivia", expectancy: 71.1, region: "South America" },
+            { country: "Moldova", expectancy: 70.9, region: "Europe" },
+            { country: "Ukraine", expectancy: 70.8, region: "Europe" },
+            { country: "India", expectancy: 70.6, region: "Asia" },
+            { country: "Kazakhstan", expectancy: 70.4, region: "Asia" },
+            { country: "Russia", expectancy: 70.1, region: "Europe" },
+            { country: "North Korea", expectancy: 69.9, region: "Asia" },
+            { country: "Turkmenistan", expectancy: 69.5, region: "Asia" },
+            { country: "Mongolia", expectancy: 69.3, region: "Asia" },
+            { country: "Cambodia", expectancy: 68.9, region: "Asia" },
+            { country: "Myanmar", expectancy: 68.7, region: "Asia" },
+            { country: "Senegal", expectancy: 68.5, region: "Africa" },
+            { country: "Iraq", expectancy: 68.3, region: "Asia" },
+            { country: "Ghana", expectancy: 68.1, region: "Africa" },
+            { country: "Kenya", expectancy: 67.8, region: "Africa" },
+            { country: "Rwanda", expectancy: 67.5, region: "Africa" },
+            { country: "Pakistan", expectancy: 67.3, region: "Asia" },
+            { country: "Laos", expectancy: 66.9, region: "Asia" },
+            { country: "Ethiopia", expectancy: 66.7, region: "Africa" },
+            { country: "Madagascar", expectancy: 66.4, region: "Africa" },
+            { country: "Tanzania", expectancy: 66.2, region: "Africa" },
+            { country: "Yemen", expectancy: 65.9, region: "Asia" },
+            { country: "Togo", expectancy: 65.6, region: "Africa" },
+            { country: "Uganda", expectancy: 65.3, region: "Africa" },
+            { country: "Burkina Faso", expectancy: 65.0, region: "Africa" },
+            { country: "Benin", expectancy: 64.7, region: "Africa" },
+            { country: "Mauritania", expectancy: 64.4, region: "Africa" },
+            { country: "Sudan", expectancy: 64.1, region: "Africa" },
+            { country: "Afghanistan", expectancy: 63.8, region: "Asia" },
+            { country: "Gambia", expectancy: 63.5, region: "Africa" },
+            { country: "Guinea", expectancy: 63.2, region: "Africa" },
+            { country: "Niger", expectancy: 62.8, region: "Africa" },
+            { country: "Liberia", expectancy: 62.5, region: "Africa" },
+            { country: "Democratic Republic of Congo", expectancy: 62.1, region: "Africa" },
+            { country: "Zambia", expectancy: 61.8, region: "Africa" },
+            { country: "Malawi", expectancy: 61.4, region: "Africa" },
+            { country: "Mozambique", expectancy: 61.0, region: "Africa" },
+            { country: "Angola", expectancy: 60.8, region: "Africa" },
+            { country: "Cameroon", expectancy: 60.5, region: "Africa" },
+            { country: "South Sudan", expectancy: 60.1, region: "Africa" },
+            { country: "Burundi", expectancy: 59.8, region: "Africa" },
+            { country: "Zimbabwe", expectancy: 59.4, region: "Africa" },
+            { country: "Ivory Coast", expectancy: 59.1, region: "Africa" },
+            { country: "Mali", expectancy: 58.7, region: "Africa" },
+            { country: "Eswatini", expectancy: 58.3, region: "Africa" },
+            { country: "Equatorial Guinea", expectancy: 57.9, region: "Africa" },
+            { country: "Guinea-Bissau", expectancy: 57.5, region: "Africa" },
+            { country: "Sierra Leone", expectancy: 57.1, region: "Africa" },
+            { country: "Somalia", expectancy: 56.7, region: "Africa" },
+            { country: "Central African Republic", expectancy: 55.5, region: "Africa" },
+            { country: "Chad", expectancy: 54.2, region: "Africa" },
+            { country: "Lesotho", expectancy: 53.1, region: "Africa" },
+            { country: "Nigeria", expectancy: 52.7, region: "Africa" }
+        ].sort((a, b) => b.expectancy - a.expectancy);
+
+        // DOM Elements
+        const countrySelect = document.getElementById('country-select');
+        const resultCard = document.getElementById('result-card');
+        const comparisonSection = document.getElementById('comparison-section');
+        const tooltip = document.getElementById('tooltip');
+
+        // Populate dropdown
+        const sortedByName = [...lifeExpectancyData].sort((a, b) =>
+            a.country.localeCompare(b.country)
+        );
+        sortedByName.forEach(d => {
+            const option = document.createElement('option');
+            option.value = d.country;
+            option.textContent = `${d.country} (${d.expectancy} years)`;
+            countrySelect.appendChild(option);
+        });
+
+        // Chart dimensions
+        const margin = { top: 20, right: 30, bottom: 40, left: 50 };
+        const width = 840 - margin.left - margin.right;
+        const barHeight = 8;
+        const barPadding = 2;
+
+        let showAllHigher = false;
+        let showAllLower = false;
+
+        function updateVisualization(selectedCountry) {
+            const selected = lifeExpectancyData.find(d => d.country === selectedCountry);
+            if (!selected) return;
+
+            // Show sections
+            resultCard.style.display = 'block';
+            comparisonSection.style.display = 'block';
+
+            // Update result card
+            document.getElementById('result-country').textContent = selected.country;
+            document.getElementById('result-expectancy').textContent = selected.expectancy.toFixed(1);
+
+            const rank = lifeExpectancyData.findIndex(d => d.country === selectedCountry) + 1;
+            const total = lifeExpectancyData.length;
+            const percentile = Math.round((1 - (rank - 1) / total) * 100);
+
+            document.getElementById('result-rank').textContent =
+                `Ranked #${rank} out of ${total} countries`;
+
+            // Calculate stats
+            const higher = lifeExpectancyData.filter(d => d.expectancy > selected.expectancy);
+            const lower = lifeExpectancyData.filter(d => d.expectancy < selected.expectancy);
+
+            document.getElementById('higher-count').textContent = higher.length;
+            document.getElementById('lower-count').textContent = lower.length;
+            document.getElementById('percentile').textContent = `${percentile}%`;
+
+            document.getElementById('selected-country-name').textContent = selected.country;
+            document.getElementById('selected-country-name-2').textContent = selected.country;
+
+            // Update lists
+            updateList('higher-list', higher, 'show-more-higher', showAllHigher);
+            updateList('lower-list', lower.reverse(), 'show-more-lower', showAllLower);
+
+            // Update chart
+            updateChart(selected);
+        }
+
+        function updateList(listId, countries, buttonId, showAll) {
+            const container = document.getElementById(listId);
+            const button = document.getElementById(buttonId);
+            const displayCount = showAll ? countries.length : 5;
+
+            container.innerHTML = countries.slice(0, displayCount).map(c => `
+                <div class="country-item">
+                    <span class="country-name">${c.country}</span>
+                    <span class="country-expectancy">${c.expectancy.toFixed(1)} years</span>
+                </div>
+            `).join('');
+
+            if (countries.length > 5) {
+                button.style.display = 'block';
+                button.textContent = showAll ? 'Show less' : `Show ${countries.length - 5} more`;
+            } else {
+                button.style.display = 'none';
+            }
+        }
+
+        function updateChart(selected) {
+            const svg = d3.select('#chart');
+            svg.selectAll('*').remove();
+
+            const height = lifeExpectancyData.length * (barHeight + barPadding) + margin.top + margin.bottom;
+
+            svg.attr('width', width + margin.left + margin.right)
+               .attr('height', height);
+
+            const g = svg.append('g')
+                .attr('transform', `translate(${margin.left},${margin.top})`);
+
+            const x = d3.scaleLinear()
+                .domain([0, d3.max(lifeExpectancyData, d => d.expectancy)])
+                .range([0, width]);
+
+            const y = d3.scaleBand()
+                .domain(lifeExpectancyData.map(d => d.country))
+                .range([0, lifeExpectancyData.length * (barHeight + barPadding)])
+                .padding(0.1);
+
+            // X axis
+            g.append('g')
+                .attr('class', 'axis')
+                .attr('transform', `translate(0,${height - margin.top - margin.bottom})`)
+                .call(d3.axisBottom(x).ticks(8).tickFormat(d => d + ' years'));
+
+            // Bars
+            g.selectAll('.bar')
+                .data(lifeExpectancyData)
+                .enter()
+                .append('rect')
+                .attr('class', d => {
+                    if (d.country === selected.country) return 'bar same';
+                    if (d.expectancy > selected.expectancy) return 'bar higher';
+                    return 'bar lower';
+                })
+                .attr('x', 0)
+                .attr('y', d => y(d.country))
+                .attr('width', d => x(d.expectancy))
+                .attr('height', barHeight)
+                .attr('rx', 2)
+                .on('mouseover', function(event, d) {
+                    const comparison = d.expectancy - selected.expectancy;
+                    const comparisonText = d.country === selected.country
+                        ? 'Your selected country'
+                        : comparison > 0
+                            ? `${comparison.toFixed(1)} years higher`
+                            : `${Math.abs(comparison).toFixed(1)} years lower`;
+
+                    tooltip.innerHTML = `
+                        <div class="tooltip-country">${d.country}</div>
+                        <div class="tooltip-value">${d.expectancy.toFixed(1)} years</div>
+                        <div class="tooltip-value" style="margin-top: 4px; font-size: 0.85rem;">${comparisonText}</div>
+                    `;
+                    tooltip.style.display = 'block';
+                    tooltip.style.left = (event.pageX + 10) + 'px';
+                    tooltip.style.top = (event.pageY - 10) + 'px';
+                })
+                .on('mousemove', function(event) {
+                    tooltip.style.left = (event.pageX + 10) + 'px';
+                    tooltip.style.top = (event.pageY - 10) + 'px';
+                })
+                .on('mouseout', function() {
+                    tooltip.style.display = 'none';
+                })
+                .on('click', function(event, d) {
+                    countrySelect.value = d.country;
+                    updateVisualization(d.country);
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                });
+
+            // Highlight selected country with a marker
+            const selectedY = y(selected.country);
+            g.append('text')
+                .attr('x', x(selected.expectancy) + 5)
+                .attr('y', selectedY + barHeight / 2 + 4)
+                .attr('fill', '#2196F3')
+                .attr('font-size', '11px')
+                .attr('font-weight', '600')
+                .text(selected.country);
+        }
+
+        // Event listeners
+        countrySelect.addEventListener('change', (e) => {
+            if (e.target.value) {
+                updateVisualization(e.target.value);
+            }
+        });
+
+        document.getElementById('show-more-higher').addEventListener('click', () => {
+            showAllHigher = !showAllHigher;
+            const selected = lifeExpectancyData.find(d => d.country === countrySelect.value);
+            const higher = lifeExpectancyData.filter(d => d.expectancy > selected.expectancy);
+            updateList('higher-list', higher, 'show-more-higher', showAllHigher);
+        });
+
+        document.getElementById('show-more-lower').addEventListener('click', () => {
+            showAllLower = !showAllLower;
+            const selected = lifeExpectancyData.find(d => d.country === countrySelect.value);
+            const lower = lifeExpectancyData.filter(d => d.expectancy < selected.expectancy).reverse();
+            updateList('lower-list', lower, 'show-more-lower', showAllLower);
+        });
+
+        // Default selection
+        countrySelect.value = 'United States';
+        updateVisualization('United States');
+    </script>
+</body>
+</html>
