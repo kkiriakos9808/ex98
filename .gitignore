@@ -1,0 +1,6 @@
+data/raw/
+*.zip
+*.pyc
+__pycache__/
+.venv/
+.env
