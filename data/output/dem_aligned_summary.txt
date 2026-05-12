@@ -1,0 +1,19 @@
+FEC 2025-26 cycle — IE-only / hybrid PACs (committee_type O/V/W)
+doing House independent expenditures, classified by partisan effect
+
+Total O/V/W committees with any House IE: 232
+
+Counts at pro-D share threshold:
+ threshold  dem_aligned  rep_aligned
+      0.50          117           86
+      0.75          102           80
+      0.90           92           75
+      0.95           89           73
+      1.00           84           69
+
+Dem-aligned (>= 90%): 92 committees
+Donors across those committees: 63,156 unique
+  individuals: 61,803
+  committees:  0
+  other/org:   1,353
+Total donated: $222,609,747
