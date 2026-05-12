@@ -1,0 +1,65 @@
+section,key,value
+Headline,Goal,Extract donor info from Super PACs / hybrid PACs (FEC types O/V/W) that made independent expenditures in 2025-26 U.S. House races
+Headline,Cycle,2025-26 (election year 2026)
+Headline,Data sources,FEC S3 mirror — Schedule E + cm26 + cn26 + indiv26 + pas226 + oth26
+Headline,Run date,2026-05-12
+Headline,Branch,claude/extract-fec-donor-data-U5Fcl
+,,
+Scope,Committee types included,"O (Super PAC / IE-only), V (Carey hybrid PAC qualified), W (Carey hybrid PAC nonqualified)"
+Scope,Multi-candidate rule (initial),">=2 supported House candidates, OR >=1 supported + >=1 different opposed"
+Scope,Donor output,Aggregated totals per donor across the cycle
+Scope,Donor identity key,"(name, city, state, zip5, employer, occupation) — no fuzzy matching"
+,,
+Partisan classifier,pro-D,(Support Democrat) OR (Oppose Republican)
+Partisan classifier,pro-R,(Support Republican) OR (Oppose Democrat)
+Partisan classifier,other,Independent / unknown party
+Partisan classifier,Dem-aligned definition,pro_dem dollars / total_house_ie >= 0.90 (configurable)
+,,
+Headline results,O/V/W committees with any House IE,232
+Headline results,Dem-aligned committees (>=90% pro-D),92
+Headline results,Total House IE spending by Dem-aligned set,"$222,609,747"
+Headline results,Unique donors to the Dem-aligned set,"63,156"
+Headline results,    of which individuals,"61,803"
+Headline results,    of which orgs/other,"1,353"
+Headline results,    of which traditional PACs (pas2),0 (PAC-to-Super-PAC transfers land in itoth — see caveats)
+,,
+Threshold sensitivity,>=50% pro-D dem_aligned,117
+Threshold sensitivity,>=75% pro-D dem_aligned,102
+Threshold sensitivity,>=90% pro-D dem_aligned,92
+Threshold sensitivity,>=95% pro-D dem_aligned,89
+Threshold sensitivity,100% pro-D dem_aligned,84
+Threshold sensitivity,>=50% pro-R rep_aligned,86
+Threshold sensitivity,>=75% pro-R rep_aligned,80
+Threshold sensitivity,>=90% pro-R rep_aligned,75
+Threshold sensitivity,>=95% pro-R rep_aligned,73
+Threshold sensitivity,100% pro-R rep_aligned,69
+,,
+Top Dem-aligned spenders,Protect Progress (C00848440),"$9,002,217"
+Top Dem-aligned spenders,314 Action Fund (C00633248),"$5,983,552"
+Top Dem-aligned spenders,Kentucky 4th PAC (C00943753),"$5,098,000"
+Top Dem-aligned spenders,Stand for New York PAC (C00936591),"$4,699,163"
+Top Dem-aligned spenders,Affordable Chicago Now (C00935049),"$4,379,243"
+Top Dem-aligned spenders,You Can Push Back (C00946830),"$3,799,200"
+Top Dem-aligned spenders,LCV Victory Fund (C00486845),"$2,876,057"
+Top Dem-aligned spenders,American Priorities (C00932723),"$2,870,073"
+Top Dem-aligned spenders,Americans 4 Security PAC (C00733352),"$2,558,813"
+Top Dem-aligned spenders,New Leadership Now (C00900993),"$2,325,277"
+Top Dem-aligned spenders,VoteVets (C00418897),"$2,167,951"
+Top Dem-aligned spenders,DLGA (C00685719),"$1,720,986"
+Top Dem-aligned spenders,Working Families Party PAC (C00606962),"$1,680,120"
+Top Dem-aligned spenders,Leaders We Deserve (C00843110),"$1,574,176"
+Top Dem-aligned spenders,BDA PAC (C00908707),"$1,459,381"
+,,
+Caveats,Party backfill,~509 Schedule E House rows had blank cand_pty_aff; filled from cn.txt candidate master
+Caveats,Remaining 'other' rows,Independent / unknown party candidates left in the 'other' bucket
+Caveats,Donor identity,No fuzzy matching — same person spelled differently counts twice
+Caveats,Snapshot freshness,Schedule E bulk refreshes every few days; numbers are a snapshot as of run date
+Caveats,Threshold sensitivity,A committee at 89% pro-D would fall just outside the >=90% cutoff
+Caveats,PAC donor count,Reads 0 because itpas2 is committee->candidate; Super PAC inflows are in itoth (the 1353 'other')
+,,
+Files on branch,fec_extract.py,Main pipeline (download / committees / qualify / donors / all)
+Files on branch,analyze_dem_alignment.py,Partisan classifier and Dem-aligned donor aggregation
+Files on branch,data/output/dem_aligned_summary.txt,Headline counts
+Files on branch,data/output/dem_aligned_committees.csv,92 Dem-aligned committees with pro-D / pro-R splits
+Files on branch,data/output/dem_aligned_donors_aggregated.csv,All 63156 donors with cycle totals
+Files on branch,data/interim/committee_partisan_alignment.csv,All 232 committees pre-threshold
