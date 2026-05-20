@@ -1,0 +1,1240 @@
+
+===== PAGE 1 =====
+                               DEPARTMENT OF THE AIR FORCE
+                            AIR FORCE HISTORICAL RESEARCH AGENCY
+                              MAXWELL AIR FORCE BASE, ALABAMA
+
+
+
+                                                                                      10 Jul 09
+                                                                   RS A/U/2009-1867/64657/mtg
+
+
+AFHRA
+600 Chennault Circle
+Maxwell AFB AL 36112-6424
+
+John Greenewald, Jr.
+
+
+
+
+Dear Mr. Greenewald:
+
+This letter is in reply to your Freedom of Information Act request o f 7 July 2009. The request
+was received by the AFHRA on 7 July 2009 and was assigned the FOIA case number 2009­
+1867. After researching your request, AFHRA was able to locate a copy o f IRIS #1111461.
+Enclosed is a complete copy o f this document. Please note that it is the best copy available.
+Thank you for your request.
+
+
+                                                    Sincerely,
+
+
+
+
+                                                    Mrs. Marcie T. Green
+                                                    Archivist
+
+
+
+
+Attachments:
+1. IRIS #1111461 copy
+
+===== PAGE 2 =====
+Thi
+  sdocumenti
+           smadeavail
+                    abl
+                      ethrought
+                              hedeclassi
+                                       fi
+                                        cat
+                                          ionef
+                                              for
+                                                ts
+       andr
+          esear
+              chofJohnGreenewal
+                              d,Jr
+                                 .,cr
+                                    eatorof
+                                          :
+
+
+  T
+  heB
+    lac
+      kVa
+        ult
+     TheBlackVaultist
+                    helargestonli
+                                neFreedom ofI
+                                            nfor
+                                               mationAct(FOIA)
+      documentcl
+               ear i
+                   nghouseintheworld.Theresearcheff
+                                                  ort
+                                                    shereare
+     responsi
+            blef
+               orthedec l
+                        assi
+                           fi
+                            cati
+                               onofhundredsofthousandsofpages
+               releasedbytheU. S.Government&Mi l
+                                               it
+                                                ary
+                                                  .
+
+
+         Di
+          scovert
+                heTr
+                   uthat
+                       :ht
+                         tp:
+                           //
+                            www.
+                               thebl
+                                   ackvaul
+                                         t.com
+
+===== PAGE 3 =====
+                     ATIC,
+
+                 THE 1950’s,
+                                      ITY POLICY
+         NAL SECUR
+AND NATIO
+
+
+
+
+                                      oft
+                            ruce Ashcr
+               Author: B
+                                     ria n
+                       NAIC H isto
+
+
+
+
+                                                                       d do
+                                                            e author an
+                                               e those of th              se
+                       es se d io this paper ar e Department of Defen
+                 ex pr                        of th
+     The views         l po lic y or position
+              e officia
+not reflect th
+              overnment.
+or the US G
+
+===== PAGE 4 =====
+                               DEDICATION
+
+                                                General Harold E. Watson
+    More than any other individual, Major
+                               Air Technical Intelli gence Cente r (ATIC). He
+guided, shape d, and built the
+                                              the unit’s transition from Air
+was ATIC ’s first comm ander and directed
+                                                 Department to an indep en­
+Materiel Comm and’s Technical Intelligence
+                                 to Air Staff Intelli gence . ATIC was small
+dent cente r reporting directly
+                                               assigned.
+when first established, with only 411 people
+                                                   dier General, returned to
+     In 1954, Watson, newly promoted to Briga
+                                        ce, the  next 4 years saw the whole­
+ATIC. Unde r General Watson’s guidan
+     integr ation   of autom ated data  proce  ssing into the scient ific and
+sale
+                                               The Cente r instal led its first
+techn ical intelli gence (S&T I) discip line.
+                              and  began  work  on missile trajectory analysis
+comp uter during these years
+                                              versu s Russi an system s. The
+and aircra ft engag emen t analy sis—U S
+                                              Air Deve lopme nt Cente r and
+Cente r also began worki ng with Rome
+                              achin es to devel  op a com puter capab le of
+ Intern ationa l Busin ess M
+ translating Russian into English.
+                                                        for Cente r programs. He
+      General Watson was also a skillful advocate
+                            the constr uction of Build ing 828, the begin ning of
+  successfull y fought for
+                                       the ATIC   missio n grew and its analytic
+  an exten sive S&TI complex. As
+        ilities matur ed, the numb er  of assigned personnel more than doubled
+  capab
+                                                     n left a second time.
+  and exceeded 1,000 by the time General Watso
+                                                       and went to Washington as
+       In 1958, Watson received his second star
+              Assist  ant  Chief  of  Staff for Intelli gence. In that capacity, he
+  the Deputy
+                              of an  integr ated Air Force   intelligence comm and
+  cham pione d the creation
+                                              was create  d in 1991. During Major
+  30 years before such an organization
+         al Watso n’s last tour of duty  in  1960- 1962, he mana ged the incorp o­
+  Gener
+                                                   Air Force System s Command.
+  ration of ATIC into the newly established
+   This union would last 30 years.
+                                                    tion of the vision, personal
+        In many ways, the story of ATIC is a reflec
+                      leader ship of Gener al Watson.
+   drive, and skilled
+
+
+                                          iii
+
+===== PAGE 5 =====
+                                                                                                                                       L            SECURITY POLICY
+                                                                                                          ATIC, THE 1950's, AND NATIONA
+                                                                                                                                                s Air Forc e estab lishe d the Air
+                                                                                                       On 21 May 1951, the United State
+                                                                                                                                 er (ATI C)  as  a field activ ity of the Assi stant
+                                                                                                  Technical Intelligen ce Cent                                                      ce
+                                                                                                                                          USA Charged with the intelligen
+                                                                                                                                               F.
+                                                                                                  Chief of Staff for Intelligen ce, HQ
+                                                                                                                  Sovi et milit ary  aeros pace  syste ms durin g an era of rapid
+                                                                                                  assessment of                                                                      in
+                                                                                                                                           ge, ATIC playe d a significant role
+                                                                                                  arms buildup and technological chan                        secu  rity polic y. From
+                                                                                                                                        gy  and   natio nal
+                                                                                                  the form ulation of defe nse strate                                               the
+                                                                                                                                         doubled its manpower; meanwhile,
+                                                                                                   1951 to 1961, the Center more than                      This   trend reflected the
+                                                                                                                             tly more   than  4  perce nt.
+                                                                                                   Air Force grew by sligh                                                        1 On
+                                                                                                                                          importance attac hed to its work .
+                                                                                                   grow ing mission of ATIC and the                                        e  Syst em s
+                                                                                                                                             trans ferre d  to  Air   Forc
+                                                                                                   1 July 1961, the orga niza tion was                      Tech    nolo gy D ivisi on
+                                                                                                                                rena med    the  Fore  ign
+                                                                                                   Com mand (AFS C) and
+                                                                                                   (FTD )2
+
+                                                                                                                                           Lmelligence Agency (CIA) and the
+                                                                                                        The contr ibutions by the Centra!                                      the
+                                                                                                                                         /I) to national secu rity polic y in
+                                                                                                   Air Staff Chie f of Intelligence (ACS
+                                                                                                                       docu  men ted: howe ver, the work of indiv idual lowe r
+                                                                                                   1950’s have been                                                           has
+                                                                                                                                         the CIA and Air Staff depended,
+                                                                                                   echelon units , upon whose expertise                role as one such  unit.
+                                                                                                                                         ines  ATIC ’s
+                                                                                                   not been recounted. This pape r exam
+                                                                                                                                              NTIFIC AND
+                                                                                                                    ORGANIZING AIR FORCE SCIE
+                                                                                                                         TECHNICAL INTELLIGENCE
+
+                                                                                                                                                 to evaluate foreign scientific and
+                                                                                                          The roots of an Air Forc e mission
+                                                                                                                                          date  to  1917 when the air servi ce was
+                                                                                                     technical adva nces in air pow er
+                                                                                                                   the Army . As  the  natio n readi  ed itsel f to help its Euro pean
+                                                                                                     assigned to
+                                                                                                                           I, the  natio nal secu  rity estab lishm ent realized that
+                                                                                                     allies in World War
+                                                                                                                                          y  was   year s behi nd that of the othe r
+                                                                                                      Ame rican aero spac e techn olog
+                                                                                                      industrial nations.
+                                                                                                                                                entry into the war, “the Arm y had
+                                                                                                          It was said that prior to America's                                      g,
+                                                                                                                                             , nor expe rienc e in the desi gnin
+                                                                                                     prac tical ly no mate rial, perso nnel
+                                                                                                                           of aeron autic al equip ment .” Although the air force s
+                                                                                                     producing, or using                                                        men
+                                                                                                                                           assigned in August 1914 to 1,400
+                                                                                                     had grow n from less than 200 men                      lacki ng. Cons eque ntly,
+                                                                                                                                              expertise was
+                                                                                                     in April 1917, military and industrial                                      tion
+                                                                   omma nder 1949-1 95! and ABC                                              Squier, head of the A nny’s Avia
+Colon el (la te r, Ma|or G en e o
+                                    !) HaroM E Watso n.T-2/AT1CC                                     in 1917, Major General George O.
+
+Comm ander 1954-1958
+
+                                                   iv
+
+===== PAGE 6 =====
+                                                                                 organization at McCook, and later at Wright Field, was small, probably
+Section, invited engineers from England, France, and Italy to visit the          never exceeding 100 people.8
+United States and organized the first air technical intelligence mission, the
+Bolling Commission. Under the direction o f Colonel Raynal C. Bolling,                 During World War II and for a brief period afterward, the section
+m ilitary and industrial experts traveled to Europe in June 1917 to investi­     grew dramatically as the S & T I function expanded. Frontline troops sent
+gate European technology and recommend the types o f aircraft and equip­         literally tons o f materiel and captured documents to Dayton for analysis.
+ment the United States should produce. In July, the first foreign  aircraft, a
+                                                               3                 The most famous o f the programs, PROJECT LUSTY, brought captured
+Bntish de Havilland (DH)-4, arrived in New York for study.
+                                                                                 German aircraft, equipment, and documents to the United States. The
+                                                                                 translation of German documents added over 100,000 technical terms to
+      In October 1917, die Army relocated its aviation engineering mission       the English language and advanced America’s knowledge o f aircraft,
+from Washington, DC, to McCook Field in Dayton, Ohio. By doing so, the           missile, magnetic tape, night vision, and food preservation technologies.
+A rm y placed the Airplane Engineering Department, complete with a               PROJECT PAPERCLIP brought German scientists to the United States to
+Foreign Data Section, "w ith in a n ig h t’s (train] ride o f Indianapolis,      help the American m ilitary and businesses. Two hundred scientists came
+ Detroit, Buffalo, Cleveland, Chicago, Pittsburgh, Washington, and the           to Dayton following the war. The technical intelligence section managed
+ East” 4 The engineers had ready access to the main industrial centers of        the program that utilized the Germans’ assistance with equipment exploi­
+ the nation. The DH-4 received in July moved with the engineering depart­        tation and document translation projects. The German scientists were also
+                                                    5
+ ment and first flew at Dayton on 29 October 1917.                               assigned to the engineering laboratories on the base to assist their
+                                                                                 American counterparts. By the end o f 1945, nearly 750 people worked tn
+                                                                                                                                                   9
+       As the Foreign Data Section6 changed and evolved over the years           what was then known as A ir Materiel Command’s T-2 directorate.
+ prior to World War II, it became the clearinghouse for technical data and
+ information both internally for the engineering department and externally            As World War I I related materiel exploitation and document transla­
+ for business, research universities, and other military organizations. The      tion programs closed, technical intelligence activity slowed at Wright
+ section procured, cross-indexe d, and made available European and               Field. The mission also shifted to analysis o f Soviet aerospace piograms.
+ American aviation-related technical data. The unit also prepared a weekly       Reorganization between 1945 and 1951 resulted in the May 1951 creation
+ summary of technical articles appearing in aeronautical publications and        of the A ir Technical Intelligence Center (ATIC) w ith 411 people assigned.
+  translated foreign documents into English. B y 1920, the section had           Directly responsible to the A ir Staff’s Director o f Intelligence, the organi­
+  obtained approximately 5,000 foreign and domestic technical reports,           zation consisted o f three divisions: Technical Requirements, Technical
+  books, and other documents. During the 192O's and 1930’s, the section          Analysis, and Technical Services.19 Technical Requirements identified
+  developed significant still-photo and motion-picture capabilities, espe­       and tasked intelligence collection needs for the organization and managed
+  cially under the leadership of Major Albert Stevens, an internationally rec­   the A ir Technical Liaison O fficer (ATLO) program and the Foreign
+                                                                                                                                         11
+                                                 7
+  ognized pioneer in high-altitude photography.                                  Scientist program (in part a remnant o f PROJECT      PAPERCLIP)  . Within
+                                                                                 the Analysis Division, ATIC established sections for aircraft and propul
+        In the years prior to 1941. therefore, the precedents evolved for        sion, electronics, and associated equipment. Technical Services included
+  many o f the scientific and technical intelligence (S&TI) functions            support operations such as document services, training, and materiel
+  in existence today. Active photographic interpretation, publication,           services. Among the staff functions, ATIC created comptroller, personnel
+                                                                                                                                    17
+  foreign translation, exploitation of foreign equipment, and technical          and administration, and inspector general offices.
+  library missions all were established in these early days. The air technical
+                                                                                                                       3
+                                        2
+
+===== PAGE 7 =====
+                                                                                 ATIC CONTRIBUTIONS TO MILITARY STRATEGY
+                                                                                        AND NATIONAL SECURITY POLICY
+
+                                                                            The 1950’s were a time of international turmoil, a time when the
+                                                                      "Russian threat” seemed ever more dangerous. Under President Harry
+                                                                      Truman, US policymakers attempted to contain communism and keep it
+                                                                      from spreading beyond established geographic boundaries. President
+                                                                      Dwight D. Eisenhower continued the Truman doctrine, institutionalizing it
+                                                                      in a series of international treaties. In 1953, Soviet leader Josef Stalin died
+                                                                      and British Prime Minister Winston Churchill proclaimed, “The Great
+                                                                      Khan is dead.” While his successor, Nikita Kruschev, initially appeared
+                                                                      more conciliatory toward the West, by the end of 1960 the Russian leader
+                                                                      had demonstrated his w illingness to sponsor and promote “w ars of
+                                                                      national liberation.” In a 6 January 1961 speech, Kruschev stated that it
+                                                                      was “ the epoch of the trium ph o f M arxism -L eninism ,” and th at
+                                                                      “Communism has become the invincible force of our century."13
+
+                                                                                                MILITARY STRATEGY
+
+                                                                           The Korean War gave ATIC its first major opportunity to directly
+                                                                      influence Air Force operational strategy. In the late 1940’s, the British sold
+                       SIGNIFICANCE                                   the Russians their state-of-the-art Nene aircraft engine. Coupled with a
+                                                                      Soviet airframe, this became the MiG-15 je t Even prior to the creation of
+The theme o l our emblem symbolizes our mission, "Aerospace           ATIC, technical intelligence analysts in Dayton had begun examining
+Technical Intelligence, Worldwide." The polar projection of the       Soviet military systems and had developed estim ated perform ance
+Earth’s surface represents the worldwide scope of our activities.     characteristics for several new Soviet aircraft, including the MiG-15.14
+The Sphinx Is the established symbol of Intelligence. The aero­
+
+space symbol on the upper loft represents the Interest of ATK              Early in 1951, ATIC analysts obtained engine parts and the tail sec­
+In aerospace equipment, manned and unmanned, vehicles, etc.           tion of a crashed MiG-15 from the Korean theater. Later, in July, Center
+The sym bol (intersecting orbits) on the upper right represents       personnel visited the crash site of a MiG-15, recovering additional vital
+ATIC's   broad    Interests   In   scientific   and   technological
+                                                                      parts for analysis. The acquisition of key aircraft components allowed the
+disciplines.
+                                                                      Center to revise its engineering estimates of the M iG’s performance. In
+                                                                      addition to conducting its own assessment, ATTC invited 14 major aircraft
+                                                                      companies to view the MiG-15 materiel to provide technical assessments
+                                                                      and to become more familiar with the Russian aircraft and the attendant
+                                                                      technology. ATIC sent the Far East Air Force (FEAF) charts depicting per­
+                                                                      formance characteristics of the M iG-15, allowing FEAF to develop
+
+                                                                                                        5
+
+===== PAGE 8 =====
+                                                                                                                                                                 Mem oria l
+                                                                                                                                awarded a contract to Battelle
+                                                                                           gathered during the war, ATIC                       wor k and docu men t transla­
+                                                                                                                            , for ana lytic al
+                                                                 o f the Korean            Institute o f Columbus, Ohio              hip that has lasted over 40 year
+                                                                                                                                                                      s.16
+                              for its F-86 fighters. By the end                                                            relat ions
+effective engagement tactics                             onne l, a 50-p erce nt            tion. This was  the start o f a
+                               increased to 634 pers
+War, A TIC m anp owe r had                                     ning wou ld not                                                                                            ainder of
+                               in 1951  . In fact. Center man                                                                     ime cond ition s during the rem
+increase since its activation                                   ase throughout                    Because there were no wart                                     . ATI  C  analysts
+                             an War but would steadily incre                                                                 bat perform ance        estim ates
+decrease follo wing the Kore                                                               the 1950's for testing com                                    anal ysis. In May 1957,
+                                                                                                                           com  pute  r fo r airc  raft
+the 195 0's.'
+                5                                                                          pioneered the use o f the                                               a study entitled
+                                                                                                                             dix com puter to help prepare
+                                        ATLOs shipped a treasure o
+                                                                            f Russian       the Center employed its Rea                                         R  to  Current and
+       Early in the Korean conflict,                                                                                         ON, BAD G ER,          and   BEA
+                                efield  to  Day ton for stud y.  Mate   rial acquired       “ The Vuln erab ility o f BIS                             r half of the year, analysts
+ equipment fresh o ff the battl                                          0 and Yak-9        Future US Interceptor Wea
+                                                                                                                             pons  ." In  the  latte
+                                   nes as well as operational IL-1                                                             fighter-bomber air duel anal
+                                                                                                                                                                   ysis. By the end
+ included aircraft parts and engi                                      n o f the war. a     used the computer to perform
+                              , shor  tly follo wing the conc   lusio                                                                               d  "an esse  ntial ingredie nt in
+ aircraft. In September 1953                                                                                                    was considere 17
+                                                                     Base near Seoul.        o f the decade, ATIC analysis
+                               ered a M iG -15 to Kim po A ir                                                                 s  and  tacti cs . . . ,"
+  Nor th Korean defector deliv                                   prog  ram at Kadena         the evaluatio n o f air strategie
+                                 itored the MiG flight-test
+  A team o f ATIC analysts mon                        "Ch  uck"      Yea ger from the
+                                M ajor    Cha rles E.
+  A ir Force Base, Okin awa .                               forn  ia,  was   one o f the                                     THE BOMBER GAP
+                                 at Edwards AFB .      Cali
+  A ir Force Flig ht Test Center                                      and  documents                                                                                         rity polic y
+                                  larg e   amo  unt of  mat  erie  l                                                                 ctly rela ted to natio nal secu
+  test pilo ts Because o f the                                                                      Three other program s dire                            —    the  "bom  ber   gap," the
+                                                                                                                                 and invo lved ATIC
+                                                                                             received widespread pub licity                           the   orga   nization had begun
+                                                                                                                              As    early as  1950 ,
+                                                                                             "missile gap." and Sputnik.                                             In 1954, evidence
+                                                                                                                              copy of the American B-29.
+                                                                                             study o f the Th-4 bomber, a                               er    rang e  bom ber airc raft
+                                                                                                                                  lopm ent o f long
+                                                                                             poin ted to the Russian deve                            true   strength o f their bomber
+                                                                                                                          B-52   's.  To mas  k the
+                                                                                              comparable to American                                                       cow to view
+                                                                                                                                   ed the US A ir Attachd in Mos
+                                                                                              fleet, the Soviet milit ary allow                             Forc  es   Day. The attachd
+                                                                                                                                    upcoming    Arm   ed
+                                                                                              the air show rehearsals for the                           , to ta llin g 28 a irc ra ft.
+                                                                                                                     es   o f  B IS   O N  bom   bers
+                                                                                              repo rted tw o wav                                                      f Sov iet airc raft
+                                                                                                                               rica n, the second wav e o
+                                                                                              Unb ekn own st to the Ame                                  o  f  aircr aft simp ly circled
+                                                                                                                                     The first  grou  p
+                                                                                               inclu ded those from the first.                         fo r   Sov  iet  bom  ber airc raft
+                                                                                                                                t. US estimates
+                                                                                               and joine d the second fligh                             “ bom     ber gap.” Ame rican
+                                                                                                                           crea    ting  an illus ory
+                                                                                               increased dram atica lly,                                                    of the Soviet
+                                                                                                                                   gth seemed to be less than that
+                                                                                                intercontinental bomber stren
+                                                                                                A ir Force.18
+                                                                                                                                                                    (and Apr il
+                                                                                                                                   from the May 1954 air show
+                                                                                                     With the information gained                         BAD   GER   bombers,
+                                                                                                                             a study on BISO N       and
+                                                                                               rehearsals), ATIC completed                            by the end o f the year.
+                                                                                                                           ysis o f thei r engi nes,
+                                                                                               as w ell as a separate anal                                          operational
+                                                                                                                                 aft wou ld not be delivered to
+                                                                                               Analysts estimated that the aircr                  base d on  air-s how -rela ted
+                                                                                                                            w ing year, again
+                                                                                                units until 1957. The follo
+
+                                     Korean Defector                                                                                           7
+       MIG-1 5 Flow n Out by North
+
+                                                       6
+
+===== PAGE 9 =====
+activities. ATIC began study of a third strategic bomber, the BEAR.
+Because of the number of BISON observed in April and May 1955,
+analysts estimated that 20 of these aircraft had been delivered to Russian
+units. 19
+
+     U-2 flights over Russia in June 1956 gathered data on bomber pro­
+duction facilities and aircraft in the field. Resultant analysis brought
+lowered ATIC estimates on aircraft production capabilities. With numbers
+projected by the Air Staff and CIA, the 1957 National Intelligence
+Estimate (NIE) expected the Russians to have 150-250 BISON and BEAR
+bombers in operational status in 1958, with as many as 600 in the field by
+1960. By June 1958, only 135 bombers had been detected, and that year’s
+NIE brought a downward revision of bomber deployment estimates. The
+1958 NIE expressed a belief that the Russians would produce a maximum
+of 240 bombers. While the estimates of bomber production fell, the Soviet
+military seemed to turn its efforts toward the development of interconti­
+nental missiles (ICBMs). The "bomber gap" was replaced by a "missile
+gap." 2 0                                                                     BEAR“0" Bomber
+
+
+                                                                                   During the last h alf o f 1957, especially follow ing the Sputnik
+                            THE MISSILE GAP                                   launches (discussed later), the demand for ATIC products and services
+                                                                              outstripped the Center's ability to respond. In technical intelligence areas,
+     As with the "bomber gap," the “missile gap" later in the decade was
+                                                                              Center personnel identified a new family of telemetry signals which could
+partially a result of Soviet artifice. Premier Kruschev and other Soviet
+leaders skillfully manipulated media announcement of space-related            be used to study Soviet ballistic missiles, and gas dynamics analysis con­
+triumphs to create the illusion of missile superiority. Kruschev talked       ducted from photographs of rocket exhaust patterns helped determine
+about missiles coming off production lines "like sausages," though the        rocket performance data.23
+inventory of long-range missiles remained low.21
+                                                                                   Information from ATIC's "Semiannual Offensive Missile Study” and
+     Air Materiel Command Intelligence established a missiles office as       from other products relating to Soviet science and technology capabilities
+early as 1946, and in October 1951, ATIC published its first Soviet missile   and trends found its way into the NIE regarding m issiles. In 1959,
+study. During the first half of 1956, analytic work on ICBMs began            ATIC began studying Chinese trends in offensive m issiles and space
+receiving priority attention. Under contract with ATIC, the Convair           vehicles.2 4
+Astronautics Division of General Dynamics prepared a study entitled
+“ICBM Manufacturing Analysis Related to Soviet Capabilities.” This                 As the indications increased that the Russians were achieving ICBM
+work allowed Center analysts to determine ICBM production lead times,         capability, Soviet satellite and missile programs received increased atten­
+showed the possible acceleration of the production schedule by the            tion from national policymakers. The 10 May 1957 National Security
+Soviets, and pointed toward operational availability dates.22                 Council (NSC) meeting addressed the issue. The fall 1957 NIE projected
+
+                                      8                                                                              9
+
+===== PAGE 10 =====
+that the Russians might field as many as 10 ICBMs by the end of 1959 and
+that they would achieve success with an intermediate-range ballistic
+missile in 1958.25
+
+      In the May 1958 NIE, the ACS/I predicted a massive Soviet missile
+buildup. The estimated ICBM count rose by an order of magnitude to
+100 expected by the end of 1959. The May NIE also anticipated 500 mis­
+siles by the end of I960 and 1,000 by the end of 1961. The American
+inventory could not keep pace; there would be a “missilegap.” In response
+to the perceived Soviet threat, President Eisenhower expanded the Atlas
+missile program, accelerated the development of the Polaris Class missile-
+                                                                                                                                                                         Il­
+capable submarine fleet, placed more Strategic Air Command bombers on
+I5-minute alert, and advanced the construction timetable for ballistic mis­
+sile warning radars in Alaska, Scotland, and Greenland.2 6
+
+      As intelligence gathering continued, evidence of the expected Soviet
+buildup could not be found. Further, it became apparent that the Soviets
+were experiencing technical difficulties with their ICBM program. Recog­
+nizing these facts, ATIC revised its missile production assessment. The
+fall 1.958 NIE accordingly projected a 1960 date for the Russians to field
+100 ICBMs. a 1-year delay from the May schedule. The NIE also scaled
+back the "out year" numbers. By 1961, the Russians were expected to have
+                                                                               Early Photograph of the SS-7, ‘‘SADDLER,” ICBM that Entered Operational Service In 1961
+300 missiles in their arsenal, down from the 1,000 projected in the May
+NIE. When analysts noted further delays in the ICBM testing program,
+estimates again decreased. As a result of a 7 January 1960 briefing to the
+NSC by CIA Director Allen Dulles, national leaders concluded that the
+missile gap was not serious.27
+
+                                 SPUTNIK                                            ATIC unit histories indicate that Center analysts began formally
+                                                                               studying the Soviet capability to launch an Earth satellite in March 1956.
+     Despite the fact that the Russians were first in space, Sputnik, the      By the end of the year, they concluded that such an achievement was
+world's first successful satellite, was not a technological surprise. In the   imminent. Immediately following the Sputnik launches in October and
+1956 NIE, in fact, intelligence analysts had predicted that the Soviets        November 1957, the Air Staff increased Center manning from 723 man­
+would achieve satellite launch capability during 1957. This analysis           power authorizations to 1,062. In recognition of the importance o f the
+proved accurate, and in the spring of 1957, the preparation for a launch       Center’s space-related mission, the Air Force renamed ATIC in 1959.
+was detected. On 4 October, the Russians successfully launched the first       Instead of Air Technical Intelligence Center, on 21 September, the unit
+Earth-orbiting satellite. Sputnik I.                                           became the Aerospace Technical Intelligence Center.29
+
+                                    10                                                                                   li
+
+===== PAGE 11 =====
+                                                                                             Es and
+                                                                 entific input to Ni
+                ion    to  pro vid  ing   the Air Force's sci                     wi  de  ran ge of
+       In addit                                                                a
+                                                    ), ATIC analyzed
+    tio na l Int ell  ige nc e Stu die s (N ISs                     nts   . Ce   nte  r pe  rso nn el
+Na                                                    de ve lop me
+                             al and ind us trial                             aerosp ace system
+                                                                                                    s
+So vie t tec hn olo gic                  e  wo rks relating to foreign
+             a ser   ies of  ref ere nc                                       t wa  s  pre sented to
+pro  du  ced                                         threat bri efi ng   tha
+                            vie t technological                        tec hn olo gic al thr
+                                                                                                  ea t
+and developed a So                         ary  au die nc es. The
+               us  tri al,  an d   m  ilit                                        lita ry advances,
+civ   ic,  ind                                        l, scientific , and     mi
+                             ed Soviet industria                       response. Th e Ce
+                                                                                                  nte r
+ presentation rev iew                    a  vig oro us Am erican
+                           ne ed   for                                                  co mm un ity
+ em ph asi zin g the                                 h-ran kin g  int   ell ige  nc  e
+                           ad y stream of hig                               al C. Pe arce Cabel
+                                                                                                      l,
+ als o ho ste d a ste                      ga p." for instance, Gener
+                              “m  iss ile                                                   W ille ms ,
+ visitors. During the                                M ajo r Ge   ne  ral    Jo  hn   M.
+                            cto r of the CI A;                               e; an d Mr. Pa tric
+                                                                                                       k
+  the De pu ty D ire                        of Sta ff for Int ell ige nc
+        Ar  my   A   ssi sta nt  Ch   ief
+                                                                      t  on  Int  ell ige nc e, visited
+  the                                              to the Presid  en
+                           e House Advisor
+  Coynes, the Whit
+                 3 0
+   the Center.
+                                                                      SY ST EM S
+                                                D TE CH NIC AL
+                       AU TO MA TE D AN
+
+                                                                                             tic efforts,
+                                                                 d on AT IC s analy
+                 y,  alt  ho ug  h  thi s pa per ha s focuse                   the   de  ve lop  ment of
+          Finall                                       r contributions in
+       nti on  ne ed  s  to  be made of Cente                           hip  wi th Am     eri can   ind us­
+    me                                                              ers
+                  an  d  tec hn ica  l sys tem s. In full partn                       IC  ch  am   pio ned
+    autom ate d                                                                  AT
+                                                         lopment centers,
+                              research and deve                                                d ballistic
+    try and Air Fo rce                               rcraft flight    pe  rfo rm  an  ce  an
+                             ate d system s. Ai                             ng em erg ing comp
+                                                                                                        uter
+    the use of au tom                         nd ously enhanced usi
+                             we  re   tre me                                                iff iss  AF   B.
+     missile an aly ses                                            me nt Ce nte r. Gr
+                gy ..  W   ith  the    Ro me Ai r De ve lop                      ch  ine   tra nsl ati on  of
+     tec hnolo                                    neering work in toe
+                                                                             ma
+                              pe rfo  rm  ed  pio                                             to  tra nsl ate
+     New York, ATIC                                                               ab ility
+                                                         demonstrated the
+                               docume nts. IB M                              1963, an IB M Ma
+                                                                                                        rk II
+     foreig n lan gu ag e                        nte r  in  195 9,  an d  in
+                             nts  for   the   Ce                                             gin  ee rs  and
+      Russian do cu me                                             talled. Ce nte r en
+                tin g   De  vic  e  wa   s pe rm an en tly ins                      lle cti  on   sy ste ms .
+      Tr an sla                                           w int ell ige nc e    co
+                                 lpe d de ve lop ne                                  wo uld lead to the
+      sci en tis ts als o he                   inc lud  ed  the principles that
+                   du   rin g  the   19  50 ’s                                          ing decade. The
+      Resea   rch                                                             fol low
+                                                 riz on " radars in the
+       de velop ment of        "o ve  r-t he -ho                                            with data co l­
+                                                                could be equipped
+              r ha d   its  ow  n  C-54 aircraft which                                 gra  ph ic sy ste ms
+       Cente                                               air cra ft with ph oto
+                                an d als o a C-47
+       lec tio n sy ste m s
+                   31
+       installed .
+                                                        12
+
+===== PAGE 12 =====
+                                    U N ID E N T IF IE D         F L Y IN G     O   B J E C T S
+
+             W h ile      th e a n a ly tic w o r k    p e rfo rm e d      b y    A T IC    p e r s o n n e l o n R u s s ia n
+  a i r c r a f t , m is s ile s , a n d s p a c e p r o g r a m s r e m a in e d        la t g e ly u n k n o w n to        th e
+  p u b lic , th e C e n te r g a in e d n a tio n a l r e c o g n it io n f o r its s t u d y o f u n id e n tifie d
+  f ly in g     o b je c ts ( U F O s ) . In J u ly     1 9 4 7 , a s m a ll c e ll o f T -2 a n a ly s ts u n d e r th e
+ le a d e r s h ip      o f L ie u te n a n t C o lo n e l M ile s G o ll b e g a n in v e s tig a tin g r e p o r te d
+ s ig h t in g s       o f U F O s , a ls o      k n o w n    a s f ly in g     s a u c e rs . In     S e p te m b e r, A ir
+ M a t e r ie l C o m m a n d ( A M C ) a s k e d th e A i r S t a f f f o r a u t h o r it y to e s ta b lis h a
+ f o r m a t p r o je c t f o r th e s tu d y . T h e d ir e c t o r o f I n t e llig e n c e a n d            D ir e c t o r o f
+ R e s e a r c h        a n d  D e v e lo p m e n t b o th         c o n c u r r e d , a n d     A M C       e s ta b lis h e d
+ P R O J E C T            S IG N    o n   11 F e b r u a r y      1 9 4 8 . T h e     s tu d y    w a s   r e d e s ig n a te d
+ P R O J E C T G R U D G E o n                 1 6 D e c e m b e r 1 9 4 8 .3 2
+
+           T h e    1 9 5 0 ’s   s a w   th e   c o n tin u in g     s tu d y    o f   U F O s .3 3     A r tic le s    in   L ife ,
+ L o o k , a n d T im e m a g a z in e s i n t h e e a r ly m o n t h s o f 1 9 5 2 h e lp e d in c r e a s e th e
+  n u m b e r       o f s ig h tin g s      r e p o r te d    to   A T I C .    T o    h a n d le      th e    e x tr a    w o r k ,
+  A T I C    e s ta b lis h e d    th e A e r ia l P h e n o m e n a G r o u p          to s tu d y       th e s e re p o r ts in
+  M a r c h     1 9 5 2 . T h e      p r o g r a m    w a s a ls o    r e n a m e d     a n d   b e c a m e P R O J E C T
+  B L U E      B O O K . C a p ta in E d w a r d R u p p e lt h a d b e e n n a m e d h e a d o f th e U F O
+ s tu d y    g r o u p th e p r e v io u s s u m m e r , a n d h e b e c a m e th e f ir s t B L U E                     B O O K
+ p r o je c t o ffic e r . P r o b a b ly          th e m o s t h ig h ly         p u b lic iz e d       U F O      e v e n ts    o f
+ th e   A T IC       y e a rs w e r e a s e r ie s o f s ig h t in g s in           W a s h in g to n , D C , in            1 9 5 2 .
+ A    la r g e    c o n tin g e n t f r o m       A T IC , in c lu d in g        C o lo n e l D o n a ld           L . B o w e r ,
+ th e    C h ie f o f T e c h n ic a l A n a ly s is             a t A T I C ;      C a p ta in     R o y       L . J a m e s , a
+ ra d a r e x p e rt; M r. B u rg o y n e L . G r iffin g , fr o m                 th e e le c tr o n ic s b r a n c h ; a n d
+C a p t a in R u p p e lt tr a v e lle d         to W a s h in g to n . S u p p o r te d b y th e A T I C               in v e s ti­
+g a to r s , o n 2 9 J u ly , M a jo r G e n e r a l J o h n S a m fo r d , th e A i r F o r c e A C S /I , a n d
+M a j o r G e n e r a l R o g e r M . R a m e y , th e D ir e c t o r o f O p e r a tio n s , h e ld a p re s s
+c o n fe r e n c e to e x p la in < h e W a s h in g to n s ig h tin g s . C a p ta in J a m e s w a s a ls o a
+fe a tu r e d     g u e s t o n th e n a tio n a l r a d io t a lk s h o w           C r o s s fir e . B e c a u s e o f th e
+p u b lic ity      th e W a s h in g to n , D C , s ig h tin g s r e c e iv e d , A T I C            r e c e iv e d a re c o r d
+n u m b e r o f U F O         r e p o r ts d u r in g    1 9 5 2 , a t o t a l o f 1 ,5 0 1 . (S e e ta b le .) 3 4
+
+        I n    J a n u a ry   1 9 5 3 , C I A  D ir e c t o r G e n e r a l W a lte r B e d e ll S m it h c re a te d
+a  s p e c ia l a d v is o r y g r o u p , k n o w n a s th e R o b e r t s o n          p a n e l, to r e v ie w     th e
+U F O     s it u a t io n . T h e p a n e l c o n c lu d e d t h a t t h e e v id e n c e c o lle c t e d t o d a t e d id
+n o t in d ic a te       a n y th r e a t to n a t io n a l s e c u r it y . T h is   g ro u p   o f m ilit a r y    a n d
+
+                                                              1 4
+
+===== PAGE 13 =====
+                                       ry 1959, the number of UFO cases
+have been identified. Indeed, by Janua
+                   “unk now  n" categ ory  had decre ased to less than
+fa ilin g into the
+
+1 percent.
+                                              ts reached T-2. to 1960, the last
+     From 1947, when the first UFO repor
+           ATIC    rem ained assig ned  to  the  ACS/1, analy sts at Wright-
+full year
+                            6,523   repor ted   sight  ings. Year ly statis tics
+P atter son inves tigat ed
+                                            g the  last  few months of 1947 to
+(see table ) range d from 79 reports durin
+                           ATIC  receiv ed  1,178   repor ts, 701 of which were
+ 1,501 in 1952. In 1957,                              ik launc h.38
+                              follow  ing the  Sputn
+ receiv ed durin g the months
+
+
+                                                         ATIC
+                       UFO Reports Received By T-2 and
+
+
+                                                                      Reports
+                                                         Year
+                       Reports
+        Year                                                             429
+                                                         1954
+                           79                                             404
+         1947                                            1955
+                          143
+         1948                                                             778
+                                                         1956
+                          186
+         1949                                                            1.178
+                                                          1957
+                           169
+         1950                                                             573
+                                                          1958
+                           121
+         1951                                                              364
+                                                          1959
+                         1.501
+          1952                                                             173
+                                                      ___ 1960
+                           425
+          1953
+
+
+                                                                 S
+                         ADAP TING TO CHAN GING TIME
+
+                                                       wholesale reorganization of the
+         Even ts on a small island triggered a
+          rican  intell igenc e comm    unity   in 1961. The disastrous Bay of Pigs
+     Ame
+                                                    to overthrow Cuba ’s revolutionary
+     invas ion in April, organized by the CIA
+                                                 ent  John F. Kennedy to establish the
+     leader Fidel Castro, prom pted Presid
+                           e Agen   cy (DIA   ). The   1 August Department of Defense
+      Defense Intelligenc
+                                             fied  that  the new agenc y would "more
+      Direc tive estab lishin g DIA speci
+            ly align  DoD     intell igenc e   chan  nels with the milita ry chain of
+      clear
+      comm and.’’3 9
+                                             16
+
+===== PAGE 14 =====
+                                                                                                                                                  NOTES
+                                                                             al advances,                                                                                                        on file in the
+                                                         hm ent. Technic                                                                                m e fro m sem ian
+                                                                                                                                                                                nu al his tories
+                UF   Os  fo  r  the se cu rit y establis           g, su pp lem  ented and                            er   fig ure s use d herein co                     Of  fic e.  Wr igh t-P att ers
+                                                                                                                                                                                                        on AF B.
+in an aly zin g                                             es sin                                             np ow                                            sto  ry                                   US Ai r
+                       are a  of  au to m ate d da ta proc           co mp ete nc ies devel­   1, ATIC ma
+                                                                                                                Ai r Int  ell ige nc e Ce nte r (N
+                                                                                                                                                      AI C) Hi
+                                                                                                                                                                 Ta  ma  r A.   Me   huron, ed.. “T he
+es pe cia lly in the                            result of th e core                                                                                                                                         ). 28 .
+                                                                                                   Na tio na l                                str eng  th from                                   ay   19 93
+                                              a                                                                                           nel                                             , 5 (M
+                    ’s perfo   rm an ce . As                            ered  by   ATIC are        Dayton. Ohio;
+                                                                                                                        USAF person                       M ag azi ne , Vo
+                                                                                                                                                                              l. 76 . No
+ enhanced AT IC                                     program s pione                                                                    s," Ai  r  Fo rce
+              g  the  19 50  ’s,  many of those                   ce  Ag en cy  an d remain         Fo rce in Fa cts
+                                                                                                                        and Fig ure
+                                                                                                                                              ed and FT D act
+                                                                                                                                                                  ivated.
+ oped durin                                 na l Air Intellig
+                                                               en                                                        IC was ina ctivat
+                         y’s   HQ   Na  tio                                                         Te chnically, AT                                                                              re concerned.
+                      da                                                                                                                                                     e and ho nors we
+ co ntinu ed by to                                                                                                                                     Ai r Fo rce lin eag
+                    nal security.                                                                                           esi gn ation insofa r as
+  cruc ial to natio                                                                                             s  no  red
+                                                                                                 2. Th ere wa                                                                                    od uct ion Fa cts
+                                                                                                                                                                              m y Air cra ft Pr
+                                                                                                                                                          ite d Sla tes Ar                               5
+                                                                                                                  xte r  and    H.  H. Em mo ns. Un                ter ial  ma   y be  fou nd on pag e
+                                                                                                 3. G. W. Mi                       O, 1919). Th e
+                                                                                                                                                      qu ote d ma
+                                                                                                                  ton , DC   :  GP
+                                                                                                     (W ashing                                                                                        ing Division
+                                                                                                                                                                                    pla ne Engineer
+                                                                                                                                                             Ac tiv itie s o f Air
+                                                                                                                      Hi  sto  ry o f Or ganization an d
+                                                                                                  4. H. H Ble e.                                 gu st 1919), 4-5
+                                                                                                                                                                   .
+                                                                                                                            ok Field. 15 Au
+                                                                                                      (Dayton: McCo
+
+                                                                                                   5. Ibid.                                                                                                     en 1917 and
+                                                                                                                                                                                        e cha nges betwe
+                                                                                                                                                                   nu mb er o f nam                                    (19 18 ).
+                                                                                                                       Da  ta  Se  ctio n  went throu gh a                     s  and   Lib  rar y De pa rtm ent
+                                                                                                   6. Th e Foreign                                             Pu bli cat ion                    ), Army Ae ron
+                                                                                                                                                                                                                        autica l
+                                                                                                                      s kn   ow  n  as  the Te chn ica l                      Br an  ch   (19 26
+                                                                                                       1941. It wa                       (19 20 ), Te ch nic
+                                                                                                                                                                  al Da ta
+                                                                                                                                                                                                 l Data Section
+                                                                                                                                                                                                                        (1941).
+                                                                                                                     Da  ta  Se  cti on                                    ), and    Te  chn ica
+                                                                                                       Te chnica l                                 ta Br an ch (19 40                                           rce Ma ter iel
+                                                                                                                            ). Technical Da                                            rts in the Air Fo
+                                                                                                       Museum (1935                                            org an iza tio n cha
+                                                                                                                 com    pil ed   fro m his tor ies and
+                                                                                                       Name s                                         n.
+                                                                                                                              ry Office. Dayto
+                                                                                                        Comm and Histo                                                                                         67); Na tio na l
+                                                                                                                                                                                       ay ton : FT D. 19
+                                                                                                                                                ion  . FT    D  : 19 17 -19 67 (D                     S.   Ar my    Air C orp s
+                                                                                                                        ch no log y Di vis                                            cie ty—    U.
+                                                                                                     7. Fo reign Te                         e  N  ati  on   al  G eo gr ap hic So                  ibu ted  Te   chn  ica l Pa per
+                                                                                                         G eo gra ph ic So
+                                                                                                                               cie ty, Th                                          r 11" Co ntr
+                                                                                                                                        193  5  in  the   Ba  llo on "Explore                    og  rap hic   So cie  ty, 1936).
+                                                                                                                               ght o f                                              tio nal Ge
+                                                                                                         Stratosphere Fli                     er  2  (W   ash  ington. DC: Na
+                                                                                                                                ies Nu   mb
+                                                                                                         Stratosphere Ser                                                                                d Intelligence.
+                                                                                                                                                                                                                               T-2.
+                                                                                                                                                                                    ter iel Co mm an
+                                                                                                                                            (A  MC    ),  Hi  sto ry o f A ir Ma                  rei na  fte r  ref err ed to as
+                                                                                                                            Co mm and                                               19 48 ), he
+                                                                                                      8. Air Materiel                                          ay ton : A M C ,                         m inform ation
+                                                                                                                                                                                                                             in the
+                                                                                                                                    Nu mb er 22 8 (D                               ign ed cam e fro
+                                                                                                          Histo ric al Stu dy               al nu   mb   er  of person nel ass
+                                                                                                                                   the  tot
+                                                                                                           “History of T-2”;                               sto ry Offic e, Da
+                                                                                                                                                                                 yton.
+                                                                                                                                  iel Comm and Hi
+                                                                                                           Air Force Mater                                                                               is detailed in Ha
+                                                                                                                                                                                                                                rriet
+                                                                                                                                                                                 ou t PAPERCLIP
+                                                                                                                                     Hi  sto ry  o f T-2  ; inform ati on ab                 PA  PE   RC  LIP   (D ayton: AM C.
+                                                                                                                            1967:                                                 OJ EC    T
+                                                                                                       9. FTD: 1917-                                       rtic ipa tio n in PR
+                                                                                                                                   sto ry o f AA F Pa                             igh t Field.
+                                                                                                            Buyer, et. a l. Hi                 cri  bes    the pro jec t at Wr
+                                                                                                                                 Pa  n  II des
+                                                                                                            August 1948).                                                                                                     th A ir
+                                                                                                                                                                                                       p and the 11 26
+                                                                                                                                                                               A cti vit ies Gr ou                 e 11 26 th wa s
+                                                                                                                                        sed   of   the     11 25 th F iel d                   rso  n  AF   B.   Th
+                                                                                                                             co m po                                              ht- Pa tte
+                                                                                                        10. ATIC wa s                                      n, bo th at W rig                           to replace the ori
+                                                                                                                                                                                                                                gin al,
+                                                                                                                                    rvi ce Sq ua dro                             d six dep uta tes
+                                                                                                             Int ell ige nc e Se                     6,  ATIC estab lis he                                Ac  qui sition, Ma terial
+                                                                                                                                        3. In  195                                           uti es  for
+                                                                                                             ina ctivated in 195                             1956 struct ure
+                                                                                                                                                                                  with dep
+                                                                                                                                      anization. Th e
+                                                                                                              three-division org
+                                                                                                                                                                       19
+
+
+                                                        18
+
+===== PAGE 15 =====
+                                                                                                                                                NOTES
+                                                                                     nces,
+                                                                 Technic al adva                                                                                      ian nu al his tories
+                                                                                                                                                                                              on file in the
+                           r  the se cu rit y estab lishm en t.           lem  en ted  and                                            d her  ein  co m e fro m sem                    ht- Pa  tte rso n AF B.
+                   Os fo                         ta proc es sin g, su
+                                                                       pp                                      ow er figure   s  use                             ry Offic e,   W  rig
+in analy zin g UF            of au to m ate d da                             ncies devel­     1. ATIC ma np                   nce   Ce  nte r (N AI C ) Hi sto                 hu ron , ed. .  “T  he US Au-
+                the  are a                                         co mp ete                      Na tio nal Ai r Int
+                                                                                                                      ell ige                                        r A. Me
+espe cially  in
+                                       A sa result of the
+                                                             co re
+                                                                                        are                                       son nel  str eng th fro m Ta ma                   . 5  (M   ay   1993), 28 .
+                  's perform ance.                                  neered by ATIC                                 USAF      per                                      Vol. 76  , No
+                                                                                                  Dayton, Ohio;                                  rce Ma ga zin e,
+ enhanced ATIC                     ny  of   those program s pio                  d  rem ain                         and Fig    ure  s,” Air   Fo
+                                                                                                                                                             iva ted .
+                    1950    's, ma                                        cy  an                  Fo rce in Fa cts                        ed and FT D act
+ oped during the                                      tellig en ce Agen                                              IC was ina ctivat
+                 to da  y’s  HQ   Na tio na l Air In                                              Technically, AT                                                                         were concerned
+                                                                                                                                                                                                            .
+  continued   by                                                                                                                                                    eage and honors
+                                                                                                                                              r as Ai r Fo rce lin
+                      l security.                                                                                               tio n ins ofa
+  crucial to nationa                                                                           2. Th ere was no
+                                                                                                                   redesigna
+                                                                                                                                                                                         Pr od uct ion Fa
+                                                                                                                                                                                                            cts
+                                                                                                                                                                      Ar my Air cra ft
+                                                                                                                                H.  Em   m  on s, Un ite d Sta tes               fou nd   on   pag e 5.
+                                                                                                                   r and H.                                        ial ma y be
+                                                                                                3. G. W. Mixte                                  e qu ote d ma ter
+                                                                                                                         : GPO, 1919). Th
+                                                                                                    (Washington, DC                                                                       gineering Divis
+                                                                                                                                                                                                            ion
+                                                                                                                                                                      o f Air pla ne En
+                                                                                                                                                   an d Ac tiv itie s
+                                                                                                            Ble e, Hi sto ry o f Orga nization             4-5 .
+                                                                                                 4. H. H.                                    gu st 1919),
+                                                                                                                        ok Field. 15 Au
+                                                                                                     (D ayton: McCo
+
+                                                                                                  5. Ibid.                                                                                          between 1917 and
+                                                                                                                                                                            f nam e cha ng es
+                                                                                                                                                         gh a nu mb er o                                          (19 18 ),
+                                                                                                                 gn  Da ta  Sec   tion we nt throu                     ion s  and   Lib  rary Departm ent
+                                                                                                  6. The Fo  rei
+                                                                                                                                            Te  chn   ica l Pu bli cat
+                                                                                                                                                                                                  Ar  my    Ae ron  autica l
+                                                                                                                           wn as the                                              h (19 26    ),
+                                                                                                      1941. It was kno                  (19  20  ),  Te chn  ica l D ata Br anc               l D  au    Sec tio n (1941).
+                                                                                                      Te chnica l Data
+                                                                                                                         Section                                        ), and Te chnica
+                                                                                                                                                  ta Br anc h (19 40                                   r Fo rce Ma ter iel
+                                                                                                      Museum (1935)
+                                                                                                                         . Technical Da                                       cha rts in the Ai
+                                                                                                                                   m   his  tor ies   an d org ani zat ion
+                                                                                                                              fro
+                                                                                                      Name s com piled                               n.
+                                                                                                                            y Office, Dayto
+                                                                                                       Comm and Histor                                                                                   1967); Na tio nal
+                                                                                                                                                                               (D ay ton : FT D,
+                                                                                                                                      Di  vis  ion  . FT  D: Z 9 /7 -/9 6 7                   U.   S.   Ar m y A ir Co rps
+                                                                                                                           olo gy                                          ic S o cie  ty—
+                                                                                                    7. Fo reign Te chn                 Th  e  N  ati  on al G eo gra ph                    ntr  ibu  ted  Technical Pa per
+                                                                                                                            cie  ty,                                        rer H.   ” Co
+                                                                                                       Ge og rap hic So                                 Ba llo on “Ex plo                          aphic Society, 193
+                                                                                                                                                                                                                           5).
+                                                                                                                            gh t o f 1935 in the                            Na tio nal Geogr
+                                                                                                        Stratosphere Fli                    er  2   (W  ashington, DC:
+                                                                                                                             ies   Nu   mb
+                                                                                                        Stratosphere Ser                                                                           an d Intelligence
+                                                                                                                                                                                                                        , T-2,
+                                                                                                                                                                           Ma rer iel Co mm                                  as
+                                                                                                                             mm     and   (A   MC    ), Histo ry o f Air           48  ),  he  rei na  fte r ref err ed to
+                                                                                                     8. Air Materiel
+                                                                                                                         Co                                          A M C, 19                                              the
+                                                                                                                            dy    N  um   ber   22 8 (D ay ton :                    ed cam    e  fro m inform ation in
+                                                                                                         Hi sto ric al Stu                                                     ign
+                                                                                                                                                          of person nel ass
+                                                                                                                                the total nu mb er
+                                                                                                         “History of T-2";                    and Histo ry Of
+                                                                                                                                                                   fice. Dayto n.
+                                                                                                                          ter  iel  Co   mm
+                                                                                                          Air Force Ma                                                                                          ed in Ha rrie t
+                                                                                                                                                                                           RC LIP is detail
+                                                                                                                                                                     on abo ut PA PE                                          C,
+                                                                                                                          967   :  Hi  sto ry  o f T-2; inform ati                EC   T  PA  PE   RC  LIP (Dayton: AM
+                                                                                                      9. FTD: 1917-1                                                n in PR OJ
+                                                                                                                        l.  Hi  sto  ry  ofA  AF Pa rtic ipa tio                  t  Fie ld.
+                                                                                                           Buyer, et. a                                     pro jec t at Wr igh
+                                                                                                                                   rt H descri bes the
+                                                                                                           August 1948). Pa                                                                                        11 26 th A ir
+                                                                                                                                                                                           G rou p an d the
+                                                                                                                                                                      ld A cti vit ies                                       w as
+                                                                                                                          co  m   po  sed    o f the 11 25 th Fie                 Pa  tte rso   n  AF   B. The 11 26 th
+                                                                                                      10. ATIC was                         Sq   ua dro n, bo th at
+                                                                                                                                                                       W rig ht-
+                                                                                                                                                                                                    to  replace the origin
+                                                                                                                                                                                                                               al,
+                                                                                                                             Se   rvi ce                                             dep  ura  tes
+                                                                                                            Intellige nce                                              ish ed six                                          terial
+                                                                                                                                195  3.  In   195   6, ATIC establ                  dep   uti es  for  Acquisition, Ma
+                                                                                                            inactivated    in                                  6 struct ure wi   th
+                                                                                                                                     anization. Th e 195
+                                                                                                            three-division org
+                                                                                                                                                                    19
+
+                                                      18
+
+===== PAGE 16 =====
+                                                                                                                         s, and                                                                                                               7. p. 33;
+                                                                                                  e and Component                                                                                                       1 De cem ber 195
+                                                                     g Support. Scienc                                                                                                              41 and 1 July-3
+                     ctro    nic   Inte  llige nce. Engine erin                                    blis hed  in  1961. though                                 1  Jan   uar y-3 0 June 195 7. p.                          Ha  rold E    Wa  tson, AT IC
+     Support. Ele                                                                r o was     esta                                                        es.                                                 Ge ner  al
+                                                      forw ard when E                                                               17. AT IC, Histori                                  tion for M ajo r
+                            tems was carried                                                         al chans.                                                    ion o f M erit cita
+     A ir Weapon Sys                                                      uni t organization                                            US AF AC S/I. Leg
+                            es   cha   nge   d. Info rma tion from                                                                                    r. I  Jul y   195 8.
+     some o f the nam                                                                                                                    commande                                                                                                195 0);
+                                                                                                         m in 1947. AT LO
+                                                                                                                              s                                                                                              (Da yto n: T1D.
+                                                                               r (AT LO ) progra                                                                                                       y-3 0 June 195 0
+                                                   cal Lia iso n Off ice                                                 as US                                           nt.  His tor y. 1 Jan uar                                  We   stern Exp erts
+                        d the A ir Techni                                                          istance to overse                 18. Inte llig enc e
+                                                                                                                                                           De par    tme                                    De terr enc  e:  W  hat
+! • T-2 establishe                                                            tec   hni  cal   ass                                                                                   iier. “ De cep tive                                       dings for
+                              ter S & T I assets
+                                                        and pro vid ed                                             uments and
+                                                                                                                                          Du lles, 162-163;
+                                                                                                                                                                 Do uglas C. Gu                                         rep rint in class rea
+     served as in-thea                                                                   some collected doc                                                                                      ilita ry Str eng th,”
+                                                           the ir background,                                           German                                         Eva  lua ting Soviet M                                   Inte llig enc e Co lleg e
+                                 rs. De pending on                                              ntists, especially                        May Have     Mis  sed    in
+                                                                                                                                                                                           Inte llig enc e, Joi
+                                                                                                                                                                                                                nt  M  ilita ry
+     m ilita ry headquarte                                 tion from        fore    ign   scie
+                                                                                                                           were                                   ific and Tec hnical
+               ent . Oth   ers    gathered info rma                               s  foll ow   ing  Wo rld Wa r H and                     His tory of Sci ent
+     equ  ipm                                             by the Rus      sian                                                s,                                      1993. 12-13
+                                 been gathered up                                                       nces and trade fair               (JM1C)    . NA IC,  fa   ll
+     scientists wh o had                                    e attended       tec    hni  cal  con fere
+                                                                                                                        son nel
+           rnin g from    the    So vie t Un ion . Som                        ists    and    fore  ign m ilita ry per
+     retu                                             w ith ind ust     rial                                                                                           5
+                            ed rela tion ships                                                                the West as the                          es. 1954 and 195
+     others establish                                                                people flee ing to                               19. AT IC Histori                                                                          5), 145. John Pra
+                                                                                                                                                                                                                                                      dos.
+                                                       refu ge camps for                                               d pho to­                                                             Ba sic Bo oks , 198
+                              e inv olv ed w ith                                             1950’s. A ll attende                                                          rets (Ne w Yo rk:
+     Some ran or wer                                      r its sat   ellit es    in   the
+                                                                                                                                                        r. A Wo rld o f Sec
+                               ten ed its grip ove                                                    l H isto ry Inte rvie
+                                                                                                                             ws
+                                                                                                                                      20. Walter Laqueu                           l Press, 1982). 48-
+                                                                                                                                                                                                      50.
+     Soviet Un ion tigh                                    IC. Info rm       atio    n  from     Ora
+                                                                                                                                                             te (Ne w  Yo rk: Dia
+                                  e tra in in g at AT                                                                ber 1991.            The Soviet Estima
+          phi c  inte llig enc                                      w ith    Joh   n   Bro wnlee , 26 Septem
+     gra                                                Watson
+                               ner al Ha rold E.                                                            LO s. w ith Bruce
+     (OH I). M ajo r Ge                                                            one o f AT IC’s AT                                                      -166; Gu iier, 13.
+                                                         Ny le Neumann,                                                                21. Du lles, 163
+                                ns, Flo rida , and                                                                                                                                                                     IC. His tories, 195
+                                                                                                                                                                                                                                          7-1958
+     Palm Beach Garde                                    n; also  . Ce   nte   r  hist ories.
+                                                                                                                                                                                                 zation cha n. AT
+                                 ber 1993. Da yto                                                                                                                           p ril 1946 org ani
+     Ash croft. 4 No vem                                                                                                                22. Info rmation
+                                                                                                                                                         from a 15 A
+                                                                                                                A T IC . 195 2)
+                                                                                     e 1952 (Da yto n:
+                                                        1 Jan uar y-3 0 Jun                                  ly not ed; A T IC
+                           \  A  T IC , His tor y.                                                       cal                                              es.      195 8-1959
+ 12. H isto  ry  o f T-2                                                           unl  ess    spe  cifi                                23 AT IC. Histori
+                                                      are unc las sified
+                            l his tor ies cite d
+     A ll sem ian nua
+                               rt,  2 July 1951.                                                                                                           es.      195 8-1959
+     Organi   zat ion   Cha                                                                                                              24 AT IC. Histori
+                                                                                                                         Ord er,
+                                                                                               n Po licy and W orld
+                                                                  ited Slates Foreig
+                     tha   n  and    Jam    es K. Oliver. Un                                  2-5   pas  sim . The   Ch urc hill
+                                                                                                                                         25. Prados. 62-65.
+13. James A. Na                                                                       pters
+                                                       esman. 1989). cha                                                        r
+                                . EL: Sco tt. For                                                        (Ne w Yo rk: Ha rpe
+     4th ed. (Glenv iew                                                          ft o f Intelligence
+                               pag   e  161  ;  Alle n Du lles, The Cra                                                                   26. Ibid . 79-82
+     quote is fou nd on
+                                 -223.
+     & Row. 1963). 222
+                                                                                                                                           27. Ibid .. 82-88.                                                                                              ure r,
+                                                                                                                                                                                                                                    ed. Alfr ed C. Me
+                       General Ha rold
+                                              E. Watson.                                                                                                                                                       pt o f Fa ilur e.”
+14. OH I, M ajo r                                                                                                                                                     hal  .  “ The   Bur  densom e Co nce                      stv iew   Pre ss. 1985), 45
+                                                                                                                                                                  ent                                                      We
+                                                                                                       , Aerosp ace                        28. Ma rk M. Low                                      cess (Bo uld er. CO
+                                                                             Concepts D ivis ion                                                                         e: P olic y and Pro
+                                                    3 AT IC His tori es;                                         ery ,                          et. al in Inte llig enc
+         rm  atio  n    fro m 1952 and 195                              in Kor   ea, 195   0-1953 (Mo ntg om                                                                                                                       6 History, p. 44.
+                                                                                                                                                                                                                                                         fo r the
+15. Info                                             e and Air pow   er                                            In                                                                                       1 De cem ber 195
+        dies  Ins   titu  te, G uer rilla Warfar                       we  r figu res   fro m AT IC his tories.                                                        195    6-1 959  . see the 1 July-3                       ntly .
+    Stu                                                 -232. Ma npo                                                                                              es,                                                      ine
+                                y. Jan 1964), 228                                                     0 person nel at                       29. AT IC, Histori                                  uld be achieved
+                                                                                                                                                                                                                     imm
+          A ir  Un    ive  rsit                                                      from    977  .00                                                                   nch cap ability wo
+    AL :
+                                                       ce end strength dro
+                                                                             ppe  d                                                              statement that lau                                                                                     s, pub li­
+                               ma nning. A ir For                           9. Mehuron, 28.                                                                                                                                       to NIE s and NIS
+    contrast to Center                                the end o f F Y 195                                                                                                                                nte r con trib utio ns                                    l
+        end   o  f F  Y    195  3 tc 840 ,00 0 b y                                                                                                                 es  for   the   1950s describ e Ce                        atio n   abo  ut the tec hno log ica
+    the                                                                                                                                      30. AT IC. His   tori                                      vis itors; info  rm                                      3,
+                                                                                in Korea. 195 0-5
+                                                                                                        3, 228 -23 2;
+                                                                                                                                                                 stu die s pro   duc  ed, and notable                    ith  As  hcr   oft, 28 Oc tob er 199
+                                                          e and A irp ow er                                                                       cations and                                                          w
+                                   G u e rril la Wa rfar                                            N A IC H isto ry                                                                            Inte rvie w, B ile k                                process, see
+                            ion  ,                                                             the                                                                        m Ora l His tor y                                  nation al security
+16. Concep    ts   D   ivis
+                                                        the M iG ,” [ 195
+                                                                            3),  on  file  in                                                     threat brie fing fro                               the ir place in the
+                                 ture , “ We Fle w                                                     er, and Gu s                                                             sio n o f NIE s and
+    US AF M otio n Pic                                                           yee and manag                                                           n.  For   a dis cus
+                                                         A T IC /F T D em plo                    te in 195 3. w ith
+                                                                                                                                                  Dayto
+                                 B  ile k , lo ngt im e                                     titu
+    O ffic e;  O   H   I,  V ic
+                                                   T IC to B a tte lle
+                                                                        M em    oria l Ins                                                         Dulles, 157-162.
+                             m ove d fro m A                                                                                                                                                                                                       dification and
+    Sim pson, wh o                                                                                                                                                                                                        usage and the mo
+                                                         bus, Ohio.                                                                                                                                ents in com put er                     Autom atic Lan gua
+                                                                                                                                                                                                                                                                  ge
+            oft,   19   No  vem    ber 1993, Colum                                                                                                         his tories  det   ail the developm                       ora  tory .  US   AF
+    A-shcr                                                                                                                                    31. AT IC                                           Processing Lab
+                                                                                                                                                        of Cen   ter airc  raft. Info rma tion                        Cen  ter,  Sep   tember 1962).
+                                                                                                                                                   use                                         A ir De velopm ent
+                                                                                                                                                                         me. NY : Ro me
+                                                                                                                                                    Translation. (Ro
+                                                                                                                                                                                                        21
+                                                             20
+
+===== PAGE 17 =====
+                                                                                                                                                                                                                                     ber 1961 (D ayton.
+                                                                                                                                                                                                             1 July-31 De cem
+                                                                                                                                                                                    His tory (Se cre t).                                     and (A FS C),
+                                                                                                                                        Do  D  Dir ect ive 510 5.2 1; FT D,                         ed;  Air   Fo  rce Sy ste ms Co mm
+                                                                                                                                    40                                                 unclassifi
+                                                                                                                                                            orm atio n use d is                                       2).
+                                                                                                                                        FTD, 1962). Inf                                1 (Dayto    n:  AF  SC  ,  196
+                                                                                              De cke r with As
+                                                                                                                   hcroft.                                   1 De cem ber 196
+                                                                     m OH I, Elm ond                                                    History. 1 July-3                                                                                mp le. Alf red C.
+                                         -ho   riz on rad ars fro                                 tob er  1993. Dayton.                                                                                        nsh ip, see, for exa
+   Inf orm atio n   on   ov  er-   the
+                                                          es Cu rrie with As
+                                                                                 hcr oft . 8  Oc
+                                                                                                                                                                f the   int  elli gen  ce-stra teg y relatio                      CO  : We   stv iew Pre ss.
+                          Da yto n; OHI. Jam                                                                                        41. Fo r a dis cussio
+                                                                                                                                                           no                                                       (Boulder,
+   8 Oc tob er 1993.                                                                                                                                                          gen  ce:   Po  licy an d Pro cess                         ip"  and N eal H.
+                                    of  Ce    nter aircraft.                                                                             Maurer, et. al., eds
+                                                                                                                                                                 .,  Int elli                                    lic y R ela   tio nsh
+    for det ails on   the  use
+                                                                                                                    y. NY:                                                ,  Jr.,  “Th  e Int ell ige nce -Po                     h  in  the Wi nte r 1984
+                                                                                             jec ts (G ard en Cit                        1985); Ha ns He
+                                                                                                                                                               ym   ann
+                                                                                                                                                                                          rei gn Policy. 194
+                                                                                                                                                                                                                 5-1954,”    bot
+                                                                    ntified Flying Ob                                                                                                Fo                                                    E.   Go odm an.
+                                   Th   e   Re por t on Un ide                                     N/G   RU DG E/B LU E                  Peterson, “In tell
+                                                                                                                                                              ige nce    and    US
+                                                                                                                                                                                                                 rko wit z  and    All  an
+32. Ed wa rd J.
+                   Ru  pp  elt  ,
+                                                          ly his tor y o f PR
+                                                                                 OJ EC   T   SIG
+                                                                                                                   shc rof t.                                           elli gen   ce;   and Bru ce D. Be                     inc  eto n.  NJ  : Pri nce ton
+                           6) det ail s the ear                                            Sim pso n w ith A                             iss ue o f Stu die s
+                                                                                                                                                               in   Int
+                                                                                                                                                                                         can N ati on al Sec
+                                                                                                                                                                                                                  uri ty  (Pr
+     Do ubl eda y. 195                                              OH I. Bil ek and                                                                         ige nce fo r Am eri
+                    m   an    in   sid   e r’s per spe cti ve;                   102  -AC     49/ 15-  100 , Un ide ntified             Str ate gic Int ell
+     BO OK fro                                             ica l Re por t No.                                                                                   198   9).
+                                3; AM C. Te chn                                                  t 1949).                                University Press,
+      19 No vem ber 199                                               yton: AMC. Augus                                                                                                                                              National Estim atin
+                                                                                                                                                                                                                                                           g
+                                      EC     T "G RU DG E" (Da                                                                                                                                              Devel opm ent of
+      Fly ing Ob   jec ts  PR   OJ
+                                                                                                                      United                                       ted   in   Ha  rol d P. Fo rd, “Th e                       tio ns  and   Wa   rnings and
+                                                                                              ng effort from the                    42. Sen ato r Churc
+                                                                                                                                                          h quo
+                                                                                                                                                                                         in cla ss readin gs
+                                                                                                                                                                                                                 for Ind  ica
+                                                                    w an ever-increasi                    pro gra m end ed,                                     Wa r.'’ inc lud ed
+                                 r   in   So  uth east Asia dre                                 en   the                                 sin ce the Ko rea n                                            r 1993, 72.
+ 33. In 1969. as
+                      the  wa
+                                                           OJ EC T BL UE
+                                                                               BO  OK   .  Wh
+                                                                                                                     e Bo ok                                    gen   ce,   JM  IC, NA IC. Winte
+                             Fo rce clo sed PR                                                Sig n/G rud ge/ Blu                        Collections Int   elli
+                                                                                                                                                                                                                                                     pre sen ­
+       Sta les , the A ir                                              est iga ted . Th e                                                                                                                                   r and notew orthy
+                                  sig   hti  ng s had bee n inv                                 . in  197 5 and were made                                                                             ito rs to the Ce nte
+       12.618 rep      ort ed
+                                                                hives in Wa shingt
+                                                                                      on.  DC
+                                                                                                                                                                ail  the   mo  st pro mi nen t vis
+                                  to the National Arc                                                                               43. ATIC histories
+                                                                                                                                                           det
+       col lec tio n mo ved                      follow ing year.                                                                                             Ce nte r person nel
+                                                                                                                                                                                        .
+        ava ilab le to  the   pub     lic   the
+                                                                                                                       Fly ing           tations made by
+                                                                                                  rence J. Tacker,
+                                                                       Ru ppe lt, 223 , Law                               Ro y
+                      tor y,    1   Jan   uar  y-3 0 Jun e 1952;                   No  stra  nd.  196  0). 82-83; OHI.
+   34. AT IC. His                                                       D. Va    n                                            IC
+                       d  the    U.S    .  Air   Force (Princeton:                     Mr  .  Jam  es  pro vid ed the NA
+         Sau cers   an                                             1993. Dayto     n.                                 ford and
+                  wit  h  As   hcr    oft  . 29 Sep tem ber                  . A  pho  tog rap  h of General Sam
+         Jam es                                               re interview                                       Publications
+                                  cop y of the Crossfi                                       rs published by
+          History Office a                                          of UF O Encounte
+                       ana  lys   ts   app   ears on page 32
+          the AT   IC                                           1992.
+                                     colnw ood . IL. in
+          Intern atio nal. Lin                                                                                 ob s. Th e UF O
+                                                                                       vid Micha el Jac
+                                                                  e 195 3; see Da                                     106.
+                IC.  H isto  ry.      1 Jan uar y-3 0 Jun                 ian  a Un  ive rsit y Press. 1975). 89-
+     35. AT                                                      ton Ind
+                                        eri ca (Bloom ing
+           Co ntr ove rsy in Am                                                                              ies; Ruppelt. The
+                                                                                      in the unit histor
+                                             sh   the  AT   IC  study is detailed                  Sim   pso n  with As hcr oft .
+                          n to pu       bli                                            ek and
+      36. The dec isio
+                                        nti  fie d   Fly ing   Ob jec ts; OH I, Bil
+            Re po rt on Un ide
+                                        3
+            19 No vem ber 199                                                                                              83 -57
+                                                                                                      S h eet —N o. 10
+                                                                              R ele ase —F act
+                                   o f   D   efe nse    (D oD ), N ew s                         v  57) ;  Do D.  News Re lea se
+                              t                                                         5  No
+       37 . D ep art m en                                          c Inf orm atio n,
+                                          : Of fic e of Pu bli                 c Information, 22
+                                                                                                       January 1959).
+             (W ash ing ton , DC                         : Office of Pu bli
+                                   ash  ing   ton  , DC
+             No. 63-59 (W
+
+         38. Tacker. 82.                                                                            rk: Hill
+                                                                                mm unity (New Yo
+                                                            les Intelligence Co                          cy"
+                        Kir kpa tric k, Jr., The United Sta             "D efe nse Int ell ige nce A gen
+          39. Lyman  B.                                 ve 510 5.2 1.
+                      ang , 197 3).  35; Do D D ire cti
+               and W                               t 1961).
+                                 : Do D. 1 Augus
+               (W ashington. DC
+
+
+
+                                                                                                                                                                                                23
+
+
+                                                                      22
+
+===== PAGE 18 =====
+  DISTRIBUTION
+
+HQ NAIC: 22 copie s
+480th IG: 4 copies
+HQ AIA/CC/H O/PA
+HQ AFM C/HO
+ HQU SAF /HO
+ HQU SAF HRA
+

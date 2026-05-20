@@ -1,0 +1,41 @@
+{"event": "fts_query", "q": "\"Vastine, John\"", "total": 380, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine, J E\"", "total": 8, "kept": 8}
+{"event": "fts_query", "q": "\"Vastine, J. E.\"", "total": 8, "kept": 8}
+{"event": "fts_query", "q": "\"by Lt Col Vastine\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"by Lt. Col. Vastine\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"by Maj Vastine\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"by John E. Vastine\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"signed Vastine\"", "total": 1, "kept": 1}
+{"event": "fts_query", "q": "\"/s/ Vastine\"", "total": 250, "kept": 30}
+{"event": "fts_query", "q": "\"/s/ John E. Vastine\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"John E. Vastine, Lt Col\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"John E. Vastine, Capt\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"John E. Vastine, Major\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"Lt. Col. Vastine\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"Capt. Vastine\"", "total": 1, "kept": 1}
+{"event": "fts_query", "q": "\"Maj. Vastine\"", "total": 4, "kept": 4}
+{"event": "fts_query", "q": "\"Vastine\" \"intelligence officer\"", "total": 725, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"operations officer\"", "total": 1058, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"flight commander\"", "total": 172, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"staff pilot\"", "total": 50, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"chief of programs\"", "total": 38, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"AC-47\"", "total": 164, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" Spooky", "total": 695, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"4th Air Commando\"", "total": 6, "kept": 6}
+{"event": "fts_query", "q": "\"Vastine\" \"Pepperrell\"", "total": 282, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"64th Air Division\"", "total": 5, "kept": 5}
+{"event": "fts_query", "q": "\"Vastine\" \"Northeast Air Command\"", "total": 60, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"Scott AFB\"", "total": 709, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"Bolling\"", "total": 3541, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"Nha Trang\"", "total": 222, "kept": 30}
+{"event": "fts_query", "q": "\"Vastine\" \"Air Medal\"", "total": 686, "kept": 30}
+{"event": "fts_query", "q": "\"J. Edward Vastine\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"J E Vastine\"", "total": 8, "kept": 8}
+{"event": "fts_query", "q": "\"AO1911620\"", "total": 2, "kept": 2}
+{"event": "fts_query", "q": "\"FR-24458\"", "total": 48, "kept": 30}
+{"event": "fts_query", "q": "\"AO 1911620\"", "total": 0, "kept": 0}
+{"event": "fts_query", "q": "\"FR24458\"", "total": 0, "kept": 0}
+{"event": "creator_search", "count": 4}
+{"event": "govinfo_http_error", "status": 405}
+{"event": "loc_search", "count": 1}
+{"event": "phase_complete", "phase": "phase6"}

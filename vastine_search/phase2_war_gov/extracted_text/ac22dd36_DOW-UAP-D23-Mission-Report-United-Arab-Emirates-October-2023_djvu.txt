@@ -1,0 +1,672 @@
+Misrep undefined-9319618 
+
+
+Narrative 
+
+
+22-2) 
+Өзен ннн) ATOOISZ[ ^ 14  |ТООК OFF FROM AL DHAFRA 
+(OMAM). 
+
+
+(GBORRPHRR POSA) АТ 0030Z,| 14а |HANDED OVER FROM THE LRE. 
+
+
+ОРООЧ НВГ) АТ 0145Z,| 14a RECEIVED A PROFESSIONAL GUARD CALL. 
+SEE GUARD CALL LINE 1. 
+
+
+(БӨР RO) FROM 01502. ТО 2019Z,| 14a |COLLECTED SIGINT VIA 
+AIRHANDLER. 
+
+
+GROPER POr) АТ 0155Z,| 14а |WAS ON STATION IN SRO TRACK IRISH 
+SICKLE. 
+
+
+GEBIETE i FROM 01557. TO 1837Z,[ 14a JCONDUCTED IMINT ISO OP 
+SPARTAN SHIELD (ОР 14a  ]SEEISR LINE I. 
+
+
+цевекиенметет) АТ 0241Z,| 14а |OBSERVED ІХ UAP. SEE UAP LINE 1. 
+
+
+(ORERPPHNOFORM) АТ 0322Z,| 14a OBSERVED IX UAP. SEE UAP LINE 2. 
+
+
+(Gi GRE НӨН НАНДА) АТ 1837Z,| 14a [WAS CLEARED TO RTB. 
+
+
+(ӨВӨР ЕРОН ЕЕЕ) AT 19127, | 14a | WAS OFF STATION. 
+
+
+(ӨНӨР FOr) АТ 2019Z,| 14а | HANDED BACK TO THE LRE. 
+
+
+бом RO) АТ 2058Z,| 14а | LANDED AT ОМАМ. FMV WAS EXPLOITED 
+BY DGS-2. 
+
+
+(SRGAIEREMOPORNI 
+
+
+GREBA Mission Narrative 
+
+
+| 3.5с, (546) | 
+әлі MEMO 
+USCENTCOM MDR 25-0104 Approved for Release to AARO - "PIENIEPPRERENPNES 09/12/25 000001 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+* Classification: Бекет 
+
+* Associated Caveats: NeRORN 
+
+* Classification Source (MS or Classification Guide ID): MULTIPLE SOURCES 
+* Declassification Date (YYYYMMDD): 20481025 
+
+
+OPERATION 
+
+
+* Operation: OP SPARTAN SHIELD 
+
+* Domain: AIR 
+
+* Operations Center: 609th 
+
+* Major Command (MAJCOM): ACC 
+
+* Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+* Report Type: MISREP 
+* Originator (Unit or Squadron): 50АТКЅ 
+* Submit Date: 
+
+
+MSNID 
+
+
+* Tasking Order (ATO): UR 
+
+* Mission Type: ISR 
+
+* ATO Mission Number: 
+
+* Country Tasked: US - UNITED STATES 
+* Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+* Rank: AIC 
+
+* Full Namex[sc.(5j3). 1306, (by) 
+* Unit: 50ТН ATKS 
+
+* Wing: 432 AEW 
+
+* Phone Number:[ 5c) ] 
+
+
+* Email: 3.5c.(b)(6) ] 
+
+
+ГЕ 3.5с, (бб) _ ] 
+GORDON ROO 
+USCENTCOM MDR 25-0104 Approved for Release to AARO 9Ótitmmmppites 
+
+
+09/12/25 000002 
+
+
+* Service: Air Force 
+* Operations Center: 609 CAOC 
+
+
+Qc 
+* Rank: Ctr 
+
+
++ FullName[ 35040 | 
+
+
+* Unit: PAROC 
+
+
+* Wing: Other 
+* Phone Number:[ 35c(py5) | 
+* Email: 3.5с, (bX6) ] 
+
+
+* Service: Air Force 
+* Operations Center: Other 
+
+
+APPROVER 
+* Rank: SrA 
+
+
+* Full Names, (0X3), 1306, (bie) 
+* Unit: ISRD/ACF/UnitSupport 
+* Wing: Other 
+
+* Phone Number:[ 3.5c, (БХ6) 
+* Email: 
+* Service: Air Force 
+
+* Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+* Rank: 
+
+* Full Name: 
+
+* Unit: 
+
+* Wing: 
+
+* Phone Number: 
+
+* Email: 
+
+* Service: 
+
+* Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+* Aircraft Callsign: 14a 
+* Radar Name or Destination: - 
+
+
+[ 3.5c,(by6) 
+Бы 22222521 
+USCENTCOM МГН 25-0104 Approved for Release to AARO жааны ади 09/12/25 000003 
+
+
+* Radar Software Load or Mission Data: - 
+
+* Radar Warning Receiver (RWR) Name or Designator: - 
+* RWR Software Load or Mission Data: - 
+
+* MWS Name or Designator: - 
+
+* MWS Software Load or Mission Data: - 
+
+* IRCM Name or Designator: - 
+
+* IRCM Software Load or Mission Data: - 
+
+* ECM Name or Designator: - 
+
+* ECM Software Load or Mission Data: - 
+
+* CMD Name or Designator: - 
+
+* Chaff Designator: - 
+
+* Num Chaff or Cartridges: - 
+
+* Flare Designator: - 
+
+* Num Flares: 0 
+
+* Towed Decoy Name or Designator: - 
+
+* Towed Decoy Software Load or Mission Data: - 
+* Num Towed Decoys: - 
+
+* Type of Radar-Guided AAM: - 
+
+* Num Radar-Guided AAM: - 
+
+* Type of IR-Guided AAM: - 
+
+* Num IR-Guided AAM: - 
+
+* Gun Name or Designator: - 
+
+* Num Gun Rounds; - 
+
+* Air-to-Ground Wpn to Include Num of Each: - 
+* TGT Pod Name or Designator: ANDASI 
+Additional Avionics: AH\GMESH 
+
+* Data Link: - 
+
+Gentext: 
+
+
+Timeline 
+
+
+Takeoff 
+
+
+* Callsign: 1.4a 
+
+
+* Number of Aircraft: 1 
+
+* Asset Type (Aireraft): |1.4а, 1.49 
+
+* Aircraft Tail Number(s): |1.4a. 1.49 
+
+* Takeoff Location (ICAO Code); OMAM 
+* Takeoff Time DTG: 240015:00ZOCT23 
+* Mode 3 (IFF Codes): 
+
+* Gentext/Additional Details: 
+
+* Mission Canceled: 
+
+
+3.5c, (Бб) 
+
+
+E ri Ld 
+USCENTCOM MDR 25-0104 Approved for Release io AARO -ERENEPPIIPPERENIESS 09/12/25 000004 
+
+
+Landing 
+
+
+* Last Land Location (ICAO Code): OMAM 
+
+Last Land Time: 242058:00ZOCT23 
+
+Last Engine Shutdown Time: 242108:0020СТ23 
+Total Mission Time: 20 hours 43 minutes 
+Gentext/Additional Details: 
+
+
+On Station 
+
+
+* Time On Station DTG: 240155:0020СТ23 
+
+
+Callsign: 1.48 
+
+
+JTAR Number: - 
+
+
+Killbox (Location): - 
+Mission Type: ISR 
+
+
+JTAC Callsign: - 
+
+
+Gentext/Additional Details: 
+
+
+Did not Arrive On Station: 
+
+
+Off Station 
+
+
+* Time Off Station DTG: 241912:00ZOCT23 
+* Total Time On Station: 17 hours 17 minutes 
+
+
+* Gentext/Additional Details: 
+
+
+ISR 
+1.48, 1.4с 
+3.50, (5/6) 
+HERREN OI UNE 
+USCENTCOM MDR 25-0104 Approved for Release to AARO - PIEBEPRIIPEREEIES 
+
+
+09/12/25 000005 
+
+
+GENTEXT/ISR 
+
+
+* Gentext: ЗУР FROM 01552. ТО 18372, 14a CONDUCTED IMINT 
+SUPPORTING NAVCENT ISO OP SPARTAN SHIELD IVO 408ВР52122691 2а] 
+
+
+PLEASE REFERENCE THE FOLLOWING LINK FOR POST MISSION ISR PRODUCTS4 5с, (x) 
+3.5c. (bX6) 
+
+
+ISR ASSET UTILIZATION 
+
+
+* Supported Unit: NAVCENT 
+
+* Supported Operation: OP SPARTAN SHIELD(OP[ — 14a — ] 
+* Precoord Time: 154 MINUTES 
+
+* Precoord Effectiveness: SATISFACTORY 
+
+
+WEATHER 
+* Weather: (Өй WEATHER WAS NOT A FACTOR 
+
+
+EFFECTIVENESS 
+
+
+* Tasker: 
+* Intel Gap Filled?: No 
+* Gentext: 
+
+
+GUARDCALL 
+
+
+* GUARDCALL DTG: 240145:00ZOCT23 
+
+* Aircraft Callsign: 
+
+* Ground Station Callsign: IRANIAN AIR. DEFENSE 
+* Aircraft Location: 40RBPOQ[t42p 1.43] 
+
+* Aircraft Heading: 031M 
+
+* Aircraft Altitude: FL230 
+
+* Aircraft Airspeed: 158KIAS 
+
+* Number of Calls Noted from the Same Agency: | 
+
+* Guardcall Tone: Professional 
+
+
+GENTEXT/GUARDCALL 
+
+
+* Gentext: (MARIS) AT O145Z,[ — 144 — — ]RECEIVED IX GUARD CALL FROM 
+IRANIAN AIR DEFENSE STATING "MAINTAIN SAFE DISTANCE FROM BORDER". CALL WAS 
+
+
+PROFESSIONAL. [ 14s ]RESPONDED "THIS IS A COALITION AIRCRAFT CONDUCTING 
+ROUTINE OPERATIONS IN INTERNATIONAL AIRSPACE". AT 01452, THE CALLS FROM 
+
+
+3.5c, ( 
+pc 
+USCENTCOM MDR 25-0104 Approved for Release io AARO - МВ 09/12/25 000006 
+
+
+IRANIAN AIR DEFENSE CEASED. 
+
+
+UAP 
+
+
+Initial Contact DTG: 240241:0070СТ23 
+UAP Event Type: UAP Incident 
+
+UAP Maneuverability Observations: NONE 
+UAP Response to Observer Actions: UNK 
+MDS Туре / Asset Type: UNK 
+
+Tail Number: 
+
+Friendly Aircraft Location: 39RYJ9Q12449[145) 
+Friendly Aircraft Altitude/Depth: FL243 
+Friendly Aircraft Trajectory: 280 DEGREES 
+Observer Assessment of UAP: Benign 
+Friendly Aircraft Speed: 162 KTAS 
+
+
+Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: UNK 
+
+
+Third-party Observers and/or Reporters: UNK 
+
+Friendly Aircraft State: 
+
+Training Range (If applicable): UNK 
+
+Operational Range: UNK 
+
+UAP Pbysical State: Solid 
+
+Number of UAP Sighted: 
+
+UAP Propulsion Means: UNK 
+
+UAP Payload: 
+
+UAP Under Intelligent Control (yes/no; if yes, describe): NO 
+UAP Signatures: THERMAL SHOWED COLD 
+
+
+UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): UNK 
+
+
+UAP RF Frequency: UNK 
+
+UAP RF Duration: UNK 
+
+UAP Event Serial Number: UNK 
+
+UAP Effects on Persons: NO 
+
+UAP Objects/Material Recovered (yes/no; if yes, describe): UNK 
+ГАР Effects on Equipment: UNK 
+
+Full Name: 
+
+Rank/Grade: 
+
+Email: 
+
+Phone Number (VOSIP/STE): 
+
+Observer Engagement of UAP (yes/no; if yes, describe): NO 
+First Coordinate: 39RYJ74: 4472143] 
+First Seen Radius: 5 
+
+Last Accuracy: Estimated 
+
+Last Coordinate: 39RY 741143] Д1 4а] 
+Last Seen Radius: 5 
+
+
+3.5 006) 
+
+
+USCENTCOM MDR 25-0104 Approved for Release io AARO - таланттар 
+
+
+09/12/25 000007 
+
+
+Kinetic Altitude Accuracy: Estimated 
+
+* Kinetic Altitude: UNK 
+
+Kinetic Depth Accuracy: Estimated 
+
+* Kinetic Depth: UNK 
+
+* Kinetic Velocity Accuracy: Estimated 
+
+Kinetic Velocity: 320 MPH 
+
+Kinetic Trajectory Accuracy: Estimated 
+
+* Kinetic Trajectory: UNK 
+
+* UAP Date of DoD Acquisition: 240241:0020СТ23 
+
+ТАР Reaction to Observation, Interrogation, Engagement (yes/no; if yes, describe); UNK 
+UAP Anomalous Characteristics/ Behaviors: UNK 
+
+* First Accuracy: Estimated 
+* Call Sign: 14a 
+
+UAP First Seen Location: 
+
+UAP Last Seen Location: 
+
+* UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+
+
+GENTEXT/UAP 
+
+
+* UAP Description (e.g., size, shape, color, markings, recognizable features): UNK 
+* Gentext (UAP Event Description): (9AT 02412, [ 14a JOBSERVED ІХ UAP IVO 
+39RXK6R 4253 1.42] 
+
+
+UAP 
+
+
+* Initial Contact DTG: 240322:00ZOCT23 
+UAP Event Type: UAP Incident 
+
+* UAP Maneuverability Observations: NONE 
+* САР Response to Observer Actions: UNK 
+
+* MDS Туре / Asset Type: UNK 
+
+* Tail Number: [1 за, 1.49] 
+* Friendly Aircraft Location: 398ХК697 486% а) 
+
+* Friendly Aircraft Altitude/Depth: FL243 
+
+* Friendly Aircraft Trajectory: 280 DEGREES 
+
+* Observer Assessment of UAP: Benign 
+
+* Friendly Aircraft Speed: 162 KTAS 
+
+* Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: UNK 
+* Third-party Observers and/or Reporters: UNK 
+
+* Friendly Aircraft State: 
+
+* Training Range (If applicable): UNK 
+
+* Operational Range: UNK 
+
+* UAP Physical State: Solid 
+
+* Number of UAP Sighted: 
+
+
+3.5c.(bX8) ] 
+ЕН ыр 
+USCENTCOM MDR 25-0104 Approved for Release to AARO Зурара 09/12/25 000008 
+
+
+ТАР Propulsion Means: UNK 
+
+* UAP Payload: 
+
+* UAP Under Intelligent Control (yes/no; if yes, describe): NO 
+
+“ТАР Signatures: UNK 
+
+* ПАР Advanced Capabilities And/Or Materials (yes/no; if yes, describe): UNK 
+* UAP RF Frequency: UNK 
+
+* UAP RF Duration: UNK 
+
+* UAP Event Serial Number: UNK 
+
+UAP Effects on Persons: NO 
+
+* ПАР Objects/Material Recovered (yes/no; if yes, describe): UNK 
+
+* UAP Effects on Equipment: UNK 
+
+* Full Name: 
+
+* Rank/Grade: 
+
+* Email: 
+
+* Phone Number (VOSIP/STE): 
+
+* Observer Engagement of UAP (yes/no; if yes, describe): NO 
+
+* First Coordinate: 39RXL60[ 4221.4) 
+* First Seen Radius: 5 
+
+* Last Accuracy: Estimated 
+
+* Last Coordinate: 3IRXLE aR Aaa] 
+* Last Seen Radius: 5 
+
+* Kinetic Altitude Accuracy: Estimated 
+
+* Kinetic Altitude: ОМК 
+
+* Kinetic Depth Accuracy: Estimated 
+
+* Kinetic Depth: UNK. 
+
+* Kinetic Velocity Accuracy: Estimated 
+
+* Kinetic Velocity: 440 MPH 
+
+* Kinetic Trajectory Accuracy: Estimated 
+
+* Kinetic Trajectory: UNK 
+
+• ОАР Date of DoD Acquisition: 240322:00ZOCT23 
+
+* UAP Reaction to Observation, Interrogation, Engagement (yes/no; if yes, describe); UNK 
+* UAP Anomalous Characteristics/ Bebaviors: UNK 
+
+* First Accuracy: Estimated 
+
+* Call Sign 14a 
+* UAP First Seen Location: 
+
+UAP Last Seen Location: 
+
+UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+
+
+GENTEXT/UAP 
+
+
+* UAP Description (e.g., size, sbape, color, markings, recognizable features): UNK 
+* Gentext (UAP Event Description) s&»8)AT 03227.[ 14a JOBSERVED 1X UAP IVO 
+39RXK6&rasb doas] 
+
+
+3.50, (bY6) ] 
+[d 
+
+
+USCENTCOM MDR 25-0104 Approved for Release to AARO -ERENEPPIPEFRENEINES 09/12/25 000009 
+
+

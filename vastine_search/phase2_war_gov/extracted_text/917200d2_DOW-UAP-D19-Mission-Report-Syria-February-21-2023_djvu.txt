@@ -1,0 +1,702 @@
+Misrep undefined-8353978 
+
+
+Narrative 
+
+
+***MSN AMENDS‘:[_14a |/ DCA / ESSA / 0000-0334z v 0000-0300z / +0+34 extension d2 WL81 
+CANX / EE Ops, KN, KT, AL, EN APPV'D*** 
+
+
+SSLBEL-TFOUSihe- EVEN 2320Z-[ 14a FLT, A 2-SHIP OF F-15E, TOOK OFF FROM 
+
+
+MUWAFFAQ SALTI AIR BASE (OJMS) ISO OPERATION INHERENT RESOLVE TO CONDUCT 
+DCA IVO ESSA. MISSION WAS NOT FLOWN AS FRAGGED D2 MSN AMENDS. 
+
+
+-SHREE-FO-USAS FVEY) 2338Z-[1.4a |FLT C2 CHECK IN W/ KINGPIN. 
+
+
+{S/REL-EO-USA-E¥EY 2345Z-[1.4a JFLT AIR REFUELED W/[_1.4a_]RECEIVING 37K LBS 
+(COMBINED TOTAL) OF FUEL (MOM TRACK). 
+
+
+{AREF TOSA EYES 0003Z- FLT CHECKED ON STATION W/ KINGPIN AND 
+PROCEEDED TO CONDUCT DCA IVO ESSA. 
+
+
+(S/4NE}-9021Z-0024Z -[1.4a JRECEIVED MFT RADAR JAMMING IVO SHADDADI 
+AT FL270. NTFR. 
+
+
+~(S#ANE}.0025Z-[ 1.4a JOBS 3X POSS UAP IVO SHADDADI 1.4a AT FL240. WSV 
+PRODUCED. NFTR. 
+
+
+~(SHREL-FO-USA-FVET) 0134Z-[ 14a JFLT AIR REFUELED W/[_1.4a_JRECEIVING 33.5K LBS 
+(COMBINED TOTAL) OF FUEL (GANDER TRACK). 
+
+
+(RE FO USA EVEY-0135Z-[4.4a JOBS 1X POSS BALLOON IVO SHADDADI 
+AT FL210. WSV PRODUCED. NFTR. 
+
+
+(SHREL-PO-USA-FVEY 0226Z-[4.4a |AIR REFUELED W/[_1.4a_JRECEIVING 11K LBS FUEL 
+(GANDER TRACK). 
+
+
+~(SHREIL-PO-UStt=- FYE 0340Z- [44a JFLT CHECKED OFF STATION W/ KINGPIN. 
+{SHREL-FO-U Sb EVEY 0340Z- [14a |FLT C2 CHECK OUT W/ KINGPIN AND RTB. 
+(S/REL-FO-US4A-E¥ESS 0425Z- [1.4a FLT LANDED AT OJMS W/ ESD AT 0435Z. NSTR. 
+
+
+(SRELIDO) Mission Narrative 
+3.5c, FOIA Exemption (b)(6) 
+
+
+SECREF/NOFORA- 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 001 
+Approved for Release to AARO 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+e Classification: SEGRE 
+
+e Associated Caveats: NOFORN- 
+
+e Classification Source (MS or Classification Guide ID): MULTIPLE SOURCES 
+° Declassification Date (YYYYMMDD): 20480120 
+
+
+OPERATION 
+
+
+e Operation: INHERENT RESOLVE 
+
+e Domain: AIR 
+
+e Operations Center: 609th 
+
+¢ Major Command (MAJCOM): AFCENT 
+
+* Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+¢ Report Type: MISREP 
+e Originator (Unit or Squadron): 389 EFS 
+¢ Submit Date: 
+
+
+MSNID 
+e Tasking Order (ATO): LG 
+e Mission Type: DCA 
+
+
+e ATO Mission Number: 14a | 
+
+
+¢ Country Tasked: US - UNITED STATES 
+e Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+e Rank: Ist Lt 
+e Unit: 389 EFS 
+¢ Wing: 332 AEW 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+=SEGREFNOFORN = 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 002 
+Approved for Release to AARO 
+
+
+e Phone Number FOIA Exemption [b\6) 
+° Email 3.5c, FOIA Exemption (b)(6) 
+
+
+e Service: Air Force 
+e Operations Center: 609 CAOC 
+
+
+QC 
+
+
+e Rank: SrA 
+
+° FWibNanieHxemptions (b)(3)] 130b, (b)(6) 
+
+e Unit: A2 
+
+e Wing: 332 AEW 
+
+¢ Phone Number;[FoIA Exemption [by(6) 
+
++ Email! aseron eenn 10) | 
+e Service: Air Force 
+
+e Operations Center: Other 
+
+
+APPROVER 
+e Rank: ILT 
+
+
+© FalNamedxemptions (6)(3)] 130b, (b)(6) 
+e Unit: 89 ATKS 
+
+e Wing: 432 AEW 
+
+* Phone Number] Folia Exemption fb 6 
+e Service: Air Force 
+
+e Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+e Rank: 
+
+° Full Name: 
+
+e Unit: 
+
+e Wing: 
+
+¢ Phone Number: 
+
+e Email: 
+
+e Service: 
+
+e Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 003 
+Approved for Release to AARO 
+
+
+e Aircraft Callsign[ 14a | 
+¢ Radar Name or Destination] 1.4a, 1.49 | 
+
+
+¢ Radar Software Load or Mission Data: SUITE 9.1 
+
+¢ Radar Warning Receiver (RWR) Name or Designator: ALR-56C 
+¢ RWR Software Load or Mission Data: IRSWA PACER WARE 
+¢ MWS Name or Designator: 
+
+e MWS Software Load or Mission Data: 
+
+¢ IRCM Name or Designator: 
+
+¢ IRCM Software Load or Mission Data: 
+
+¢ ECM Name or Designator: 
+
+¢ ECM Software Load or Mission Data: 
+
+¢ CMD Name or Designator: ALE-45 
+
+e Chaff Designator: RR-180 
+
+e Num Chaff or Cartridges: 120 
+
+e Flare Designator: MJU-51/53 
+
+¢ Num Flares: 24 
+
+¢ Towed Decoy Name or Designator: 
+
+° Towed Decoy Software Load or Mission Data: 
+
+¢ Num Towed Decoys: 
+
+¢ Type of Radar-Guided AAM: 2X AIM-120D 
+
+¢ Num Radar-Guided AAM: 2 
+
+¢ Type of IR-Guided AAM: AIM-9X 
+
+¢ Num IR-Guided AAM: 2 
+
+¢ Gun Name or Designator: M61A1 
+
+e Num Gun Rounds: 510 
+
+¢ Air-to-Ground Wpn to Include Num of Each 1.4a 
+¢ TGT Pod Name or Designator: SNIPER-SE 
+
+e Additional Avionics: 
+
+e Data Link: 
+
+e Gentext: 
+
+
+ACEQUIP 
+
+
+e Aircraft Callsign] 14a | 
+
+¢ Radar Name or Destination: 
+
+¢ Radar Software Load or Mission Data: SUITE 9.1 
+
+¢ Radar Warning Receiver (RWR) Name or Designator: ALR-56C 
+e RWR Software Load or Mission Data: IRSWA PACER WARE 
+
+¢ MWS Name or Designator: 
+
+e MWS Software Load or Mission Data: 
+
+¢ IRCM Name or Designator: 
+
+¢ IRCM Software Load or Mission Data: 
+
+¢ ECM Name or Designator: 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 004 
+Approved for Release to AARO 
+
+
+e ECM Software Load or Mission Data: 
+
+¢ CMD Name or Designator: ALE-45 
+
+¢ Chaff Designator: RR-180 
+
+¢ Num Chaff or Cartridges: 120 
+
+¢ Flare Designator: MJU-51/53 
+
+e Num Flares: 24 
+
+° Towed Decoy Name or Designator: 
+
+¢ Towed Decoy Software Load or Mission Data: 
+¢ Num Towed Decoys: 
+
+¢ Type of Radar-Guided AAM: 2X AIM-120D 
+
+¢ Num Radar-Guided AAM: 2 
+
+¢ Type of IR-Guided AAM: AIM-9X 
+
+¢ Num IR-Guided AAM: 2 
+
+¢ Gun Name or Designator: M61A1 
+
+e Num Gun Rounds: 510 
+
+¢ Air-to-Ground Wpn to Include Num of Each: 1.4a 
+¢ TGT Pod Name or Designator: SNIPER-SE 
+
+¢ Additional Avionics: 
+
+
+¢ Data Link: 
+
+° Gentext: 
+Timeline 
+
+Takeoff 
+
++ Callsign a | 
+
+
+¢ Number of Aircraft: 2 
+
+e Asset Type (Aireraft):}.4a, 1.4d 
+
+¢ Aircraft Tail Number(s): 169, 188 
+
+¢ Takeoff Location (ICAO Code): OJMS 
+
+¢ Takeoff Time DTG: 202330:00ZFEB23 
+
+e Mode 3 (IFF Codes): 
+
+e Gentext/Additional Details: *** MSN AMENDS DCA / ESSA / 0000-0334z v 0000-0300z / 
++0+34 extension d 14a _|CANX / EE Ops, KN, KT, AL, EN APPV'D*** 
+
+
+{SH REL LOWS EVEN2320Z{ 14a |FLT, A 2-SHIP OF F-15E, TOOK OFF FROM 
+MUWAFFAQ SALTI AIR BASE (OJMS) ISO OPERATION INHERENT RESOLVE TO CONDUCT 
+
+
+DCA IVO ESSA. MISSION WAS NOT FLOWN AS FRAGGED D2 MSN AMENDS. 
+e Mission Canceled: 
+
+
+Landing 
+3.5c, FOIA Exemption (b)(6) 
+=—SEGRETUNOEORN_. 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 005 
+
+
+Approved for Release AARO 
+
+
+e Last Land Location (ICAO Code): OJMS 
+
+¢ Last Land Time: 210425:00ZFEB23 
+
+¢ Last Engine Shutdown Time: 210435:00ZFEB23 
+¢ Total Mission Time: 4 hours 55 minutes 
+
+
+e Gentext/Additional Details: (9/REE-TO-USA>PVEY0425Z-| 14a FLT LANDED AT OJMS W/ 
+ESD AT 0435Z. NSTR. 
+
+
+On Station 
+
+
+¢ Time On Station DTG: 210003:00ZFEB23 
+e Callsign[__i4a_ | 
+
+¢ JTAR Number: 
+
+¢ Killbox (Location): ESSA 
+
+e Mission Type: DCA 
+
+e JTAC Callsign: KINGPIN 
+
+
+* Gentext/Additional Details: (S/REE-FO-CSxA-F¥-E¥-0003Z- | 1.42 FLT CHECKED ON STATION 
+W/ KINGPIN AND PROCEEDED TO CONDUCT DCA IVO ESSA. 
+
+
+(SHREE-FO-USt- FVEYS-0340Z-[ 1.44 FLT CHECKED OFF STATION W/ KINGPIN. 
+¢ Did not Arrive On Station: 
+
+
+Off Station 
+
+
+¢ Time Off Station DTG: 210340:00ZFEB23 
+* Total Time On Station: 3 hours 37 minutes 
+¢ Gentext/Additional Details: 
+
+
+AIR REFUEL 
+e Air Refuel DTG: 202345:00ZFEB23 
+
+
+e Tanker Commander:| 14a | 
+
+¢ Tanker Track: MOM 
+
+¢ Scheduled Flight Duration: 
+
+¢ Actual Flight Duration: - 
+
+¢ Fuel Weight on Ramp (Ibs): - 
+
+¢ Fuel Weight on Offstation (Ibs): - 
+e Actual Onload Fuel as Receiver: 37K LBS 
+¢ Fuel Dumped (lbs): - 
+
+¢ Dump Reason: 
+
+¢ ROBE Equipped: 
+
+e ROBE Required : 
+
+¢ Tanker Track Location: 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+—SECR EH MOFORN— 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 006 
+Approved for Release to AARO 
+
+
+GENTEXT/AIR REFUEL 
+
+
+© Gentext: (G/REE-PO-USA-PVET2345Z{_ 14a FLT AIR REFUELED W 14a RECEIVING 
+37K LBS (COMBINED TOTAL) OF FUEL (MOM TRACK). 
+
+
+RECEIVER 
+
+
+e Receiver Callsign] 14a |] 
+
+e Receiver Aircraft Type{.4a, 1.4g 
+¢ Scheduled Offload (Ibs): - 
+
+e Actual Offload (Ibs): 
+
+e Receiver Remarks: 
+
+
+AIR REFUEL 
+
+
+¢ Air Refuel DTG: 210134:00ZFEB23 
+Tanker Commander:[ 14a _| 
+Tanker Track: GANDER 
+Scheduled Flight Duration: 
+
+Actual Flight Duration: - 
+
+Fuel Weight on Ramp (Ibs): - 
+
+Fuel Weight on Offstation (Ibs): - 
+Actual Onload Fuel as Receiver: 33.5K LBS 
+Fuel Dumped (Ibs): - 
+
+Dump Reason: 
+
+ROBE Equipped: 
+
+ROBE Required : 
+
+Tanker Track Location: 
+
+
+GENTEXT/AIR REFUEL 
+
+
+© Gentext:-(S4/REE-FO-USAePYEY) 0134Z{ 14a FLT AIRREFUELED W| 14a [RECEIVING 
+33.5K LBS (COMBINED TOTAL) OF FUEL (GANDER TRACK). 
+
+
+RECEIVER 
+
+
+e Receiver Callsign{ 14a ] 
+e Receiver Aircraft Type:f.4a, 1.4d 
+
+
+¢ Scheduled Offload (Ibs): - 
+e Actual Offload (Ibs): 
+e Receiver Remarks: 
+
+
+AIR REFUEL 
+3.5c, FOIA Exemption (b)(6) 
+—SEECREP/NOFORA— 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 007 
+
+
+Approved for Release to AARO 
+
+
+e Air Refuel DTG: 210226:00ZFEB23 
+Tanker Commander:[ 14a | 
+
+¢ Tanker Track: GANDER 
+
+¢ Scheduled Flight Duration: 
+
+¢ Actual Flight Duration: - 
+
+e Fuel Weight on Ramp (Ibs): - 
+
+¢ Fuel Weight on Offstation (Ibs): - 
+
+e Actual Onload Fuel as Receiver: 11K LBS 
+¢ Fuel Dumped (Ibs): - 
+
+¢ Dump Reason: 
+
+¢ ROBE Equipped: 
+
+e ROBE Required : 
+
+¢ Tanker Track Location: 
+
+
+GENTEXT/AIR REFUEL 
+
+
+© Gentext: (S/REE-FO-USA-FVEW 0226Z{ 14a |AIR REFUELED W/[_ 14a RECEIVING 11K 
+LBS FUEL (GANDER TRACK). 
+
+
+RECEIVER 
+
+
+e Receiver Callsign 
+e Receiver Aircraft Typefi.sa, 1.4 
+
+
+° Scheduled Offload (Ibs): - 
+e Actual Offload (Ibs): 
+° Receiver Remarks: 
+
+
+EMI 
+
+
+e EMI Start DTG: 210021:00ZFEB23 
+¢ EMI End DTG: 210024:00ZFEB23 
+e Aircraft Callsign: 
+
+¢ Type of EMI: RADAR JAMMING 
+
+¢ EMI Duration: 3 minutes 
+
+e Aircraft Location 1.4a 
+
+e Aircraft Heading: 
+
+e Aircraft Altitude: FL270 
+
+e Aircraft Airspeed: 
+
+e Mission Changed: None 
+
+¢ EMI Impact to System: PARTIAL 
+
+e EMI Location| — 14a si 
+¢ Affected System: APG-82 
+
+¢ Frequency Affected: 8.8-9.9GHZ 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 008 
+Approved for Release to AARO 
+
+
+e Mission Impact: NONE 
+¢ JSIR Report ID: 340377 
+¢ Global Campaign Plan: 
+
+
+GENTEXT/EMI 
+e Gentext: <S#-0021Z-0024Z 4 1.4a RECEIVED MFT RADAR JAMMING IVO SHADDADI 
+
+
+AT FL270. NTFR. 
+
+
+SNA THIS EVENT IS STANDARD ON AZIMUTH, MFT RADAR JAMMING EXPERIENCED BY 
+AIRCREW NORTH OF SHADDADI. OUR WORKING THEORY IS THAT IT IS AN AERA OF 
+EFFECT TURKISH X-BAND JAMMER ON OR ACROSS THE SYR/TUR BORDER INTO TURKEY. 
+
+
+AIRSIGHT 
+¢ DTG: 210025:00ZFEB23 
+
+
+¢ Coords a 
+* Coords End] ss 14a — | 
+¢ Altitude: FL240 
+
+° Duration: 
+
+e Lateral CPA: 
+
+e Horizontal CPA: 
+
+¢ Aircraft Type: 3x POSS UAP 
+
+e Aircraft Number: 
+
+e Country of Origin: 
+
+
+GENTEXT/AIRSIGHT 
+* Gentext: 4S4} 0025Z4 14a DBS 3X POSS UAP IVO SHADDADI 14a AT 
+FL240. WSV PRODUCED. NFTR. 
+
+
+-(S/ANIE)_1.4a WAS CRUSING IN CAP AT FL270. NO RADAR RETURNS RECEIVED FROM UAP. 
+NO HEALTH EFFECTS EXPERIENCED BY AIRCREW. 2 WHITE OBJECTS IR SIGNIFICANT. 
+NFTR. 
+
+
+WEATHER 
+¢ Weather: CLOUDY. 
+
+
+AIRSIGHT 
+¢ DTG: 210135:00ZFEB23 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+SECRET MOECRIN— 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 009 
+Approved for Release to AARO 
+
+
+MG Richard A. Harrison 
+
+
+e Coords End 1.4a 
+¢ Altitude: FL210 
+
+¢ Duration: 
+
+° Lateral CPA: 
+
+¢ Horizontal CPA: 
+
+e Aircraft Type: BALLOON 
+e Aircraft Number: 
+
+e Country of Origin: 
+
+
+GENTEXT/AIRSIGHT 
+
+
+¢ Gentext: 
+
+
+WEATHER 
+
+
+¢ Weather: CLOUDY 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 010 
+Approved for Release to AARO 
+
+

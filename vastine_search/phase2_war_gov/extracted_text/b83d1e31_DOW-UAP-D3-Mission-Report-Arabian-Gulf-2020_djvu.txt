@@ -1,0 +1,383 @@
+Misrep 8799515 
+
+
+Narrative 
+
+
+[ey 
+
+
+~ 
+— 
+— 
+
+
+1 
+
+
+— 
+
+
+1.4a, (b) 
+
+
+(1)1.4c 
+
+
+Admin 
+
+
+CLASSIFICATION 
+e Classification: ShP 
+
+
+» Associated Caveats: NE 
+e Classification Source (MS or Classification Guide ID): DEEE 
+e Declassification Date (YYYYMMDD): 20480603 
+
+
+OPERATION 
+
+
+* Operation: (QE 
+
+Domain: 
+
+Operations Center: 
+
+Major Command (MAJCOM): AFCENT 
+Combatant Command (COCOM): (MEDIE E) 
+
+
+MSGID 
+
+
+e Report Type: MISREP 
+e Originator (Unit or Squadron): (MIGIZE 
+e Submit Date (Auto-generated): 
+
+
+MSNID 
+
+
+e Tasking Order (ATO): 
+
+e Mission Type: (JEDE E 
+
+* ATO Mission Number: 
+
+e Country Tasked: US - UNITED STATES 
+e Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+Rank: 
+
+Full Name: 
+* Unit: l 
+
+Wing: HER 
+
+
+e Phone Number i 
+
+
+. o NS e @mail.smil.mil 
+
+
+Service: Air Force 
+Operations Center: 
+
+
+QC 
+
+
+Rank: 
++ Full Name: 
+: Unit 
+
+
+e Phone Number: 
+° Email a  mail.smil.mil 
+
+
+e Service: Air Force 
+* Operations Center: 
+
+
+APPROVER 
+
+
+Rank: 
+Full Nam c JS 
+Unit: MN 
+
+
+Wing: (b) (6), (b)(3) 
+Phone Number: H 
+
+
+AD) (6), (0)(3) 10 U.S.0.8130b While 
+
+
+Service: Air Force 
+
+
+Operations Center: 
+
+
+(6), (b)(3) 10 U.S.C.81800/ 
+
+
+INGEST 
+
+
+e Rank: 
+
+Full Name: 
+
+e Unit: 
+
+e VVing: 
+
+e Phone Number: 
+Email: 
+
+e Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+* Aircraft Callsign: (OYE 
+
+e Radar Name or Destination: 
+
+e Radar Software Load or Mission Data: 
+Radar Warning Receiver (RWR) Name or Designator: 
+e RWR Software Load or Mission Data: 
+e MWS Name or Designator: 
+
+e MWS Software Load or Mission Data: 
+e IRCM Name or Designator: 
+
+e IRCM Software Load or Mission Data: 
+e ECM Name or Designator: 
+
+e ECM Software Load or Mission Data: 
+e CMD Name or Designator: 
+
+Chaff Designator: 
+
+e Num Chaff or Cartridges: 
+
+Flare Designator: 
+
+e Num Flares: 
+
+
+- IO CO 
+ESAS 
+
+e Type of Radar-Guided AAM: 
+
+e Num Radar-Guided AAM: 
+
+* Type of IR-Guided AAM: 
+
+e Num IR-Guided AAM: 
+
+* Gun Name or Designator: 
+
+e Num Gun Rounds: 
+
+* Air-to-Ground Wpn to Include Num of Each: 
+
+
++ TGT Pod Name or Designator JM 
+* Additional Avionics: MOIN?! 
+
+
+e Data Link: 
+e Gentext: 
+
+
+Timeline 
+
+
+Takeoff 
+
+
++ Callsign: (SICRE 
+
+e Number of Aircraft: 
+
+° Asset Type (Aircraft) HL 
+
+* Aircraft Tail Number(s): 
+
+* Takeoff Location (ICAO Code) HS 
+
+* Takeoff Time DTG: 
+
+e Mode 3 (IFF Codes): 
+
+e Gentext/A dditional Details: SEEREFRREE RS ESP WEATHER WAS (NOT) A FACTOR 
+(EXPLAIN WHY IF IT WAS) 
+
+e Mission Canceled: 
+
+
+Landing 
+
+
+¢ Last Land Location (ICAO Code): 
+e Last Land Time: [OLE] 
+e Last Engine Shutdown Time: [DQE 
+e Total Mission Time: (AGARRE 
+e Gentext/A dditional Details: 
+
+
+ISR 
+
+
+e Time-on Station DTG: (MNAE 
+Time-off Station DTG: (QR) 
+
+
+* Aircraft Callsign: (JEDE E 
+e Msn Type: (NEAL! 
+e Primary Sensor: (QE! 
+
+e Sensors Available: (JEEE 
+* Tasking Type: DOUZE 
+
+* Tasking or Request Number (JTAR#, AEM#, PRI#, or TICA): - 
+e BE Number (if NTISR): - 
+
+* Tasked Start Point: 
+
+e Activity Description: ISR 
+
+FMV or Image File Name (if NTISR): - 
+
+EEls Observed: 
+
+Number of EEls: 
+
+
+e Global Campaign Plan: 
+
+
+Killbox (Location): 
+Mission Type: II! 
+JTAC Callsign: 
+
+Gentext/A dditional Details: 
+Did not Arrive On Station: 
+
+
+Off Station 
+
+
+Time Off Station DTG: (MNAE! 
+
+
+Total Time On Station: (JAE 
+Gentext/Additional Details: 
+
+
+UAP 
+
+
+Initial Contact DT G A 
+
+
+UAP Event Type: (EDMEE) 
+UAP Maneuverability Observations: 
+UAP Response to Observer Actions: 
+
+
+MDS Type / Asset Type HS 
+Tail Number: QRZ 
+
+
+Friendly Aircraft Location iii 
+
+Friendly Aircraft Altitude/Depth: 
+
+Friendly Aircraft Trajectory: 
+
+Observer Assessment of UAP: 
+
+Friendly Aircraft Speed: 
+
+Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: 
+Third-party Observers and/or Reporters: 
+
+Friendly Aircraft State: 
+
+Training Range (If applicable): 
+
+Operational Range: 
+
+UAP First Seen Location: [GNR] 
+
+UAP Last Seen Location iii 
+
+UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+UAP Physical State: 
+
+Number of UAP Sighted: 
+
+UAP Propulsion Means: 
+
+UAP Payload: 
+
+UAP Under Intelligent Control (yes/no; if yes, describe): 
+
+UAP Signatures: 
+
+UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): NO 
+UAP RF Frequency: 
+
+UAP RF Duration: 
+
+UAP Event Serial Number: - 
+
+
+e UAP Effects on Persons: 
+
+e UAP Objects/Material Recovered (yes/no; if yes, describe): 
+e UAP Effects on Equipment: 
+
+e Full Name: 
+
+* Rank/Grade: 
+
+e Email: 
+
+e Phone Number (VOSIP/STE): 
+
+
+GENTEXT/UAP 
+
+
+e UAP Description (e.g., size, shape, color, markings, recognizable features): 4X UAP OBSERVED 
+FLYING IN Be FOV. CLOUD COVERAGE OBSTRUCTED wu FROM FOLLOWING AND 
+GETTING A CLEAR VISUAL. (SEE ISR 1). 
+
+e Gentext (UAP Event Description): AT APPROX 1736Z 4 UAP WERE OBSERVED BENEATH 
+(0)(111:4a 1X UAP OBSERVED AT 17:36:22, 2X UAP OBSERVED SIDE BY SIDE AT 17:36:30, AND 1X 
+UAP OBSERVED AT 17:36:49. 
+
+

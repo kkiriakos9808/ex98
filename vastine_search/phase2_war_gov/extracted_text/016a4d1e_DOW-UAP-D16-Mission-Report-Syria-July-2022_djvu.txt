@@ -1,0 +1,499 @@
+Misrep undefined-7816710 
+
+
+Narrative 
+
+
+(SECRET/REE-PO-USATPWVE*SHAT 30163977722, ТЕ CHOSIN TASKED| 4144 ] 
+WITH IMINT VIA 7 LINE. АТ 301822ZJUL22, [14a |РЕРАЕТЕр MUWAFFAQ SALTI АВ (OJMS). 
+
+
+AT 301829ZJUL22,[ 14а ]HENDED OVER FROM THE LRE. AT 301925ZJUL22, [14a ВЕСАМ 
+SIGINT COLLECT. AT 302028ZJUL22[ 14a ARRIVED ON STATION AND CHECKED IN WITH 
+TF CHOSIN STA TO PERFORM IMINT IVO 3780381 2B l[L24 (SEE ISR 1). AT 310239ZJUL22, 
+OBSERVED AN UNIDENTIFIED AERIAL PHENOMENON IVO 37SFU2 714a 414a] (SEE ОАР 
+1). АТ 311343ZJUL22,[ 14a JRETURNED TO BASE. АТ 311409ZJUL22, 14a TERMINATED 
+SIGINT COLLECT. AT 311458ZJUL22, [ 14а ]JHANDED BACK TO THE LRE. AT 311519ZJUL22, 
+
+[ 14a ]|LANDED AT OJMS. FULL MOTION VIDEO WAS EXPLOITED BY DGSI. 20.9 MISSION 
+HOURS, 17.2 IMINT HOURS, 1 IMINT TASKINGS PROSECUTED, 18.7 SIGINT HOURS, 1 SIGINT 
+TASKINGS PROSECUTED, 2 TOTAL TASKINGS PROSECUTED 
+
+
+-(5/REETDO) Mission Narrative 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+* Classification; SPCRET- 
+
+е Associated Caveats:-:NOFORN-— 
+
+* Classification Source (MS or Classification Guide 1р): MULTIPLE SOURCES 
+* Declassification Date (YYYYMMDD): 20470731 
+
+
+OPERATION 
+
+
+* Operation: INHERENT RESOLVE 
+
+* Domain: AIR 
+
+* Operations Center: 609th 
+
+* Major Command (MAJCOM): AFCENT 
+
+* Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+L 345<ҒОЛЕхешоіюп 06) —— — — 1 
+
+
+MDR 25-0094 thru МОК 25-0099 / JS-250710-TM8S 10/17/25 001 
+Approved for Release to AARO 
+
+
+е Керог( Туре: МЇ$КЕР 
+е Originator (Unit оғ Squadron): 89 ATKS 
+* Submit Date: 
+
+
+MSNID 
+
+
+* Tasking Order (ATO): DI 
+
+* Mission Type: ARMED RECCE 
+
+* ATO Mission Number 
+
+* Country Tasked: US - UNITED STATES 
+* Service Tasked: А - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+е Rank: Amn 
+
+
+* Full NaenedjA Exemptions (БУ). 1346, (bX6) 
+* Unit: 89 ATKS 
+
+* Wing: 432 AEW 
+
+* Phone Numbet;Foia Exemption|by6) 
+
+* Email:| ^ 35cFOIAExempton(bY6) | 
+
+
+* Service: Air Force 
+* Operations Center: 603 AOC 
+
+
+QC 
+
+
+* Rank: 2d Lt 
+
+• FuliNunaeri«emptions (3) 130b, (bY6) 
+* Unit: 89 ATKS 
+
+* Wing: 432 AEW 
+
+* Phone Number; [ОА Exemption](bX6) 
+* Email 3.5c, FOIA Exemption (bY6) 
+* Service: Air Force 
+
+* Operations Center: 609 CAOC 
+
+
+APPROVER 
+
+
+е Rank: SrA 
+
+• Full Naro Exemptions (by3), 1305, (Ь)(6) 
+* Unit: 609th АОС 
+
+* Wing: Other 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+SEGBRILZMOLOBN..., 
+MDR 25-0094 thru MDR 25-0099 / Ј5-250710-ТМ85 10/17/25 002 
+Approved for Release to AARO 
+
+
+* Phone Number:5.5c, FOIA Exemption (006 
+* Email: 3.5c, FOIA Exemption (6)(6 
+
+
+* Service: Air Force 
+* Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+* Rank: 
+
+* Full Name: 
+
+* Unit: 
+
+* Wing: 
+
+* Phone Number: 
+
+* Email: 
+
+* Service: 
+
+* Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+e Aircraft Callsign:[ — 14a | 
+
+
+* Radar Name or Destination: 
+
+* Radar Software Load or Mission Data: 
+* Radar Warning Receiver (RWR) Name or Designator: 
+* RWR Software Load or Mission Data: 
+* MWS Name or Designator: 
+
+• MWS Software Load or Mission Data: 
+* [RCM Name or Designator: 
+
+* ІКСМ Software Load or Mission Data: 
+* ECM Name or Designator: 
+
+* ECM Software Load or Mission Data: 
+• CMD Name or Designator: 
+
+* Chaff Designator: 
+
+• Num Chaff or Cartridges: 
+
+* Flare Designator: 
+
+* Num Flares: 
+
+* Towed Decoy Name or Designator: 
+
+* Towed Decoy Software Load or Mission Data: 
+* Num Towed Decoys: 
+
+* Type of Radar-Guided AAM: 
+
+* Num Radar-Guided AAM: 
+
+* Type of IR-Guided AAM: 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+CGEORET/NSFORN— 
+MDR 25-0094 thru MDR 25-0099 / Ј5-250710-ТМ85 10/17/25 003 
+Approved for Release to AARO 
+
+
+* Num IR-Guided ААМ: 
+* Gun Name or Designator: 
+• Num Gun Rounds: 
+
+
+* Air-to-Ground Wpn to Include Num of Each] — — ia  — | 
+
+
+1.4c 
+
+
+* Data Link: 
+* Gentext: 
+
+
+Timeline 
+
+
+Takeoff 
+
+
+. Callsign| за | 
+
+* Number of Aircraft: 1 
+
+* Asset Type (Aircraft): [: 4a, 1.4g] 
+
+* Aircraft Tail Number(s):[1.4a, 1.4g] 
+
+* Takeoff Location (ICAO Code): OJMS 
+* Takeoff Time DTG: 301822:00ZJUL22 
+* Mode 3 (IFF Codes): 
+
+* Gentext/Additional Details: - 
+
+* Mission Canceled: 
+
+
+On Station 
+
+
+* Time On Station DTG: 301925:00ZJUL22 
+e Callsign]| 14а | 
+
+* JTAR Number: 
+
+* Killbox (Location): 
+
+* Mission Type: AREC 
+
+e ТТАС Callsign: 
+
+* Gentext/Additional Details: - 
+
+* Did not Arrive On Station: 
+
+
+Off Station 
+
+
+* Time Off Station DTG: 311409:00ZJUL22 
+* Total Time On Station: 18 hours 44 minutes 
+* Gentext/Additional Details: 
+
+
+Landing 
+3.5c, FOIA Exemption (Ьб) 
+—UÜBeRBEEZKNOEQRAN— 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 004 
+
+
+Approved for Release to AARO 
+
+
+* Last Land Location (ICAO Code): OJMS 
+
+* Last Land Time: 311519:00ZJUL22 
+
+е Last Engine Shutdown Time: 311529:007ЛЛ.22 
+* Total Mission Time: 20 hours 57 minutes 
+
+* Gentext/Additional Details: - 
+
+
+ISR 
+
+
+* Time-on Station DTG: 302028:00ZJUL22 
+* Time-off Station DTG: 310000:00ZJUL22 
+
+
+e Aircraft Callsign: — 14a | 
+* Msn Type: AREC 
+
+
+1.4c 
+
+
+* Tasking Type: Planned 
+
+е Tasking or Request Number (JTARZ, АЕМ#, PRIZ, ог ТІС): - 
+* BE Number (if NTISR): - 
+
+е Tasked Start Point: 37SFU381.48P 14а 
+
+* Activity Description: ISR 
+
+* FMV or Image File Name (if NTISR): 
+
+* EEIs Observed: 
+
+* Number of EEIs: 
+
+
+GENTEXT/ISR 
+
+
+* Gentext:4SECRELA/REL-FO-U&A-EMEX) 14a  |СООВПТМАТЕР WITH TF 
+CHOSIN 103 MINUTES PRIOR TO TAKE OFF. COORDINATION WAS SATISFACTORY DUE TO 
+
+
+QUALITY OF PRODUCTS. PLEASE SEE ATTACHED 7-LINE FOR MISSION ESSENTIAL 
+ELEMENTS OF INFORMATION (EEIS). АТ 2028Z,[ 14а JARRIVED ON OP SPECTRE DAGGER, 
+FORCE PRO ISO TF CHOSIN AND TF CHOSIN SENSOR TASKING AUTHORITY (STA) 
+DIRECTED[ 14a ]TO PROVIDE IMINT IVO 37SFU3 9142$ 11.44. FROM 20287. ТО 21007, 14а | 
+SCANNED IVO SP (37SFU3 {L48 11:44) FOR EEI RELATED ACTIVITY. АТ 2029Z,[ 14a | 
+OBSERVED 1X ADM SITTING ON TOP OF CARGO TRUCK PARKED BEHIND TREE IVO 
+37SFU38IL4g8 1 44} FROM 2100Z ТО 21367, 14а |SCANNED COI 1 AND RUNWAY IVO 
+37SFU29[Laq/3[.4d FOR EEI RELATED ACTIVITY, NSTR. FROM 21367. ТО 22107, 
+CONDUCTED RUNAWAY SCANS IVO 375Е 024142731 А FOR EEI RELATED ACTIVITY. АТ 
+22107. 1X POSS TECHINCAL OBS IVO 375Е07291 4473124] FROM 22107. ТО 00377, 
+SCANNED IVO COI 1 (378Е027% да? да] FOR EEI RELATED ACTIVITY. AT 2252Z, [14a] 
+SCANNED IVO 37SFU34 4J/d 43FOR EEI RELATED ACTIVITY, NSTR. АТ 0023Z, [14a] OBS 1X 
+ADM ON A MOTO AND CONDUCTED A FOLLOW. FROM 0023Z TO 0030Z, THE ADM MADE 1 
+STOP IVO 3768Е 03 лала) FROM 0037Z ТО 0315Z, [142a |SCANNED IVO 375Е0331 ла ла] 
+378Е073312а69% 4а) 37SFU33[1 4459 4d, 37SFU3 I[r 4аБ7 4а) 37SFU33ILad94[ а, 37SFU27ILad7 31.42] 
+AND 375Е0341.42661 да FOR EEI RELATED ACTIVITY, NSTR. АТ 0245Z,[ 14a JOBSERVED 1X 
+
+
+3.5c, FOIA Exemption (66 
+
+
+MDR 25-0094 thru MDR 25-0099 / Ј5-250710-ТМ85 10/17/25 005 
+Approved for Release to AARO 
+
+
+SEORET/NOFORN—- 
+
+
+ADM IVO 37SFU2Í14al/ 414a] АТ 02567, [14a JOBSERVED 1X REINFORCED STRUCTURE IVO 
+378Е0З41 лабе ла] FROM 03152. TO 0521Z, [14a |SCANNED IVO 37SFU35[12ab 7[128] 
+378Е072914аў 0 д8] FOR EEI RELATED ACTIVITY, NSTR. АТ 0521Z,[ 14a JOBSERVED 1X WHITE 
+PUT, 1X BLACK PUT, AND 2X WHITE BONGOS CARRYING APPROX 30 ADMS, WHICH THEN 
+[ 14а |CONDUCTED A FOLLOW. FROM 0521Z TO 07157, 14a ]JFOLLOWED THE VEHICLES 
+AND OBSERVED 2X STOPS IVO 37SFU2814al7314a] 37SFU 2814473142] АТ 05237, 
+OBSERVED 1X PROB TECHNICAL IVO 378ЕО2&[1 да 114a] AT 05287, THE CONVOY STOPPED М 
+OF AN OVERHANG AND ALL ADMS EXITED THE VEHICLES, WALKING UNDER THE 
+OVERHAND. 1X ADM SLUNG A RILE OVER HIS RIGHT SHOULDER. AREA ASSESSED TO BE 
+A POSS SHOOTING RANGE. AT 0633Z, THE ADMS REENTERED THE VEHICLES CONSISTING 
+OF ІХ WHITE JEEP, 1X BLACK PUT, 2X WHITE BONGOS AND DEPARTED. АТ 06487, THE 
+CONVOY STOPPED IVO 378Е031р дарб да| APPROX 5X ADMS DISMOUNTED AND THE 1X 
+WHITE JEEP LEFT THE CONVOY BEFORE THE CONVOY DEPARTED AGAIN. AT 0655Z 1X 
+WHITE BONGO LEFT THE CONVOY AND FOV IVO 37SFU3114a[/314a] АТ 07107, THE CONVOY 
+STOPPED IVO 37$ЕО4@1 л ла AND THE ADMS DISMOUNTED AND LOITERED AND 1X 
+TECHNICAL WAS OBSERVED. AT 0715Z THE FOLLOW WAS ENDED AT A COMPOUND IVO 
+378Е 0406497014 FROM 07157. ТО 08187, [ 14a |SCANNED AROUND THE COMPOUND IVO 
+37SFUA0frad7 014a FOR EEI RELATED ACTIVITY. АТ 07217, 1X TECHNICAL AND 1X QUAD 
+CAB PUT WERE OBSERVED. AT 0725Z, 2X ADM DEPARTED THE COMPOUND ON A MOTO. 
+FROM 07557. ТО 08187, SCANNED COI 1 IVO 37SFU27[14al/ 144]FOR EEI RELATED 
+ACTIVITY. AT 0753Z, 1X WHITE PUT WITH UI OBJECT, POSS ARTILLERY SYSTEM, IN THE 
+BED AND 1X ADM WERE OBSERVED. FROM 0818Z ТО 08547. 1да ]'ERFORMED A FOLLOW 
+ON THE PUT WITH THE UI OBJECT IN THE BED, SLANT 2/0/0. AT 0823Z, THE 2X ADMS AND 
+1X ADDITIONAL ADM ENTERED THE TRUCK AND DEPARTED. SLANT 3/0/0. AT 0832Z, A 
+SECOND TRUCK WITH POSS MOUNTED AAA WAS OBSERVED IVO 37SFU2d143[/2[14d FROM 
+08547. ТО 0942Z [14a ЈРЕВЕОВМЕР A FOLLOW ON 1X BONGO WITH 2X POSS BARRELS IN 
+THE BACK FOR 6 STOPS, SLANT 2/0/0. AT 0906Z, THE BONGO STOPPED IVO 
+37SFU27ILad7 AL4a] WHERE 2X ADDITIONAL ADMS САМЕ FROM A COMPOUND AND 
+INTERACTED WITH THE BONGO BEFORE 2X ADM LEFT IN THE BONGO. AT 0911Z, THE 
+BONGO STOPPED IVO 37SFU27[1a2g/4124] WHERE A PREVIOUSLY ONOBSERVED ADM 
+EXITED THE BACK OF THE BONGO AND INTERACTED WITH A PASSENGER BEFORE THE 
+BONGO DEPARTED. AT 0921Z, THE BONGO STOPPED AT A RESIDENCE IVO 
+37SFU2d14al/di4a] THE 2X ADMS FROM THE BONGO AND 3X ADMS FROM THE RESIDENCE 
+INTERACTED WITH THE 2X BARRELS IN THE BACK AND THE BONGO DEPARTED AT 0923Z. 
+FROM 09427. ТО 10077, [14a |TRANSITED TO NEXT POINT. FROM 1007Z TO 11227,[ 14a | 
+SCANNED IVO COI 2 (375ЕУ9% 23] 1 4а} FOR ЕБІ RELATED ACTIVITY, NSTR. FROM 1122Z TO 
+1137Z, SCANNED IVO DAYR AZ ZAR PARKING AFLD (375ЕУ074204144)) FOR EEI 
+RELATED ACTIVITY. AT 1134Z, 2X TELARS WITH 3 ROCKETS LOADED WERE INACTIVE. 
+FROM 1137Z TO 1243Z, [14a |5САММЕР IVO COI 2 (375ЕУ941441 {1 ла] FOR EEI RELATED 
+ACTIVITY, NSTR. AT 12437, TF CHOSIN STA CLEARED [14a ]OFF TASKING AND 
+RETURNED TO BASE 
+
+
+ISR ASSET UTILIZATION 
+
+
+3.5c, FOIA Exemption (рХ6 
+
+
+MDR 25-0094 thru MDR 25-0099 / Ј5-250710-ТМ85 10/17/25 006 
+Approved for Release to AARO 
+
+
+* Supported Unit: ТЕ CHOSIN 
+
+* Supported Operation 1.48 
+
+* Precoord Time: 103 MINUTES 
+
+* Precoord Effectiveness: SATISFACTORY 
+
+
+WEATHER 
+* Weatherz(SEERET/REE-TO-ES*-PVEY) WEATHER WAS NOT A FACTOR 
+
+
+EFFECTIVENESS 
+
+
+• Tasker: 
+е Intel Gap Filled?: 
+* Gentext: - 
+
+
+UAP 
+
+
+е Initial Contact РТС: 310239:00ZJUL22 
+
+• MDS Туре / Asset Type: - 
+
+* Tail Number] 14s, 1.40] 
+
+е Friendly Aircraft Location: 37SFUA [1 4478.44 
+* Friendly Aircraft Altitude/Depth: 19,359 FT 
+
+* Friendly Aircraft Speed: 116 KTS 
+
+* Friendly Aircraft State: - 
+
+* Training Range (If applicable): - 
+
+* Operational Range: - 
+
+* UAP Physical State: - 
+
+Number of UAP Sighted: 
+
+UAP Signatures: No 
+
+* UAP RF Frequency: - 
+
+* UAP RF Duration: - 
+
+UAP Effects on Persons: 
+
+* Full Name: 
+
+Email: 
+
+* Phone Number (VOSIP/STE): 
+
+САР First Seen Location: 37$ЕП2 7 44741 4а] 
+
+• ОАР Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): - 
+
+
+GENTEXT/UAP 
+
+
+• ПАР Description (e.g., size, shape, color, markings, recognizable features): (8EGRET/NOFORN) 
+AT310239Z[ 144 ^ — ]OBSERVED AN ОАР EVENT IVO 375Е027 24741413 KP 9. 
+THE UAP OCCURED IN LESS THAN A MINUTE, WITH THE UAP MOVING FROM N TO S. 
+
+
+3.5с, FOIA Exemption (bX6) 
+
+
+—SECBET/NOELQOBRN. 
+MDR 25-0094 thru MDR 25-0099 / Ј5-250710-ТМ85 10/17/25 007 
+Approved for Release to AARO 
+
+

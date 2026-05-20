@@ -1,0 +1,145 @@
+{"event": "war_gov_blocked", "note": "https://www.war.gov/UFO/ and uap-release001.csv return HTTP 403 Access Denied at the Akamai edge for this network. Using Internet Archive mirrors instead. Pulling IA-precomputed OCR text (_djvu.txt) for efficiency."}
+{"event": "ia_index", "identifier": "dod-aaro-uap-declassified-release-1", "pdf_count": 115, "djvu_count": 90}
+{"event": "ia_index", "identifier": "declassified-aaro", "pdf_count": 1, "djvu_count": 1}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/059UAP00011.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/059UAP00012.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/059UAP00013.pdf", "pages": 5, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/18_100754_ General 1946-7_Vol_2.pdf", "pages": 11, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/18_6369445_General_1948_Vol_1.pdf", "pages": 9, "extraction": "djvu_txt", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "2024-04-30-Composite-Sketch.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/2024-04-30-Composite-Sketch.pdf", "pages": 1, "extraction": "ocr", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/255_413270_UFO's_and_Defense_What_Should_we_Prepare_For.pdf", "pages": 103, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/255_t_763_r1b_transcripts.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/331_120752_Numeric_Files_1944ΓÇô1945_37153_German_Armament_Equipment_Documents.pdf", "pages": 6, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/341_110448_Records_Relating_to_the_Collection_and_Dissemination_of_Intelligence_1948-1955-TS_CONT_No.2_2-5300-2-5399.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "341_110677_Numerical_File_5-2500.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/341_110677_Numerical_File_5-2500.pdf", "pages": 10, "extraction": "ocr", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/342_HS1-416511228_box186_319.1-Flying-Discs-1949.pdf", "pages": 36, "extraction": "djvu_txt", "hits": 1}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/38_143685_box7_Incident_Summaries_1-100.pdf", "pages": 47, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/38_143685_box7_Incident_Summaries_101-172.pdf", "pages": 55, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/38_143685_box7_Incident_Summaries_173-233.pdf", "pages": 34, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/59_214434_SP_16_[7.18.1963].pdf", "pages": 5, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/59_64634_711.5612[7-2852.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-101634279_100-DE-18221_Serial_844.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-101634279_100-DE-26505.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_SUB_A.pdf", "pages": 68, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_1.pdf", "pages": 47, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_10.pdf", "pages": 120, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_2.pdf", "pages": 45, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_3.pdf", "pages": 61, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_4.pdf", "pages": 58, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_5.pdf", "pages": 38, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_6.pdf", "pages": 81, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_7.pdf", "pages": 63, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_8.pdf", "pages": 62, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Section_9.pdf", "pages": 72, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Serial_130.pdf", "pages": 43, "extraction": "djvu_txt", "hits": 2}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Serial_153.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Serial_164.pdf", "pages": 52, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Serial_220.pdf", "pages": 5, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Serial_403.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Serial_438.pdf", "pages": 15, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/65_HS1-834228961_62-HQ-83894_Serial_449.pdf", "pages": 32, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOS-UAP-D1-Cable-1-Papua-New-Guinea-January-1985.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOS-UAP-D2-Cable-2-Kazakhstan-January-1994.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D10-Mission-Report-Middle-East-May-2022.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D12-Mission-Report-Iraq-May-2022.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D14-Mission-Report-Iraq-May-2022.pdf", "pages": 5, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D16-Mission-Report-Syria-July-2022.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D18-Mission-Report-Iraq-December-2022.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D19-Mission-Report-Syria-February-21-2023.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D20-Mission-Report-Iraq-2023.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D23-Mission-Report-United-Arab-Emirates-October-2023.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D25-Mission-Report-Greece-January-2024.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D27-Mission-Report-United-Arab-Emirates-October-2023.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D28-Mission-Report-East-China-Sea-2024.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D3-Mission-Report-Arabian-Gulf-2020.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D32-Mission-Report,-Syria-October-2024.pdf", "pages": 5, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D33-Mission-Report-Greece-October-2023.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D35-Mission-Report-Greece-October-2023.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D38-Range-Fouler-Debrief-Middle-East-May-2020.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "DOW-UAP-D4-Mission-Report-Arabian-Gulf-2020.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D4-Mission-Report-Arabian-Gulf-2020.pdf", "pages": 5, "extraction": "native", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D42-Range-Fouler-Debrief-Japan-2023.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D44-Range-Fouler-Arabian-Sea-October-2020.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D48-Report-September-1996.pdf", "pages": 116, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D49-Launch-Summary-February-2000.pdf", "pages": 53, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D5-Mission-Report-Arabian-Gulf-2020.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D50-Email-Correspondence-INDOPACOM-April-2025.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D51-Email-Correspondence-Pacific-Time-Zone-March-2023.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D52-Email-Correspondance-NA-August-2024.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D54-Mission-Report-Mediterranean-Sea-NA.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D55-Mission-Report-Syria-November-2016.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D56-Range-Fouler-Debrief-Arabian-Sea-August-2020.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D57-Mission-Report-Gulf-of-Aden-September-2020.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D58-Range-Fouler-Debrief-NA-October-2020.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D6-Mission-Report-Arabian-Gulf-2020.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D60-Mission-Report-Persian-Gulf-August-2020.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D61-Mission-Report-Persian-Gulf-August-2020.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D62-Mission-Report-Strait-of-Hormuz-September-2020.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D63-Mission-Report-Strait-of-Hormuz-October-2020.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D64-Mission-Report-Iran-November-2020.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D65-Mission-Report-Persian-Gulf-July-2020.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D7-Mission-Report-Arabian-Gulf-2020.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D74-Mission-Report-Syria-November-2023.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D75-Mission-Report-Gulf-of-Aden-July-2024.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/DOW-UAP-D8-Mission-Report-Djibouti-2025.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B1.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B1.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B10.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B10.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B11.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B11.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B12.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B12.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B13.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B13.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B14.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B14.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B15.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B15.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B16.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B16.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B17.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B17.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B18.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B18.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B19.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B19.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B2.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B2.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B20.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B20.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B21.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B21.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B22.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B22.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B23.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B23.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B24.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B24.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B3.pdf", "pages": 0, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B4.pdf", "pages": 0, "extraction": "djvu_txt", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B5.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B5.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B6.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B6.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B7.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B7.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B8.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B8.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "no_djvu_skipping_to_pdf_ocr", "name": "FBI-Photo-B9.pdf"}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/FBI-Photo-B9.pdf", "pages": 1, "extraction": "native_sparse", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/NASA-UAP-D1-Apollo-12-Transcript-1969.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/NASA-UAP-D2-Apollo-17-Transcript-1972.pdf", "pages": 6, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/NASA-UAP-D4-Apollo-11-Technical-Crew-Debriefing-1969.pdf", "pages": 4, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/NASA-UAP-D5-Apollo-17-Crew-Debriefing-for-Science-1973.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/NASA-UAP-D6-Apollo-17-Technical-Crew-Debriefing-1973.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/NASA-UAP-D7-Skylab-Technical-Crew-Debriefing-1973.pdf", "pages": 5, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/Serial 5 Redacted_Redacted.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/Serial-3_Redacted.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/Serial-4-Redacted_Redacted.pdf", "pages": 1, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/USPER-Statement-Redacted.pdf", "pages": 3, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/dod-aaro-uap-declassified-release-1/Western_US_Event_Slides_5.08.2026.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "processed", "url": "https://archive.org/download/declassified-aaro/AARO_Al_Taqaddam_Case_Resolution_Final.pdf", "pages": 2, "extraction": "djvu_txt", "hits": 0}
+{"event": "phase_complete", "phase": "phase2", "files": 116, "total_hits": 3}

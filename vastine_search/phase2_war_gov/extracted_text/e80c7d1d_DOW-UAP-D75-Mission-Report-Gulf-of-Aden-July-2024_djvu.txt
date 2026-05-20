@@ -1,0 +1,589 @@
+randon R. Tegtmeier 
+
+
+aff 
+Àl 
+
+
+e 2025 
+
+
+Misrep 10194673 
+
+
+Narrative 
+
+
+R TAIL NUMBER TOOK OFF FROM 
+C taá —  (|AT 140222ZJUL24 VIA AND ARRIVED ON STATION AT 
+140300ZJUL24. | 1.4a |UTILIZED| 14a ĮTHROUGHOUT MISSION BETWEEN HANDOVER 
+AND HANDBACK. FROM 140334ZJUL24 TO 140925ZJUL24 | 1.4a [CONDUCTED TARGET 
+DEVELOPMENT ISO NAVCENT IVO 38P MT 51/7.4al11[1.4a|(SEE ISR 1). [14a |JOBSERVED 1X 
+UAP AT 140517ZJUL24 IVO 38P MT 53) aj! 7[1.4a)(SEE UAP1). FROM 141041ZJUL24 TO 
+142130ZJUL24, | 4.4a |CONDUCTED TARGET DEVELOPMENT ISO AFCENT IVO 38P MV 24/7.4al 
+81[f.4a|(SEE ISR 2). [4.4a |CALLED OFF STATION AT 142142ZJUL24, [1.4aJHANDED BACK TO 
+THE [1.4a |AT 142238ZJUL24 AND LANDED AT 142259ZJUL24 VIA . FULL MOTION VIDEO WAS 
+EXPLOITED BY MISSION HOURS: [ 1.4a |IMINT HOURS: 
+TARGETS PROSECUTED: 1, 14a 
+
+
+RETASKED: FROM 141041ZJUL24 TO 142130ZJUL24, | 1.4a |CONDUCTED TARGET 
+
+
+DEVELOPMENT ISOOP| 14a JIVO 38P MV 24/; 4al81[7.4a|(SEE ISR 2). 
+SREO Mission Narrative 
+
+Admin 
+
+CLASSIFICATION 
+
+
+e Classification: S@@RET 
+
+e Associated Caveats: Raisya 
+
+e Classification Source (MS or Classification Guide ID): MULTIPLE SOURCES 
+e Declassification Date (YYYYMMDD): 20490714 
+
+
+OPERATION 
+
+
+e Operation: OPERATION 14a 
+e Domain: AIR 
+e Operations Center: 609th 
+
+
+[85 c, (by(6) 
+USCENTCOM MDR 25-0072 GLGRUAhl Oxeiamba 06/02/2025 000001 
+
+
+Approved for Release to AARO =m@is@tiûis 
+
+
+Fe ee EO 
+
+
+Major Command (MAJCOM): ACC 
+Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+Report Type: MISREP 
+Originator (Unit or Squadron): 124 ATKS 
+Submit Date: 
+
+
+MSNID 
+
+
+Tasking Order (ATO): 
+
+Mission Type: 
+
+ATO Mission Number: 
+Country Tasked: US - UNITED STATES 
+Service Tasked: A - AIR FORCE 
+
+
+Poc 
+POC 
+e Rankabc, (b)(6) 
+
+
+Full Name: 
+Unit: 124 ATKS 
+
+
+Wing: 132 Wing 
+Phone Number: 
+Email: 
+
+
+Service: Air Force 
+Operations Center: Other 
+
+
+QC 
+
+* Ranks, (b)(6) 
+
+° Full Name: 
+° Unit:[ 14a | 
+
+¢ Wing: 432 AEW 
+
+
+Phone Number:| 3.5c, (b)(6 
+Email: 3.5c, (b)(6 
+
+
+Service: Air Force 
+Operations Center: Other 
+
+
+APPROVER 
+
+
+USCENTCOM MDR 25-0072 
+
+
+Recommendation by MG Brandon R. Tegtmeier 
+
+
+NTC 
+
+
+ce 
+ATT 
+
+
+vl Chief of Sta 
+Recommended on: 2 June 2025 
+
+
+= 
+
+
+[85 c, (by(6) 
+
+
+SSRIS owl Fan 
+
+
+06/02/2025 000002 
+
+
+Approved for Release to AARO =i@ik@iin 
+
+
+Recommendation by MG Brandon R. Tegtmeier 
+ShGRneieee | /SCENTCOM Chief of Staff 
+Recommended on: 2 June 2025 
+
+
+e Rankggc, (b)(6) 
+
+e Full Names 5c, (b)(3), 130b, (b)(6) 
+
+e Unit: Unavailable 
+
+e Wing: 379 AEW 
+
+e Phone Number: 
+
+° Email: 
+
+
+e Service: Air Force 
+e Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+e Rank: 
+
+Full Name: 
+
+* Unit: 
+
+e Wing: 
+
+¢ Phone Number: 
+Email: 
+
+e Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+e Aircraft Callsign: 1.4a 
+
+
+[8c (by(6) 
+USCENTCOM MDR 25-0072 SUCHE EEG Goleta 06/02/2025 000003 
+
+
+Approved for Release to AARO -sfmtalektaiiately 
+
+
+Recommendation by MG Brandon R. Tegtmeier 
+SEGRE Rei SCENT COM Chief of Staff 
+Recommended on: 2 June 2025 
+
+
+——————— A AAA 
+
+
+¢ Air-to-Ground Wpn to Include Num of Each: 
+
+
+1.4g 
+
+
+Timeline 
+
+
+Takeoff 
+° Callsign: 
+
+
+e Number of Aircraft: 1 
+¢ Asset Type (Aircraft):{.4a, 1.4) 
+
+
+¢ Aircraft Tail Number(s): 
+¢ Takeoff Location (ICAO Code): 
+
+
+¢ Takeoff Time DTG: 
+’ 
+
+
+¢ Gentext/Additional Details: 
+e Mission Canceled: 
+
+
+Landing 
+
+
+¢ Last Land Location (ICAO Code): 
+e Last Land Time: 
+
+
+e Last Engine Shutdown Time: 14a 
+¢ Total Mission Time: 1.49 
+e Gentext/Additional Details: 
+
+
+ISR 
+
+
+e Time-on Station DTG: 
+e Time-off Station DTG: 
+
+
+e Aircraft Callsign: 1.4a 
+
+
++ Msn Type: 
+e Primary Sensor: FMV 
+
+
+Lo 85 c, (b)(6) 
+USCENTCOM MDR 25-0072 eHGR Reade RE 06/02/2025 000004 
+
+
+Approved for Release to AARO -aulmenbbebtensldataltes 
+
+
+e Sensors Available: 
+e Tasking Type: Planned 
+¢ Tasking or Request Number (JTAR#, AEM#, PRIH, or TIC#): NAVCENT / OPERATION 
+
+
+¢ BE Number (if NTISR): 
+
+
+e Tasked Start Point: 38P MT 51{1.4a]1 1[1.4a] 
+e Activity Description: ISR 
+
+e FMV or Image File Name (if NTISR): 
+
+¢ EEIs Observed: 
+
+¢ Number of EEIs: 
+
+e Global Campaign Plan: 
+
+
+GENTEXT/ISR 
+
+
+¢ Gentext: Giiiiaiai@niehGetemiiiyiiaiy ) COORDINATED WITH NAVCENT 124 
+MINUTES PRIOR TO TAKE OFF. PRECOORDINATION WAS EXCELLENT DUE TO RECEIVING 
+MISSION PRODUCTS 124 MINUTES BEFORE TAKE OFF. | 14a ARRIVED ON TARGET AT 
+
+
+140334ZJUL24 FOR OPERATION [4a] VO 38P MT 51[14a]1 [T2] 
+OBSERVED 1X UAP AT 140517ZJUL24 IVO 38P MT 53{1.4a|17|1.4a\(SEE UAP 1). AT 140925ZJUL24 
+[14a [WAS CLEARED OFF TARGET AND PROCEEDED TO NEXT TASKING. 
+
+
+ISR ASSET UTILIZATION 
+
+
+¢ Supported Unit: NAVCENT 
+
+e Supported Operation: OPERATION 1.4a 
+e Precoord Time: 124 MINUTES 
+
+¢ Precoord Effectiveness: EXCELLENT 
+
+
+WEATHER 
+¢ Weather: G#iiei@aeGreeiiat) WEATHER WAS NOT A FACTOR 
+
+
+EFFECTIVENESS 
+
+
+¢ Tasker: 
+e Intel Gap Filled?: 
+
+
+e Gentext: ines) 
+
+
+On Station 
+
+
+¢ Time On Station DTG: 140300:00ZJUL24 
+
+
+e Callsign: 
+¢ JTAR Number: 
+
+
+USCENTCOM MDR 25-0072 EESRE RE peer 06/02/2025 000005 
+
+
+Approved for Release to AARO ™=#@U@rarte 
+
+
+e Killbox (Location): 
+
+e Mission Type: 1.4a 
+
+e JTAC Callsign: 
+
+e Gentext/Additional Details: 
+¢ Did not Arrive On Station: 
+
+
+Off Station 
+
+
+e Time Off Station DTG: 
+e Total Time On Station: 
+e Gentext/Additional Details: 
+
+
+ISR 
+
+
+¢ Time-on Station DTG: 
+e Time-off Station DTG: 
+e Aircraft Callsign: 14a 
+
+e Msn Type: 
+
+e Primary Sensor: FMV 
+
+e Sensors Available: 
+
+e Tasking Type: Dynamic 
+
+¢ Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): AFCENT / OPERATION 
+¢ BE Number (if NTISR): 
+
+e Tasked Start Point: 38P MV 241.4a]8 1[1.4a] 
+e Activity Description: ISR 
+
+e FMV or Image File Name (if NTISR): 
+
+e EEIs Observed: 
+
+e Number of EEIs: 
+
+e Global Campaign Plan: 
+
+
+GENTEXT/ISR 
+
+
+COORDINATED WITH AFCENT 30 
+MINUTES PRIOR TO RETASKING. PRECOORDINATION WAS EXCELLENT DUE TO 
+RECEIVING MISSION PRODUCTS 30 MINUTES BEFORE RETASKING. [14a ARRIVED ON 
+
+
+TARGET AT[ 14a FOR OPERATION [1.4a_ I VO 38P MV 24) aal8 114a] 
+
+
+NSTR. AT 142130ZJUL24, [| 1.4a WAS CLEARED OFF TARGET AND RETURNED TO BASE. 
+
+
+ISR ASSET UTILIZATION 
+
+
+e Supported Unit: AFCENT 
+e Supported Operation: OPERATION 1.4a 
+
+
+USCENTCOM MDR 25-0072 GESGRER AEE FERE 06/02/2025 000006 
+
+
+Approved for Release to AARO ==@@Grt 
+
+
+¢ Precoord Time: 30 MINUTES 
+¢ Precoord Effectiveness: EXCELLENT 
+
+
+WEATHER 
+¢ Weather: ixtitb@ubiieigties) WEATHER DID NOT PREVENTED IMINT 
+
+
+EFFECTIVENESS 
+
+
+¢ Tasker: 
+¢ Intel Gap Filled?: 
+e Gentext: 
+
+
+UAP 
+
+
+Initial Contact DTG: 140517:00ZJUL24 
+
+UAP Event Type: UAP Incident 
+
+UAP Maneuverability Observations: STRAIGHT FLIGHT PATH AT SAME ALTI 
+UAP Response to Observer Actions: UNKNOWN 
+
+MDS Type / Asset Type:{.4a, 1.4) 
+
+Tail Number: 
+
+Friendly Aircraft Location: 38P MT 64/7.4a|53/1.4al 
+
+Friendly Aircraft Altitude/Depth: 
+
+Friendly Aircraft Trajectory: ALL 
+
+Observer Assessment of UAP: Benign 
+
+Friendly Aircraft Speed: 
+
+Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: NO 
+Third-party Observers and/or Reporters: 
+
+Friendly Aircraft State: 
+
+Training Range (If applicable): 
+
+Operational Range: 
+
+
+UAP Physical State: 
+Number of UAP Sighted: 
+
+
+UAP Propulsion Means: UNKNOWN 
+
+UAP Payload: 
+
+UAP Under Intelligent Control (yes/no; if yes, describe): UNKNOWN 
+
+UAP Signatures: 
+
+e UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): UNKNOWN ABOUT 
+ADVANCED CAPABILITIES AND/OR MATERIALS 
+
+e UAP RF Frequency: 
+
+¢ UAP RF Duration: 
+
+¢ UAP Event Serial Number: 1.4a 
+
+e UAP Effects on Persons: NO 
+
+
+USCENTCOM MDR 25-0072 See RSE TEOT AA 06/02/2025 000007 
+
+
+Approved for Release to AARO ==@ Gra 
+
+
+UAP Objects/Material Recovered (yes/no; if yes, describe): NO a 
+
+UAP Effects on Equipment: NONE 
+
+Full Nawreyd)(3)1300, (b)(6) 
+
+Rank/Grade: TSGT/E-5 
+
+Email: 
+
+Phone Number (VOSIP/STE): 
+
+Observer Engagement of UAP (yes/no; if yes, describe): NO 
+
+First Coordinate: 38P MT 53{1.4a]17|1.4al 
+
+First Seen Radius: 5 
+
+Last Accuracy: Estimated 
+
+Last Coordinate: 38P MT 22/1.4a/49{1.4al 
+
+Last Seen Radius: 5 
+
+Kinetic Altitude Accuracy: Estimated 
+
+Kinetic Altitude: LOW 
+
+Kinetic Depth Accuracy: Estimated 
+
+Kinetic Depth: UNKNOWN 
+
+Kinetic Velocity Accuracy: Estimated 
+
+Kinetic Velocity: 
+
+Kinetic Trajectory Accuracy: Estimated 
+
+Kinetic Trajectory: NW 
+
+UAP Date of DoD Acquisition: 140517:00ZJUL24 
+
+UAP Reaction to Observation, Interrogation, Engagement (yes/no; if yes, describe): 
+FOLLOWED THE UAP TILL THE DISTANCE BECAME TOO FAR TO FOLLOW 
+e UAP Anomalous Characteristics/ Behaviors: UAP'S SPEED WAS FASTER THAN THE 
+FLYING SPEED 
+
+e First Accuracy: Estimated 
+
+e Call Sign: 
+
+e UAP First Seen Location: 
+
+e UAP Last Seen Location: 
+
+¢ UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+
+
+GENTEXT/UAP 
+
+
+¢ UAP Description (e.g., size, shape, color, markings, recognizable features): UAP HAD 
+
+
+¢ Gentext (UAP Event Description): (@+thseb@neGriplaiae) 
+
+
+USCENTCOM MDR 25-0072 SER eee ewigreces 06/02/2025 000008 
+
+
+Approved for Release to AARO ™==&=@6-@arte: 
+
+

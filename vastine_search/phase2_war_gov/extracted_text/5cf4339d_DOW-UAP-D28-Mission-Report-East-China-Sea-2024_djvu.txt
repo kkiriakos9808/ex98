@@ -1,0 +1,483 @@
+SECRET//REL TO USA, FVEY 
+
+
+Misrep undefined-10431840 
+
+
+Narrative 
+
+
+(SECRET//REL TO USA, FVEY) DEPARTED OKAS AT 1740Z TO CONDUCT 
+ARMED OVERWATCH IVO 38SKC@6{(1)1.48)(1)1 KOI ARRIVED ON STATION AT 
+APPROXIMATELY 1930Z AND CHECKED IN WITH 
+PERFORMED A WEAPONS CALIBRATION, HAVING RELEASED 20x105mm, 101x30mm, 
+1xAGM- 176. ו‎ CREW OBSERVED AN UNIDENTIFIED AERIAL PHENOMENA 
+DURING ITS PGM SHOT (SEE UAP 1). WAS CLEARED OFF STATION AT 2323Z. 
+GFC INTENT MET. LANDED AT OKAS AT 00462. 
+
+
+(S/RELIDO) Mission Narrative 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+* Classification: SECRET 
+
+* Associated Caveats: REL TO USA, FVEY 
+
+* Classification Source (MS or Classification Guide ID): MS 
+* Declassification Date (Y YYYMMDD): 20490921 
+
+
+OPERATION 
+
+
+* Operation: INHERENT RESOLVE 
+
+* Domain: AIR 
+
+* Operations Center: 609th 
+
+* Major Command (MAJCOM): AFSOC 
+
+* Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+* Report Type: MISREP 
+* Originator (Unit or Squadron): SOTU 016 
+* Submit Date: 
+
+
+, EOIA Exemption (b)(6 
+
+
+SECRET//REL TO USA, FVEY 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 001 
+Approved for Release to AARO 
+
+
+SECRET//REL TO USA, FVEY 
+
+
+MSNID 
+
+
+* Tasking Order (ATO): HM 
+
+* Mission Type: ARMED OVERWATCH 
+
+e ATO Mission Number") 4a, (6)(1)1.49 
+
+* Country Tasked: US - UNITED STATES 
+* Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+Rank: CAPT 
+
+FulicNamer 130b, (b)(6) 
+
+Unit: 16 SOS 
+
+Wing: 27 SOW 
+
+Phone Numbers, b)(6) 
+Email: 
+Service: Air Force 
+
+Operations Center: Other 
+
+
+QC 
+
+
+Rank: SrA 
+
+Ful Nawe 30b, (b)(6) 
+
+Unit: Unavailable 
+
+Wing: 1 SOW 
+
+Phone NurmberóiA Exemptidn (b)(6) 
+
+Email: 
+
+
+Service: Air Force 
+Operations Center: Other 
+
+
+APPROVER 
+
+
+Rank: SSgt 
+
+Full NamerpiA Exemptions (b)(3), 130b] (b)(6) 
+
+Unit: ACF 
+
+Wing: 379 AEW 
+
+Phone Number; FOIA Exemption] (b)(6) 
+
+Email: 
+
+
+Service: Air Force 
+Operations Center: 609 CAOC 
+
+
+, EOIA Exemption (b)(6 
+
+
+SECRET//REL TO USA, FVEY 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 002 
+Approved for Release to AARO 
+
+
+SECRET//REL TO USA, FVEY 
+
+
+INGEST 
+
+
+Rank: 
+
+Full Name: 
+
+Unit: 
+
+Wing: 
+
+Phone Number: 
+Email: 
+
+Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+Aircraft Callsign: (JJP EA 
+
+Radar Name or Destination: AN/APN-241 
+
+Radar Software Load or Mission Data: AN/ALR-56M 
+Radar Warning Receiver (RWR) Name or Designator: ALR-56M 
+RWR Software Load or Mission Data: AAR-47 
+MWS Name or Designator: AAR-47 
+
+MWS Software Load or Mission Data: - 
+
+IRCM Name or Designator: AN-AAQ-24 
+
+IRCM Software Load or Mission Data: - 
+
+ECM Name or Designator: AAQ-24B 
+
+ECM Software Load or Mission Data: ALE-47 
+CMD Name or Designator: ALE-47 
+
+Chaff Designator: RR180 
+
+Num Chaff or Cartridges: 716 
+
+Flare Designator: MJU-71, MJU-66, M206 
+
+Num Flares: 240 
+
+Towed Decoy Name or Designator: - 
+
+Towed Decoy Software Load or Mission Data: - 
+Num Towed Decoys: - 
+
+Type of Radar-Guided AAM: - 
+
+Num Radar-Guided AAM: - 
+
+Type of IR-Guided AAM: - 
+
+Num IR-Guided AAM: - 
+
+Gun Name or Designator: 30MM, 105MM 
+
+Num Gun Rounds: 
+
+Air-to-Ground Wpn to Include Num of Each: 1.4(a) 
+TGT Pod Name or Designator: MX-25 
+
+Additional Avionics: GPS/SADL 
+
+
+SECRET//REL TO USA, FVEY 
+
+
+USCENTCOM MDR 25-0100 thru 25-0103 / /| 86 10/28/25 003 
+
+
+Approved for Release to AARO 
+
+
+SECRET//REL TO USA, FVEY 
+
+
+* Data Link: GATEWAY (IF BOTH) 
+* Gentext: 1020x30mm / 80x105mm 
+
+
+Timeline 
+
+
+Takeoff 
+
+
+* Callsign: (JEE 
+* Number of Aircraft: 1 
+* Asset Type (Aircraff):]1.4a, (b)(1)1.49 
+
+
+* Aircraft Tail Number(sy:1.4a, (b)(1)1.49 
+* Takeoff Location (ICAO Code): OKAS 
+
+
+* Takeoff Time DTG: 201740:00ZSEP24 
+* Mode 3 (IFF Codes): 
+
+* Gentext/A dditional Details: 
+
+* Mission Canceled: 
+
+
+Landing 
+
+
+* Last Land Location (ICAO Code): OKAS 
+
+* Last Land Time: 210046:00ZSEP24 
+
+* Last Engine Shutdown Time: 200101:00ZSEP24 
+* Total Mission Time: 7 hours 6 minutes 
+
+* Gentext/A dditional Details: 
+
+
+On Station 
+
+
+* Time On Station DTG: 201930:00ZSEP24 
+* Callsign: (JJ E 
+
+* JTAR Number: 
+
+* Killbox (Location): 
+
+* Mission Type: ARMED OVERWATCH 
+
+* JTAC Callsign: 
+
+* Gentext/A dditional Details: 
+
+* Did not Arrive On Station: 
+
+
+Off Station 
+
+
+* Time Off Station DTG: 202323:00ZSEP24 
+* Total Time On Station: 3 hours 53 minutes 
+* Gentext/Additional Details: 
+
+
+, EOIA Exemption (b)(6 
+
+
+SECRET//REL TO USA, FVEY 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 004 
+Approved for Release to AARO 
+
+
+SECRET//REL TO USA, FVEY 
+
+
+UAP 
+
+
+* Initial Contact DTG: 202027:59ZSEP24 
+
+* UAP Event Type: UAP Incident 
+
+* UAP Maneuverability Observations: UAP FLEW THROUGH SENSOR IN 
+BETWEEN MUNITION RELEASE AND MUNITION IMPACT 
+
+UAP Response to Observer Actions: NONE OBSERVED 
+
+MDS Type / Asset Typsci1.4a, (b)(1}1.49 
+
+Tail Number f1.4a, (b)(1)1.49 
+
+Friendly Aircraft Location: 385146-56|)1(1 48/3 
+
+Friendly Aircraft Altitude/Depth: FL130 
+
+Friendly Aircraft Trajectory: 096 STRAIGHT AND LEVEL 
+
+Observer Assessment of UAP: Benign 
+
+Friendly Aircraft Speed: 170 KIAS 
+
+Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: NO 
+Third-party Observers and/or Reporters: NO PARTIES REPORTED AN ADDITIONAL 
+AIRCRAFT IN THE AIRSPACE WITH ה‎ 
+
+* Friendly Aircraft State: 
+
+Training Range (If applicable): YES 
+
+Operational Range: AYN AL ASAD ROZ RAINDROP 
+
+UAP Physical State: Solid 
+
+Number of UAP Sighted: 
+
+UAP Propulsion Means: 
+
+UAP Payload: 
+
+UAP Under Intelligent Control (yes/no; if yes, describe): 
+
+UAP Signatures: IR SIGNATURE DETECTABLE BY MX-20 & MX-25 
+UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): NONE OBSERVED 
+UAP RF Frequency: 
+
+UAP RF Duration: 
+
+UAP Event Serial Number: 202027ZSEP2024-CENTCOM 
+
+UAP Effects on Persons: NO 
+
+UAP Objects/Material Recovered (yes/no; if yes, describe): NO 
+
+UAP Effects on Equipment: NONE 
+
+Full Named FOIA Exemptions (b)(3), 130b, (B)(6) 
+
+Rank/Grade: CAPTAIN 
+
+Email: 
+
+Phone Number (VOSIP/STE3; [FOIA Exemption (b)(6) 
+
+Observer Engagement of UAP (yes/no; if yes, describe): NO 
+
+First Coordinate: 38SKC30{(1)1.kaja)i ba 
+
+First Seen Radius: 
+
+Last Accuracy: Precise 
+
+Last Coordinate: 38SKC49\(1)1.4aJ(1)1 ha 
+
+Last Seen Radius: 
+
+Kinetic Altitude Accuracy: Estimated 
+
+
+, EOIA Exemption (b)(6 
+
+
+SECRET//REL TO USA, FVEY 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 005 
+Approved for Release to AARO 
+
+
+SECRET//REL TO USA, FVEY 
+
+
+Kinetic Altitude: 
+
+Kinetic Depth Accuracy: Estimated 
+
+Kinetic Depth: 
+
+Kinetic Velocity Accuracy: Estimated 
+
+Kinetic Velocity: 
+
+Kinetic Trajectory Accuracy: Estimated 
+
+Kinetic Trajectory: 
+
+UAP Date of DoD Acquisition: 210000:00ZSEP24 
+
+UAP Reaction to Observation, Interrogation, Engagement (yes/no; if yes, describe); NONE 
+OBSERVED; PATH OF MOVEMENT APPEARED PREDETERMINED AND NOT IN RESPONSE TO 
+1(1.43)(כ)‎ | S DETECTION 
+
+* UAP Anomalous Characteristics/ Behaviors: IT IS UNKNOWN AT THIS TIME WHETHER AN 
+OBJECT DETACHED ITSELF FROM THE PRIMARY UAP IMMEDIATELY BEFORE LEAVING 
+THE SENSOR FIELD OF VIEW. 
+
+* First Accuracy: Precise 
+
+* Call Sign: (DJE E 
+
+* UAP First Seen Location: 
+
+* UAP Last Seen Location: 
+
+* UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+
+
+GENTEXT/UAP 
+
+
+* UAP Description (e.g., size, shape, color, markings, recognizable features): UAP CREATED IR 
+LENS FLARE ON MX-20 & MX-25 SENSORS, INDICATING A SIGNIFICANT HEAT SOURCE. 
+THE UAP MOVED AT A HIGH RATE OF SPEED THROUGH THE SENSOR FIELD OF VIEW. THE 
+CREW MAINTAINED LASER ENERGY UNTIL THE MUNITION IMPACTED ITS DESIRED 
+TARGET. ה‎ DID NOT REOBSERVE THE UAP. 
+
+* Gentext (UAP Event Description): (S//REL TO USA, FVEY) ENTERED AYN AL 
+ASAD AIRBASE's (AAAB) RESTRICTED OPERATING ZONE (ROZ) RAINDROP AT 
+APPROXIMATELY 19302 TO CONDUCT A WEAPONS CALIBRATION. (OG) UE! 
+
+RECEIVED A CALL FOR FIRE AT APPROXIMATELY 2025Z TO EMPLOY AN AGM-176. AFTER 
+WEAPONS RELEASE, THE WEAPONS SYSTEMS OFFICER (WSO) AND COMBAT SYSTEMS 
+OFFICER (CSO) OBSERVED AN UNIDENTIFIED OBJECT "FLY" THROUGH THE AIRCRAFT 
+SENSORS AT A HIGH RATE OF SPEED. THE UAP CREATED AN IR LENS FLARE ON THE 
+MX-20 & MX-25 SENSORS, WHICH INDICATED A SIGNIFICANT HEAT SIGNATURE COMING 
+FROM THE OBJECT. IT IS UNKNOWN AT THIS TIME WHETHER AN OBJECT DETACHED 
+ITSELF FROM THE PRIMARY UAP IMMEDIATELY BEFORE LEAVING THE SENSOR FIELD OF 
+VIEW. THE CREW MAINTAINED LASER ENERGY UNTIL THE MUNITION IMPACTED ITS 
+DESIRED TARGET. (JØ NOT REOBSERVE THE UAP. 
+
+
+(S//REL) UAP EVENT SERIAL NUMBER IS CORRECT WITH THE EXCEPTION OF THE "CCMD 
+ASSIGNED NUMERICAL SEQUENCE," WHICH IS UNKNOWN AT THIS TIME. 
+
+
+, EOIA Exemption (b)(6 
+
+
+SECRET//REL TO USA, FVEY 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 006 
+Approved for Release to AARO 
+
+

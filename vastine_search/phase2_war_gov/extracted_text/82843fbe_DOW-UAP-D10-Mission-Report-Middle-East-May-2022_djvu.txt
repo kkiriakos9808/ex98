@@ -1,0 +1,469 @@
+Declassified by MG Richard A. Harrison 
+USCENTCOM Chi 
+
+
+f 
+LS aie ae sul sy Sete leprae an eae Declassified on: 7 October 2025 
+
+
+Misrep undefined-7473483 
+
+
+Narrative 
+
+
+AT 0246Z,| 14a |TOOK OFF FROM|__14a_| 
+AT oo ade OVER WITH THE LRE WITH FULLY MISSION CAPABLE SENSORS. 
+4a 
+
+
+AT 0958Z, BEGAN SIGINT COLLECTION. 
+
+
+FROM 0958Z TO 2036Z,| 1.4a |CONDUCTED TARGET DEVELOPMENT ON OP|_ 14a č | 
+AT 1514Z,| 14a [OBSERVED 1X UAP (SEE OBSERVATION 1). 
+
+
+AT 2036Z, RETURNED TO BASE. 
+AT 2036Z,| 1.4a STOPPED SIGINT COLLECTION. 
+AT 2257Z, HANDED BACK TO THE LRE. 
+
+
+FULL MOTION VIDEO WAS EXPLOITED BY DGS1. 
+
+
+AT 0004Z,[ 1.4a |LANDED AT [| 1.4a |WITH A LAST ENGINE SHUT-DOWN TIME OF 0014Z. 
+
+
+14a 1 IMINT TASKING PROSECUTED, 
+HOURS, 1 SIGINT TASKING PROSECUTED, 2 TOTAL TASKINGS PROSECUTED; 1 
+OBSERVATION 
+
+
+(SAEED) Mission Narrative 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+e Classification: S@@RET 
+
+¢ Associated Caveats: RE==@=66neaaly 
+
+e Classification Source (MS or Classification Guide ID): MS 
+e Declassification Date (YYYYMMDD): 20470506 
+
+
+OPERATION 
+
+
+USCENTCOM MDR 25-0093 / JS-250710-TM8S 10/20/25 001 
+Approved for Release to AARO 
+
+
+Declassified by MG Richard A. Harrison 
+USCENTCOM Chief of Staff 
+
+
+EROSSA EE e Declassified on: 7 October 2025 
+
+
+¢ Operation: INHERENT RESOLVE 
+
+e Domain: AIR 
+
+e Operations Center: 609th 
+
+e Major Command (MAJCOM): AFCENT 
+
+e Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+e Report Type: MISREP 
+
+
+e Originator (Unit or Squadron):| 14a | 
+
+
+e Submit Date: 
+
+
+MSNID 
+
+
+¢ Tasking Order (ATO): AB 
+e Mission Type: XCAS 
+
+
+* ATO Mission Number 
+
+
+e Country Tasked: US - United States 
+e Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+Rank: SSgt 
+
+
+Full Name%p)(3), 130b, (b)(8) 
+Unit] 4a | 
+
+
+e Wing: 432 AEW 
+
+
+e Phone Number:| — (b)(6) 
+Email: (b)(6) 
+
+
+Service: Air Force 
+Operations Center: 609 CAOC 
+
+
+OC 
+e Rank: SrA 
+
+
+e Full Name:) (b)(3), 130b, (b)(6) 
++ Unit 
+
+
+e Wing: 432 AEW 
+¢ Phone Number: (b)(6) 
+
+
+e Email (b)(6) 
+
+
+e Service: Air Force 
+
+
+USCENTCOM MDR 25-0093 / JS-250710-TM8S 10/20/25 002 
+Approved for Release to AARO 
+
+
+e Operations Center: 609 CAOC 
+
+
+APPROVER 
+
+
+Rank: SSgt 
+
+Full Name(b)(3), 130b, (b)(6) 
+
+Unit: ISRD 
+
+Wing: 379 AEW 
+
+Phone Number (b)(6) 
+
+oo E E 
+Service: Air Force 
+
+Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+e Rank: 
+
+Full Name: 
+
+e Unit: 
+
+e Wing: 
+
+¢ Phone Number: 
+Email: 
+
+e Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+e Aircraft Callsign] 14a | 
+
+
+e Radar Name or Destination: 
+
+e Radar Software Load or Mission Data: 
+
+e Radar Warning Receiver (RWR) Name or Designator: 
+RWR Software Load or Mission Data: 
+
+
+¢ MWS Name or Designator: 
+¢ MWS Software Load or Mission Data: 
+e IRCM Name or Designator: 
+e IRCM Software Load or Mission Data: 
+¢ ECM Name or Designator: 
+e ECM Software Load or Mission Data: 
+¢ CMD Name or Designator: 
+¢ Chaff Designator: 
+e Num Chaff or Cartridges: 
+(b)(6) 
+USCENTCOM MDR 25-0093 / JS-250710-TM8S 10/20/25 003 
+
+
+Approved for Release to AARO 
+
+
+Flare Designator: 
+
+Num Flares: 
+
+Towed Decoy Name or Designator: 
+Towed Decoy Software Load or Mission Data: 
+Num Towed Decoys: 
+
+Type of Radar-Guided AAM: 
+Num Radar-Guided AAM: 
+
+Type of IR-Guided AAM: 
+
+Num IR-Guided AAM: 
+
+Gun Name or Designator: 
+
+Num Gun Rounds: 
+
+
+e Air-to-Ground Wpn to Include Num of Each 1.4a 
+e TGT Pod Name or Designator: 
+
+e Additional Avionics} 14a | 
+
+¢ Data Link: 
+
+e Gentext: 
+
+Timeline 
+
+Takeoff 
+
+
+Number of Aircraft: 1 
+Asset Type (Aircraft) 4g 
+Aircraft Tail Number(s):| 1.4a 
+Takeoff Location (ICAO Code); 1.42 | 
+Takeoff Time DTG: 060246:00ZMAY22 
+Mode 3 (IFF Codes): 
+
+Gentext/A dditional Details: - 
+
+Mission Canceled: 
+
+
+On Station 
+
+
+Time On Station DTG: 060958:00ZMAY22 
+Callsign} 14a | 
+
+JTAR Number: - 
+
+Killbox (Location): - 
+
+Mission Type: REC\XCAS 
+
+JTAC Callsign: - 
+
+Gentext/A dditional Details: - 
+
+Did not Arrive On Station: 
+
+
+USCENTCOM MDR 25-0093 / JS-250710-TM8S 
+
+
+Approved for Release to AARO 
+
+
+Declassified by 
+USCENTCOM 
+Declassified on: 
+
+
+N> 
+
+
+MG Richard A. Harrison 
+P 
+
+
+ff 
+
+
+| 
+October 2025 
+
+
+10/20/25 004 
+
+
+Declassified by MG Richard A. Harrison 
+USCENTCOM Chief of Staff 
+GRGREt eee aera Declassified on: 7 October 2025 
+
+
+Off Station 
+e Time Off Station DTG: 062036:00ZMAY22 
+
+
+¢ Total Time On Station:{| 14a — ě ] 
+
+
+e Gentext/Additional Details: 
+
+
+Landing 
+
+
+e Last Land Location (ICAO Code) J 14a | 
+e Last Land Time: 070004:00ZMAY22 
+¢ Last Engine Shutdown Time: 070014:00ZMAY22 
+
+
+¢ Total Mission Time! ita 
+
+
+e Gentext/Additional Details: - 
+
+
+ISR 
+
+
+Time-on Station DTG: 060958:00ZMAY22 
+Time-off Station DTG: 062036:00ZMAY22 
+Aircraft Callsign:| 14a 
+
+Msn Type: REC\XCAS 
+
+Primary Sensor: FMV\SI 
+
+Sensors Available 1.4a 
+
+Tasking Type: PLANNED 
+
+Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): - 
+BE Number (if NTISR): - 
+
+Tasked Start Point: 38SMC54{1.4a94i_4al 
+
+Activity Description: TARGET DEVELOPMENT 
+FMV or Image File Name (if NTISR): - 
+
+EEIs Observed: 
+
+Number of EEIs: 
+
+
+GENTEXT/ISR 
+
+
+e Gentext: (HRGRERH RRO 44a | [CONDUCTED TARGET 
+DEVELOPMENT ONOP| 14a  |MISSION INTENT FOR THE TASKING WAS TO 
+REPORT ALL PERSONNEL, VEHICLES, WEAPONS, FOOTPATHS, COMMS EQUIPMENT, AND 
+OCCUPIED BDLS. AT 1515Z[1.4a |OBSERVED A POSSIBLE UAP IN ITS FOV IVO OF 
+38SMC54f44961.4a| (SEE OBVS 1). [14a CONDUCTED 14a ACTIVITY UNTIL RTB. 
+
+
+ISR ASSET UTILIZATION 
+
+
+¢ Supported Unit: MAG 
+
+
+¢ Supported Operation: OP) —t4as 
+
+
+USCENTCOM MDR 25-0093 / JS-250710-TM8S 10/20/25 005 
+Approved for Release to AARO 
+
+
+¢ Precoord Time: 240 MINUTES 
+¢ Precoord Effectiveness: SATISFACTORY 
+
+
+WEATHER 
+
+
+¢ Weather: GB@REeRitOesGeeetteas) DUST HINDERED MOST FMV COLLECTION OF 
+THE GROUND. 
+
+
+EFFECTIVENESS 
+
+
+¢ Tasker: 
+e Intel Gap Filled?: Yes 
+e Gentext: - 
+
+
+OBSERVATION 
+
+
+Observation DTG: 061514:00ZMAY22 
+Aircraft Callsign:| 14a — ] 
+Aircraft Location: 38SMC53)1.4a)6i1.4al 
+Aircraft Heading: - 
+
+Aircraft Altitude: 
+
+Aircraft Airspeed: - 
+
+Relative Bearing or Clock Position: - 
+Range: - 
+
+Killbox & Keypad: - 
+
+Observed Activity Location: 38SMC53\1.4a9611.4al 
+Observed Activity Description: 1X UAP 
+Method of Observation: FMV 
+
+EEIs Observed: 
+
+Number of EEIs: 
+
+
+GENTEXT/OBSERVATION 
+° Gentext: (SEGRE Heinesen) FROM 1514Z to 1934Z, 
+
+
+OBSERVED 5X UAP FLY ACROSS THE SCREEN. AT 1514Z| 14a [OBSERVED A UAP WITH THE 
+VISRECCE OF A POSSIBLE| 14a _|MISSILE FLY ACROSS THE FOV IVO 38SMC53i.4a9611.4al 
+
+| 1.44 PROCEEDED TO SEE 4X OTHER UAPS IN THEIR FOV UNTIL 1934Z. ALL 4X REMAINING 
+UAP FIT CLOSER TO THE PROFILE OF POSSIBLE BIRDS. 
+
+
+WEATHER 
+
+
+¢ Weather: SBGREP REE Oe era) DUST HINDERED MOST FMV COLLECTION OF 
+THE GROUND. 
+
+
+USCENTCOM MDR 25-0093 / JS-250710-TM8S 10/20/25 006 
+Approved for Release to AARO 
+
+

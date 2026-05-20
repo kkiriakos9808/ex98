@@ -1,0 +1,457 @@
+Misrep undefined-8584059 
+
+
+Narrative 
+
+
+(SHREE-PO-USA- FYE) 1 1901ZMAR23 -[__1.4a_ _](-14a |FLT), A 2-SHIP OF F-16CM, TOOK 
+OFF FROM PRINCE SULTAN AIR BASE (OEPS) ISO OPERATION INHERENT RESOLVE [_1.4a_] 
+
+
+FLT WAS FRAGGED TO CONDUCT DCA IN THE ESSA (2100-0000). MISSION WAS FLOWN AS 
+FRAGGED. 
+
+
+SREE FOUA TVET 2007Z-[1.4a_]FLT ENTERED IZ AIRSPACE. NFTR. 
+
+
+(RETOS AEE 2058Z - FLT ENTERED SY AIRSPACE AND CHECKED ONSTA W/ 
+KINGPIN TO CONDUCT DCA IN THE ESSA. 
+
+
+—(SHNE}-2302Z -[1.4a |FLT OBSERVED MULTIPLE POSS UAPS. (SEE UAP) 
+
+
+~(SEREL-FO-USA-EVESS 00002 - FLT CHECKED OFFSTA W/ KINGPIN AND PROCEEDED 
+TO RTB (OEPS). NSTR. 
+
+
+“~(SREL-FO-USt- EVES -0046Z FLT EXITED IZ AIRSPACE. 
+{SPE FOU SA EVE 0148Z - [44a |FLT LANDED AT OEPS W/ ESD AT 0215Z. NFTR./ 
+
+
+-(SAREETDO} Mission Narrative 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+e Classification: SEGREF 
+
+¢ Associated Caveats: NOFORN™ 
+
+e Classification Source (MS or Classification Guide ID): MS 
+e Declassification Date (YYY YMMDD): 20480401 
+
+
+OPERATION 
+¢ Operation: INHERENT RESOLVE 
+
+
+3.5c, FOIA Exemption (bX6 
+of ECRE EY NOFORN— 
+
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 
+Approved for Release to AARO 
+
+
+10/17/25 001 
+
+
+e Domain: AIR 
+
+e Operations Center: 609th 
+
+e Major Command (MAJCOM): AFCENT 
+
+e Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+e Report Type: MISREP 
+e Originator (Unit or Squadron): 77 EFS 
+¢ Submit Date: 
+
+
+MSNID 
+
+
+e Tasking Order (ATO): MT 
+
+e Mission Type: DCA 
+
+¢ ATO Mission Number:[__1.4a__| 
+
+e Country Tasked: US - UNITED STATES 
+e Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+e Rank: ILT 
+
+° FaulANanagenptions (b)|3), 130b, (b)(6) 
+
+e Unit: 77 EFS 
+
+¢ Wing: 378 AEW 
+
+¢ Phone Number;Foia Exemption [b)(6) 
+
+e Email 
+
+
+e Service: Air Force 
+e Operations Center: 609 CAOC 
+
+
+QC 
+e Rank: SSgt 
+
+
+° Full. Nampey Exemptions (b)(3), 130b, (b)(6) 
+
+e Unit: Unavailable 
+
+¢ Wing: 378 AEW 
+
+¢ Phone Numbese[Foia Exemption b)\6) 
+
+° Email:|_____3.5¢, FOIA Exemption (by) 
+e Service: Air Force 
+
+e Operations Center: 609 CAOC 
+
+
+3.5c, FOIA Exemption (b)(6 
+
+
+SEGREFDNOFORN™ 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 002 
+Approved for Release to AARO 
+
+
+APPROVER 
+
+
+Rank: TSgt 
+
+Ful Nampezkemptions (b)(3)] 130b, (b)(6) 
+Unit: Unavailable 
+
+Wing: Other 
+
+Phone Number; FOIA Exemption|(by(6) 
+Email: 
+Service: Air Force 
+
+Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+Rank: 
+
+Full Name: 
+
+Unit: 
+
+Wing: 
+
+Phone Number: 
+Email: 
+
+Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+Aircraft Callsign: 
+
+Radar Name or Destination:[1.4a, 1.4g] 
+
+Radar Software Load or Mission Data: 8070 / MMC 7.3 
+Radar Warning Receiver (RWR) Name or Designator: ALR-56M 
+RWR Software Load or Mission Data: 102 / SY0730 
+MWS Name or Designator: 
+
+MWS Software Load or Mission Data: 
+
+IRCM Name or Designator: 
+
+IRCM Software Load or Mission Data: 
+
+ECM Name or Designator: ALQ-184 
+
+ECM Software Load or Mission Data: C01856 
+
+CMD Name or Designator: ALQ-213 
+
+Chaff Designator: RR-180 
+
+Num Chaff or Cartridges: 60 
+
+Flare Designator: MJU-53, MJU-66 
+
+Num Flares: 45 
+
+Towed Decoy Name or Designator: ALE-50 
+
+
+3.5c, FOIA Exemption (bX6 
+
+
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 003 
+
+
+Approved for Release to AARO 
+
+
+e Towed Decoy Software Load or Mission Data: MTP AA51 
+¢ Num Towed Decoys: 2 
+
+¢ Type of Radar-Guided AAM: AIM-120 
+
+¢ Num Radar-Guided AAM: 2 
+
+¢ Type of IR-Guided AAM: AIM-9X 
+
+e Num IR-Guided AAM: 2 
+
+e Gun Name or Designator: M61A1 
+
+¢ Num Gun Rounds: 510 
+
+¢ Air-to-Ground Wpn to Include Num of Each: 1.4a 
+¢ TGT Pod Name or Designator: SNIPER LDP 
+
+¢ Additional Avionics: HTS-P R7.85 
+
+Data Link: LINK 16 
+
+Gentext: 
+
+
+ACEQUIP 
+
+
+e Aircraft Callsign: 
+
+
+¢ Radar Name or Destination 
+
+¢ Radar Software Load or Mission Data: 8070 / MMC 7.3 
+Radar Warning Receiver (RWR) Name or Designator: ALR-56M 
+e RWR Software Load or Mission Data: 102 / SY0730 
+
+¢ MWS Name or Designator: 
+
+¢ MWS Software Load or Mission Data: 
+
+¢ IRCM Name or Designator: 
+
+e IRCM Software Load or Mission Data: 
+
+¢ ECM Name or Designator: ALQ-184 
+
+e ECM Software Load or Mission Data: C01856 
+
+¢ CMD Name or Designator: ALQ-213 
+
+¢ Chaff Designator: RR-180 
+
+e Num Chaff or Cartridges: 60 
+
+e Flare Designator: MJU-53, MJU-66 
+
+e Num Flares: 45 
+
+° Towed Decoy Name or Designator: ALE-50 
+
+° Towed Decoy Software Load or Mission Data: MTP AAS1 
+¢ Num Towed Decoys: 2 
+
+¢ Type of Radar-Guided AAM: AIM-120 
+
+¢ Num Radar-Guided AAM: 2 
+
+¢ Type of IR-Guided AAM: AIM-9X 
+
+e Num IR-Guided AAM: 2 
+
+¢ Gun Name or Designator: M61A1 
+
+¢ Num Gun Rounds: 510 
+
+
+Air-to-Ground Wpn to Include Num of Each:| ta 
+
+
+TGT Pod Name or Designator: SNIPER LDP 
+
+
+3.5c, FOIA Exemption (bX6) 
+
+
+SECRETINOFCRN— 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 004 
+Approved for Release to AARO 
+
+
+e Additional Avionics: HTS-P R7.85 
+¢ Data Link: LINK 16 
+¢ Gentext: 
+
+
+Timeline 
+
+
+Takeoff 
+
+
+° Callsign] 14a ] 
+
+¢ Number of Aircraft: 2 
+
+¢ Asset Type (Aircraft)] 1.42, 1.49 | 
+
+e Aircraft Tail Number(s); 1.4a, 1.49 | 
+
+
+¢ Takeoff Location (CAO Code): OEPS 
+e Takeoff Time DTG: 311901:00ZMAR23 
+e Mode 3 (IFF Codes): 6266 
+
+e Gentext/Additional Details: (U) NSTR. 
+e Mission Canceled: 
+
+
+Landing 
+
+
+¢ Last Land Location (ICAO Code): OEPS 
+
+¢ Last Land Time: 010148:00ZAPR23 
+
+¢ Last Engine Shutdown Time: 010215:00ZAPR23 
+e Total Mission Time: 6 hours 47 minutes 
+
+¢ Gentext/Additional Details: (U) NSTR. 
+
+
+On Station 
+
+
+¢ Time On Station DTG: 312058:00ZMAR23 
+° Callsign:| 14a | 
+
+¢ JTAR Number: - 
+
+e Killbox (Location): ESSA 
+
+e Mission Type: DCA 
+
+¢ JTAC Callsign: KINGPIN 
+
+e Gentext/Additional Details: (U) NSTR. 
+
+e Did not Arrive On Station: 
+
+
+Off Station 
+
+
+• Time Off Station DTG: 010000:00ZAPR23 
+¢ Total Time On Station: 3 hours 2 minutes 
+e Gentext/Additional Details: 
+
+
+3.5c, FOIA Exemption (b)(6) 
+
+
+-SE CREFINOVORN— 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 005 
+Approved for Release to AARO 
+
+
+UAP 
+
+
+Initial Contact DTG: 312302:05ZMAR23 
+
+MDS Type / Asset Types 1.4a, 1.49 | 
+
+e Tail Numberd 14a, 1.4g] 
+
+¢ Friendly Aircraft Location: 37SGA 11 4al7 41 4al 
+¢ Friendly Aircraft Altitude/Depth: FL265 
+
+° Friendly Aircraft Speed: 293 
+
+¢ Friendly Aircraft State: N/A 
+
+¢ Training Range (If applicable): 
+
+¢ Operational Range: NE OF RLZ 
+
+e UAP Physical State: 
+
+¢ Number of UAP Sighted: POSS 10X-20X 
+
+e UAP Signatures: No 
+
+e UAP RF Frequency: 
+
+¢ UAP RF Duration: 
+
+¢ UAP Effects on Persons: (U) NONE. 
+
+° Full Name:[3.5c, FOIA Exemption (6)6)] 
+
+° Email: 
+
+° Phone Number (VOSIP/SBEQ;FOIA Exemption|(b)(6) 
+e UAP First Seen Location: DATA MASKED 
+
+¢ UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): FL600+ 
+
+
+GENTEXT/UAP 
+
+
+¢ UAP Description (e.g., size, shape, color, markings, recognizable features): (S/NF}Y STARTING AT 
+2302:05Z[1.4a |FLT OBSERVED SEVERAL BRIGHT OBJECTS MANUEVERING QUICKLY 
+WEST TO EAST NE OF RLZ[_1.4a ]FLT WOULD OBTAIN POSS UAP ON TARGETING POD (TV 
+MODE) FOR APPROX 20S BEFORE OBJECT WOULD BECOME DIM AND DISAPPEAR FROM 
+TARGETING POD. NONE OF THE OBJECTS WERE SEEN IN ANY FORMATIONS AS 
+PREVIOUSLY SEEN IN PRIOR SORTIES. NFTR. 
+
+
+ANALYST COMMENT: 14a |FLT COMPARED TARGETING POD BETWEEN POSS UAP AND 
+STAR. RESULTS WERE DIFFERENT. 
+
+
+3.5c, FOIA Exemption (b){6) 
+
+
+=—=SECREENOEORN. 
+MDR 25-0094 thru MDR 25-0099 / JS-250710-TM8S 10/17/25 006 
+Approved for Release to AARO 
+
+

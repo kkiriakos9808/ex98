@@ -1,0 +1,571 @@
+Misrep undefined-10055709 
+
+
+Narrative 
+
+MGLSRERCNGESGRSE= 
+
+AT 21002Z, (OGRE TOOK OFF FROM OMAM VIA SLR. [Ji PROCEEDED TO 
+FRAGGED TASKING. 
+
+
+AT 1822Z, QIQNES WAS 7-LINED. DID NOT ARRIVE ON-STATION DUE TO WX RTB (SEE 
+ON/OFF STATION 1). 
+
+
+AT 2256Z, MNES CONDUCTED A NON-INTERFERENCE BASIS TASKING (SEE NIB 1). 
+AT 0444Z, CONDUCTED A NON-INTERFERENCE BASIS TASKING (SEE NIB 2). 
+AT 0457Z, DURING RTB DETECTED 1X UAP (SEE UAP 1). 
+
+
+AT 0405Z, RETURNED TO BASE. AT 0713Z, CONDUCTED SLR AND LANDED AT 
+OMAM. 10:13 MISSION HOURS. 
+
+
+sn Ai ee ea Cat 
+
+
+Gilet Mission Narrative 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+e Classification: Gaga 
+
+e Associated Caveats: @R@Ra 
+
+e Classification Source (MS or Classification Guide ID): MS 
+e Declassification Date (YYYYMMDD): 20490606 
+
+
+OPERATION 
+
+
+¢ Operation: ENDURING SENTINEL 
+e Domain: AIR 
+e Operations Center: 609th 
+
+
+i FOIA Exemption (b)(6 
+
+
+SS ae 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 001 
+Approved for Release to AARO 
+
+
+e Major Command (MAJCOM): AFSOC 
+e Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+e Report Type: MISREP 
+e Originator (Unit or Squadron): 3 SOS 
+e Submit Date: 
+
+
+MSNID 
+
+
+¢ Tasking Order (ATO): DK 
+e Mission Type: ISR 
+
+
+e ATO Mission Number: 
+e Country Tasked: US - UNITED STATES 
+e Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+Rank: SrA 
+
+FulbSa@m@a| Exemptions (b)(3), 180b, (b)(6) 
+
+Unit: Unavailable 
+
+Wing: 27 SOW 
+
+Phone Numbers Exemptibn (b)(6) 
+
+Email: 
+
+
+Service: Air Force 
+Operations Center: 609 CAOC 
+
+
+QC 
+
+
+Rank: AIC 
+
+Fulk anma [Exemptions (b)(3), 130b, (b)(6) 
+
+Unit: 56 SOIS 
+
+Wing: 27 SOW 
+
+Phone Numberuia Exemptibn (b)(6) 
+
+Email: 
+
+
+Service: Air Force 
+Operations Center: 609 AOC Det 1 
+
+
+APPROVER 
+f FOIA Exemption (b)(6 
+| Ree E 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 002 
+
+
+Approved for Release to AARO 
+
+
+Rank: SrA 
+
+Full Names 30b, (b)(6) 
+
+Unit: Unavailable 
+
+Wing: 379 AEW 
+
+Phone Numbers, b)(6) 
+
+Email: 
+Service: Air Force 
+
+Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+e Rank: 
+
+Full Name: 
+
+* Unit: 
+
+e Wing: 
+
+¢ Phone Number: 
+Email: 
+
+e Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+e Aircraft Callsign i 
+
+
+Radar Name or Destination: 
+
+Radar Software Load or Mission Data: 
+Radar Warning Receiver (RWR) Name or Designator: 
+RWR Software Load or Mission Data: 
+
+MWS Name or Designator: 
+
+MWS Software Load or Mission Data: 
+
+IRCM Name or Designator: 
+
+IRCM Software Load or Mission Data: 
+
+ECM Name or Designator: 
+
+ECM Software Load or Mission Data: 
+
+CMD Name or Designator: 
+
+Chaff Designator: 
+
+Num Chaff or Cartridges: 
+
+Flare Designator: 
+
+Num Flares: 
+
+Towed Decoy Name or Designator: 
+
+Towed Decoy Software Load or Mission Data: 
+
+
+í FOIA Exemption (b)(6 
+
+
+a] 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 003 
+Approved for Release to AARO 
+
+
+e Num Towed Decoys: 
+
+¢ Type of Radar-Guided AAM: 
+
+e Num Radar-Guided AAM: 
+
+¢ Type of IR-Guided AAM: 
+
+e Num IR-Guided AAM: 
+
+e Gun Name or Designator: 
+
+e Num Gun Rounds: 
+
+e Air-to-Ground Wpn to Include Num of Each: 
+e TGT Pod Name or Designator: AN/DAS-1 
+e Additional Avionics: AH/GMESH/SF 
+Data Link: LINK 16 
+
+Gentext: 
+
+
+Timeline 
+
+
+Takeoff 
+e Callsign: (JJO E 
+
+
+¢ Number of Aircraft: 1 
+
+e Asset Type (Aircragp)1)1.4a, (b)(1)1.49 
+
+e Aircraft Tail Numbey(s)r.4a, (6)(1)1.4g 
+
+¢ Takeoff Location (ICAO Code): OMAM 
+¢ Takeoff Time DTG: 062100:00ZJUN24 
+e Mode 3 (IFF Codes): 34563 
+
+e Gentext/Additional Details: 
+
+e Mission Canceled: 
+
+
+Landing 
+
+
+e Last Land Location (ICAO Code): OMAM 
+
+e Last Land Time: 070713:00ZJUN24 
+
+e Last Engine Shutdown Time: 070723:00ZJUN24 
+¢ Total Mission Time: 10 hours 13 minutes 
+
+e Gentext/Additional Details: 
+
+
+On Station 
+
+
+¢ Time On Station DTG: 
+e Callsign: (S/F 
+
+¢ JTAR Number: - 
+
+e Killbox (Location): - 
+
+e Mission Type: ISR 
+
+
+i FOIA Exemption (b)(6 
+
+
+perem a] 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 004 
+Approved for Release to AARO 
+
+
+e JTAC Callsign: ITC 
+
+
+e Gentext/Additional Details: (ee 
+AT 1822Z, WAS 7-LINED. DID NOT ARRIVE ON-STATION DUE TO WX RTB AT 0405Z. 
+
+
+ete Rear e aan ena mas eer aaa 
+¢ Did not Arrive On Station: On 
+
+
+Off Station 
+
+
+¢ Time Off Station DTG: 
+¢ Total Time On Station: 
+e Gentext/Additional Details: 
+
+
+NIB 
+
+
+Earliest Time Intelligence of Value: 062256:00ZJUN24 
+
+Latest Time Intelligence of Value: 062330:00ZJUN24 
+
+NIB ID: - 
+
+ISR Support or Effect: FMV 
+
+Target Name: 
+
+Location of Interest (LOD: - 
+
+Location (MGRS): 40RGM8&6j(1)1.4al(1)1 ha 
+
+Requested Classification of Reports: SEGRETARIE ON rE 
+
+Dissemination POCs or Common File: - 
+
+° EEIs: aes tenes eae) 
+
+A. BEGIN SCANS AT 75NM WEST, NORTH, AND EAST OF SP FOR DHOWS TRANSITING IN 
+THE DIRECTION OF SP 
+
+B. PROVIDE SITREP WITH FLAG STATUS, FLAG, OR NO FLAG VISIBLE AND COUNTRY OF 
+FLAG (IF POSSIBLE), COORDINATES AND OBSERVED ACTIVITY. 
+
+C. CALL OUT ANY IDENTIFIABLE EQUIPMENT, COMMS EQUIPMENT, PERSONS WEAPONS, 
+CARGO ON BOARD TO INCLUDE CANCAS COVERED ITEMS 
+
+
+RESSRS TIERE s 
+
+
+GENTEXT/NIB 
+
+
+* Gentext: GBGRER Reese 
+UPON ARRIVAL TO SP AT 2256Z, QE OBSERVED NO PERSONNEL OR VEHICLE ACTIVITY. 
+BETWEEN 2257Z-2330Z, RIMES CONDUCTED SCANS IVO THE SP AND PROVIDED CALLS ON 
+ANY DHOW ACTIVITY. ITC INTENT MET. 
+
+
+BSR S a aaa) 
+
+
+UAP 
+
+
+¢ Initial Contact DTG: 070457:00ZJUN24 
+
+
+f FOIA Exemption (b)(6 
+
+
+pe = aaa 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 005 
+Approved for Release to AARO 
+
+
+UAP Event Type: UAP Incident 
+UAP Maneuverability Observations: FLYING STRAIGHT JUST OVER THE WATER AT SPEED 
+
+
+OF 140KNOTS 
+
+
+UAP Response to Observer Actions: NO CHANGE 
+
+MDS Type / Asset Type;{.4a, (b)(1)1.49 
+
+Tail Number f1.4a, (6)(1)1.4g 
+
+Friendly Aircraft Location: 40RFM@6\(1)1/48\(1)1.ha 
+
+Friendly Aircraft Altitude/Depth: 23,999FT 
+
+Friendly Aircraft Trajectory: 294 
+
+Observer Assessment of UAP: Benign 
+
+Friendly Aircraft Speed: 163 KNOTS 
+
+Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: NO 
+Third-party Observers and/or Reporters: - 
+
+Friendly Aircraft State: 
+
+Training Range (If applicable): N/A 
+
+Operational Range: - 
+
+UAP Physical State: Solid 
+
+Number of UAP Sighted: 
+
+UAP Propulsion Means: UNKNOWN 
+
+UAP Payload: 
+
+UAP Under Intelligent Control (yes/no; if yes, describe): 
+UAP Signatures: - 
+
+UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): NO 
+UAP RF Frequency: - 
+
+UAP RF Duration: - 
+
+UAP Event Serial Number: 060457ZJUN2024-CENTCOM 
+UAP Effects on Persons: NO 
+
+UAP Objects/Material Recovered (yes/no; if yes, describe): NO 
+UAP Effects on Equipment: - 
+
+Full Namee [FOIA Exemptions (b)(3), 130b, (b)(6) 
+
+Rank/Grade: E-4 
+
+Email: 
+
+Phone Number (VOSIP/SEE iA Exemptidn (b)(6) 
+
+Observer Engagement of UAP (yes/no; if yes, describe): NO 
+First Coordinate: 40RFM46\(1)1.4@\(4)1.4a 
+
+First Seen Radius: 
+
+Last Accuracy: Estimated 
+
+Last Coordinate: 40QFM98)(1)1.4dj(1)1.4a 
+
+Last Seen Radius: 5 
+
+Kinetic Altitude Accuracy: Estimated 
+
+
+e Kinetic Altitude: - 
+e Kinetic Depth Accuracy: Estimated 
+e Kinetic Depth: - 
+O otio b)(6 
+SSeS 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 006 
+
+
+Approved for Release to AARO 
+
+
+Kinetic Velocity Accuracy: Estimated 
+
+Kinetic Velocity: 140 KNOTS 
+
+Kinetic Trajectory Accuracy: Estimated 
+
+Kinetic Trajectory: - 
+
+UAP Date of DoD Acquisition: 070457:00ZJUN24 
+
+UAP Reaction to Observation, Interrogation, Engagement (yes/no; if yes, describe): NO 
+UAP Anomalous Characteristics/ Behaviors: 
+
+First Accuracy: Precise 
+
+Call Sign: 
+
+UAP First Seen Location: 
+
+UAP Last Seen Location: 
+
+UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+
+
+GENTEXT/UAP 
+
+
+¢ UAP Description (e.g., size, shape, color, markings, recognizable features): BBGRE POOR 
+GLOWING HOT SPHERICAL UNIDENTIFIED OBJECT WITH A VERTICAL UNWAVERING 
+CYLINDRICAL POLE/BAR ATTACHED ON THE BOTTOM OF THE OBJECT POSS REFLECTION 
+FROM THE OBJECT IN THE WATER, MOVING AT 140KNOTS 
+
+RRC REE SRe eI 
+
+
+e Gentext (UAP Event Description): GEGREENGEORAD 
+DURING RTB AT 0457Z, puis OBSERVED 1X UAP WHILE TRANSITING OVER 
+
+
+40RFM46\(1)1.4@\(1)1 LYING AT AN ALTITUDE OF 23,999FT MSL AND SPEED OF 163KTS. 
+CERRO Rn 
+
+
+NIB 
+
+
+Earliest Time Intelligence of Value: 070444:00ZJUN24 
+
+Latest Time Intelligence of Value: 070548:00ZJUN24 
+
+NIB ID: - 
+
+ISR Support or Effect: FMV 
+
+Target Name: 
+
+Location of Interest (LOD: - 
+
+Location (MGRS): 40RFM48)(1)1.4@\(1)1.ha 
+
+Requested Classification of Reports: S@GRB eens 
+
+Dissemination POCs or Common File: - 
+
+°. EEls: Gaaieeieepeae eas 
+
+A. BEGIN SCANS AT 75NM WEST, NORTH, AND EAST OF SP FOR DHOWS TRANSITING IN 
+THE DIRECTION OF SP 
+
+B. PROVIDE SITREP WITH FLAG STATUS, FLAG, OR NO FLAG VISIBLE AND COUNTRY OF 
+FLAG (IF POSSIBLE), COORDINATES AND OBSERVED ACTIVITY. 
+
+C. CALL OUT ANY IDENTIFIABLE EQUIPMENT, COMMS EQUIPMENT, PERSONS WEAPONS, 
+CARGO ON BOARD TO INCLUDE CANCAS COVERED ITEMS 
+
+
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 007 
+Approved for Release to AARO 
+
+
+aa eg a pee) 
+
+
+GENTEXT/NIB 
+
+
+* Gentext: ikiii a) 
+UPON ARRIVAL TO SP AT 0444Z, Buug OBSERVED NO PERSONNEL OR VEHICLE ACTIVITY. 
+
+
+BETWEEN 0445Z-0548Z, QUEE CONDUCTED SCANS IVO THE SP AND PROVIDED CALLS ON 
+ANY DHOW ACTIVITY. ITC INTENT MET. 
+
+
+EEG e 
+
+
+i FOIA Exemption (b)(6 
+
+
+Eee eae 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 008 
+Approved for Release to AARO 
+
+

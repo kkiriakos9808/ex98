@@ -1,0 +1,75 @@
+iaraaaeasa n ubi 
+Range Fouler Debrief Form fee veiw) 
+
+
+Please complete this form to the best of your ability. If you do not have the requested information, 
+please leave the field blank. If there was more than one "group," please report each on a separate 
+form for data collection purposes. You should receive a response within 5 business days. 
+
+
+Last Name, First Name Rank Squadron SIPR Email Address Crew Position 
+
+
+0-3 77 EFS 
+
+
+This information is for contact only. SPEAR sanitizes all reports of identifying information. 
+Absolutely no identifying information for aircrew or squadron will be recorded for analysis 
+
+
+10/27/20 01:12:21 Night DCA No 
+Date (mm/dd/yy) Time of detection Day/Night Side No. Bune Mission Description (CAS, BFM, etc) LFE? 
+(hh:mm:ss Z) 
+126000 No 
+Contact Working Area Contact Latitute NS Contact Longitude EW Contact Altitude Altitude Wind Dir at Wind 
+(Ex: W-72 1A) (DD:MM:SS) (DD:MM:SS) (Ex: 22000) Constant? — Speed 
+"rom 
+Please attempt to determine a Lat / Long for the contact at initial detection. We recommend 
+using JMPS to reference the sensor-derived bearing and range relative to the bullseye you had Was the contact moving? Yes 
+in use. If that method is not available, any reasonable derivation of location will work, but please 
+be as specific as possible and make a note in the comments section. These locations may be ie 
+used to cue other means of tracking. e  UB0IZ0 
+(Ex. 090/15) 
+Radar Equipped: Other AIM-9x Self-Track: LJ Please check all that apply: 
+Stable Trackfile?: Yes ATFLIR Autotrack: LJ Round: [-] Moving Parts: [—] 
+i à Square: [_] Metallic: 
+# of Contacts in "Group": 2 Tally Achieved: 
+ane y Markings: | 
+EA Indications (Check all that apply): Tantik o 
+
+
+ECM Letter False Other/ CNREE I, 
+Are ldentifier  Trackfiles Ambiguous \pparent Propuision[ _ | 
+
+
+Please use the field below to describe the contact and any interaction in your own words with as much 
+detail as possible. Please be sure to include any detail not included in questions above. 
+
+
+KINGPIN DIRECTED ID OF UNKNOWN CONTACT| 14a OBTAINED RADAR LOCK AND TARGET 
+POD VIDEO BUT UNABLE TO GET CLOSER THAN 16.9NM TO GET A BETTER ID. THE TARGET POD 
+SHOWED 2 IR SIGNIFICANT CONTACTS. ONE RANGE FOULER WAS CIRCLING AROUND THE 
+OTHER. IN 1/30TH OF A SECOND, THEY WERE GONE. TALLY ACHIEVED WAS 2X RED BLINKING 
+STROBES AND NOISE JAMMING WAS RECIEVED. NOISE JAMMING WAS INDICATED BY TWO 
+CHEVRONS. 
+
+
+FIRST DETECTION OF THE RANGE FOULERS WERE AT B/E ZIM 248/17 { 14a | 
+
+
+Don't use the purple "submit" button! Save this form with filename "Date_Squadron_RF.pdf" and email 
+it to (bX(6) | (Also in the global), For troubleshooting, call (b)(6) 
+
+
+Thank you for your time. Please ensure all display tapes are ripped for the entire time of interaction and 
+Saved as a .wmv (Example: 4 May VFA-106 HUD.wmv). Squadron intel personnel shall upload those files 
+to the repository located at this link. 
+
+
+SaGennesnes 
+(bX6) 
+
+
+USCENTCOM MDR 26-0038 to MDR 26-0046 Approved for Release to AARO 03/27/26 000001 
+
+

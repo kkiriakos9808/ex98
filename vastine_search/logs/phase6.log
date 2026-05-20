@@ -1,0 +1,44 @@
+[phase6] author/signature search via Internet Archive FTS
+  '"Vastine, John"' => 380 total
+  '"Vastine, J E"' => 8 total
+  '"Vastine, J. E."' => 8 total
+  '"by Lt Col Vastine"' => 0 total
+  '"by Lt. Col. Vastine"' => 0 total
+  '"by Maj Vastine"' => 0 total
+  '"by John E. Vastine"' => 0 total
+  '"signed Vastine"' => 1 total
+  '"/s/ Vastine"' => 250 total
+  '"/s/ John E. Vastine"' => 0 total
+  '"John E. Vastine, Lt Col"' => 0 total
+  '"John E. Vastine, Capt"' => 0 total
+  '"John E. Vastine, Major"' => 0 total
+  '"Lt. Col. Vastine"' => 0 total
+  '"Capt. Vastine"' => 1 total
+  '"Maj. Vastine"' => 4 total
+  '"Vastine" "intelligence officer"' => 725 total
+  '"Vastine" "operations officer"' => 1058 total
+  '"Vastine" "flight commander"' => 172 total
+  '"Vastine" "staff pilot"' => 50 total
+  '"Vastine" "chief of programs"' => 38 total
+  '"Vastine" "AC-47"' => 164 total
+  '"Vastine" Spooky' => 695 total
+  '"Vastine" "4th Air Commando"' => 6 total
+  '"Vastine" "Pepperrell"' => 282 total
+  '"Vastine" "64th Air Division"' => 5 total
+  '"Vastine" "Northeast Air Command"' => 60 total
+  '"Vastine" "Scott AFB"' => 709 total
+  '"Vastine" "Bolling"' => 3541 total
+  '"Vastine" "Nha Trang"' => 222 total
+  '"Vastine" "Air Medal"' => 686 total
+  '"J. Edward Vastine"' => 0 total
+  '"J E Vastine"' => 8 total
+  '"AO1911620"' => 2 total
+  '"FR-24458"' => 48 total
+  '"AO 1911620"' => 0 total
+  '"FR24458"' => 0 total
+[phase6] IA metadata creator search
+  IA creator:Vastine => 4 items
+[phase6] Govinfo (govinfo.gov) search
+[phase6] Library of Congress catalog search
+  loc => 1 results, 0 returned
+[phase6] DONE.

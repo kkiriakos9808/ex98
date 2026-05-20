@@ -1,0 +1,122 @@
+# Source pages snapshot index
+
+Each row records: IA identifier, hit term, brief note, and local files saved.
+
+## sim_armed-forces-journal_1951-03-17_88_29
+- IA details page: https://archive.org/details/sim_armed-forces-journal_1951-03-17_88_29
+- djvu.txt: https://archive.org/download/sim_armed-forces-journal_1951-03-17_88_29/sim_armed-forces-journal_1951-03-17_88_29_djvu.txt
+- hit term: `John E Vastine`
+- note: Birth of daughter Deborah Sue, USAFH Scott AFB, 9 Mar 1951
+- local file: `vastine_search/phase6_authorship/source_pages/76767716_sim_armed-forces-journal_1951-03-17_88_29_djvu.txt`
+
+## sim_armed-forces-journal_1952-09-13_90_2
+- IA details page: https://archive.org/details/sim_armed-forces-journal_1952-09-13_90_2
+- djvu.txt: https://archive.org/download/sim_armed-forces-journal_1952-09-13_90_2/sim_armed-forces-journal_1952-09-13_90_2_djvu.txt
+- hit term: `Vastine, John E`
+- note: Promotion / transfer list
+- local file: `vastine_search/phase6_authorship/source_pages/822f1ea6_sim_armed-forces-journal_1952-09-13_90_2_djvu.txt`
+
+## sim_armed-forces-journal_1953-11-07_91_10
+- IA details page: https://archive.org/details/sim_armed-forces-journal_1953-11-07_91_10
+- djvu.txt: https://archive.org/download/sim_armed-forces-journal_1953-11-07_91_10/sim_armed-forces-journal_1953-11-07_91_10_djvu.txt
+- hit term: `Vastine, John E`
+- note: Promotion / transfer list
+- local file: `vastine_search/phase6_authorship/source_pages/201d6df2_sim_armed-forces-journal_1953-11-07_91_10_djvu.txt`
+
+## sim_armed-forces-journal_1964-11-21_102_12
+- IA details page: https://archive.org/details/sim_armed-forces-journal_1964-11-21_102_12
+- djvu.txt: https://archive.org/download/sim_armed-forces-journal_1964-11-21_102_12/sim_armed-forces-journal_1964-11-21_102_12_djvu.txt
+- hit term: `VASTINE, J E`
+- note: Promotion list (likely to Lt Col)
+
+## sim_air-force-times_1966-11-30_27_16
+- IA details page: https://archive.org/details/sim_air-force-times_1966-11-30_27_16
+- djvu.txt: https://archive.org/download/sim_air-force-times_1966-11-30_27_16/sim_air-force-times_1966-11-30_27_16_djvu.txt
+- hit term: `Vastine John E`
+- note: Vietnam unit (4th Air Commando Sq.) coverage referencing him
+
+## sim_air-force-times_1967-06-07_27_43
+- IA details page: https://archive.org/details/sim_air-force-times_1967-06-07_27_43
+- djvu.txt: https://archive.org/download/sim_air-force-times_1967-06-07_27_43/sim_air-force-times_1967-06-07_27_43_djvu.txt
+- hit term: `J E Vastine`
+- note: Vietnam → Bolling AFB transfer + daughter Vastine-Kennedy marriage
+
+## sim_air-force-times_1967-10-11_28_9
+- IA details page: https://archive.org/details/sim_air-force-times_1967-10-11_28_9
+- djvu.txt: https://archive.org/download/sim_air-force-times_1967-10-11_28_9/sim_air-force-times_1967-10-11_28_9_djvu.txt
+- hit term: `John E. Vastine`
+- note: Lt. Col. Vastine (also Air Medal); 4th Air Commando Sq. C-47 service confirmed
+
+## sim_air-force-times_1969-08-13_30_1
+- IA details page: https://archive.org/details/sim_air-force-times_1969-08-13_30_1
+- djvu.txt: https://archive.org/download/sim_air-force-times_1969-08-13_30_1/sim_air-force-times_1969-08-13_30_1_djvu.txt
+- hit term: `J E Vastine`
+- note: Transfer to APO SF 96301 (Saigon/Tan Son Nhut area)
+
+## sim_air-force-times_1970-04-29_30_38
+- IA details page: https://archive.org/details/sim_air-force-times_1970-04-29_30_38
+- djvu.txt: https://archive.org/download/sim_air-force-times_1970-04-29_30_38/sim_air-force-times_1970-04-29_30_38_djvu.txt
+- hit term: `Vastine J E`
+- note: 'currently serving as temporary' role
+
+## telephonedirecto1964unit
+- IA details page: https://archive.org/details/telephonedirecto1964unit
+- djvu.txt: https://archive.org/download/telephonedirecto1964unit/telephonedirecto1964unit_djvu.txt
+- hit term: `Vastine J E Maj AFOCE 5D400 Pnt`
+- note: Pentagon room 5D400, AFOCE Asst Exec; the major-rank Pentagon assignment
+- local file: `vastine_search/phase6_authorship/source_pages/a01ca147_telephonedirecto1964unit_djvu.txt`
+
+## telephonedirecto1965unit
+- IA details page: https://archive.org/details/telephonedirecto1965unit
+- djvu.txt: https://archive.org/download/telephonedirecto1965unit/telephonedirecto1965unit_djvu.txt
+- hit term: `Vastine J E Maj AFOCE 5D400 Pnt`
+- note: Pentagon room 5D400, AFOCE Project Engineer
+- local file: `vastine_search/phase6_authorship/source_pages/8f5581ae_telephonedirecto1965unit_djvu.txt`
+
+## us_congress_83
+- IA details page: https://archive.org/details/us_congress_83
+- djvu.txt: https://archive.org/download/us_congress_83/congressional-record-1953-pt10_djvu.txt
+- hit term: `John E. Vastine, AO1911620`
+- note: Senate confirmation/officer-promotion list, original serial AO1911620
+- local file: `vastine_search/phase6_authorship/source_pages/65043e69_congressional-record-1953-pt10_djvu.txt`
+
+## airforceregister1954wash
+- IA details page: https://archive.org/details/airforceregister1954wash
+- djvu.txt: https://archive.org/download/airforceregister1954wash/airforceregister1954wash_djvu.txt
+- hit term: `VASTINE JOHN E 24458 A`
+- note: Air Force Register 1954, lists his serial 24458A as 1LT
+- local file: `vastine_search/phase6_authorship/source_pages/e3d0c7f4_airforceregister1954wash_djvu.txt`
+
+## airforceregister1955wash
+- IA details page: https://archive.org/details/airforceregister1955wash
+- djvu.txt: https://archive.org/download/airforceregister1955wash/airforceregister1955wash_djvu.txt
+- hit term: `VASTINE JOHN E 24458 A`
+- note: Air Force Register 1955
+- local file: `vastine_search/phase6_authorship/source_pages/d9495993_airforceregister1955wash_djvu.txt`
+
+## airforceregister1956wash
+- IA details page: https://archive.org/details/airforceregister1956wash
+- djvu.txt: https://archive.org/download/airforceregister1956wash/airforceregister1956wash_djvu.txt
+- hit term: `VASTINE JOHN E`
+- note: Air Force Register 1956 (during Northeast Air Command/Pepperrell tour)
+- local file: `vastine_search/phase6_authorship/source_pages/eb070960_airforceregister1956wash_djvu.txt`
+
+## airforceregister1957wash
+- IA details page: https://archive.org/details/airforceregister1957wash
+- djvu.txt: https://archive.org/download/airforceregister1957wash/airforceregister1957wash_djvu.txt
+- hit term: `VASTINE JOHN E`
+- note: Air Force Register 1957 (during 64th Air Division Pepperrell tour)
+- local file: `vastine_search/phase6_authorship/source_pages/7e5302a8_airforceregister1957wash_djvu.txt`
+
+## per_washington-post_1974-10-12_311
+- IA details page: https://archive.org/details/per_washington-post_1974-10-12_311
+- djvu.txt: https://archive.org/download/per_washington-post_1974-10-12_311/per_washington-post_1974-10-12_311_djvu.txt
+- hit term: `J. E. Vastine`
+- note: Post-retirement real estate transaction
+
+## congressionalrec99aunit
+- IA details page: https://archive.org/details/congressionalrec99aunit
+- djvu.txt: https://archive.org/download/congressionalrec99aunit/congressionalrec99aunit_djvu.txt
+- hit term: `John E. Vastlne, AO1911620`
+- note: Congressional Record vol. 99 - serial number listed in confirmation
+- local file: `vastine_search/phase6_authorship/source_pages/04562cfb_congressionalrec99aunit_djvu.txt`

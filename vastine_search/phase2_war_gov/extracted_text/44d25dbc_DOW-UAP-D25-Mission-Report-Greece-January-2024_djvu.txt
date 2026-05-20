@@ -1,0 +1,512 @@
+Misrep undefined-9629373 
+
+
+Narrative 
+Ren ep Ise 
+AT 0109Z, (b)(1)1.4a CONDUCTED SLR TAKE OFF FROM LGLR. ®014a PROCEEDED TO 
+
+
+FRAGGED TASKING TO SUPPORT 
+AT 0509Z, "4@ OBSERVED AN UNIDENTIFIED AERIAL PHENOMENON (SEE UAP 1). 
+
+
+AT 0135Z, ©0142 WAS 7-LINED TO SUPPORT (144 ARRIVED ON-STATION AT 0635Z, 
+CHECKED IN WITH [ (6)(4)1.4a JAND PERFORMED FMV/SIGINT COLLECTION AT 36R XV 1\(4)1 ha 
+48)(1)1 (SEE ISR 1). 
+
+
+AT 1504Z, ®""“# RETURNED TO BASE. AT 2149Z, "44 LANDED AT LGLR. FULL MOTION 
+VIDEO WAS EXPLOITED BY GET. 20:40 MISSION HOURS, 08:29 FMV HOURS, 1X FMV 
+TASKINGS PROSECUTED, 08:27 SIGINT HOURS, 1X SIGINT TASKINGS. 
+ee enor er ery 
+
+
+etek Sy Mission Narrative 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+e Classification: 200P 
+
+¢ Associated Caveats: Diximii@ueGeyalaiyt 
+
+e Classification Source (MS or Classification Guide ID): MS 
+e Declassification Date (YYYYMMDD): 20490125 
+
+
+OPERATION 
+
+
+e Operation: | (b)(1)1.4a | 
+¢ Domain: AIR 
+
+
+e Operations Center: 603rd 
+e Major Command (MAJCOM): AFSOC 
+e Combatant Command (COCOM): USCENTCOM 
+
+
+i FOIA Exemption (b)(6 
+
+
+2a eee eee 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 001 
+Approved for Release to AARO 
+
+
+MSGID 
+
+
+e Report Type: MISREP 
+e Originator (Unit or Squadron): 33 SOS 
+e Submit Date: 
+
+
+MSNID 
+
+
+e Tasking Order (ATO): 24-024 
+
+e Mission Type: ISR 
+
+e ATO Mission Number: 4055 
+
+¢ Country Tasked: US - UNITED STATES 
+e Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+Rank: AIC 
+
+FudlbName:dxemptions (b)(3),|130b, (b)(6) 
+
+Unit: 56 SOIS 
+
+Wing: 27 SOW 
+
+Phone Numberuia Exemptibn (b)(6) 
+
+Email: 
+
+
+Service: Air Force 
+Operations Center: 609 AOC Det 1 
+
+
+QC 
+
+
+Rank: SrA 
+
+Fulk Bana [Exemptions (b)(3), 130b, (b)(6) 
+
+Unit: Unavailable 
+
+Wing: 27 SOW 
+
+Phone Number Exemptibn (b)(6) 
+
+Email: 
+
+
+Service: Air Force 
+Operations Center: 609 CAOC 
+
+
+APPROVER 
+
+
+e Rank: AIC 
+¢ Full Namh Exemptions (b)(3), 13pb, (b)(6) 
+
+
+¢ Unit: Unavailable 
+
+
+f FOIA Exemption (b)(6 
+
+
+Pee ees eee 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 002 
+Approved for Release to AARO 
+
+
+e Wing: Other 
+¢ Phone NumberuiA Exemptibn (b)(6) 
+e Email:[ 3.5, FOIA Exemption (b)(6) | 
+
+
+e Service: Air Force 
+e Operations Center: 603 AOC 
+
+
+INGEST 
+
+
+e Rank: 
+
+Full Name: 
+
+e Unit: 
+
+e Wing: 
+
+e Phone Number: 
+Email: 
+
+e Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+¢ Aircraft Callsign: (b)(1)1.4a 
+
+Radar Name or Destination: 
+
+Radar Software Load or Mission Data: 
+Radar Warning Receiver (RWR) Name or Designator: 
+RWR Software Load or Mission Data: 
+MWS Name or Designator: 
+
+MWS Software Load or Mission Data: 
+IRCM Name or Designator: 
+
+IRCM Software Load or Mission Data: 
+ECM Name or Designator: 
+
+ECM Software Load or Mission Data: 
+CMD Name or Designator: 
+
+Chaff Designator: 
+
+Num Chaff or Cartridges: 
+
+Flare Designator: 
+
+Num Flares: 
+
+Towed Decoy Name or Designator: 
+Towed Decoy Software Load or Mission Data: 
+Num Towed Decoys: 
+
+Type of Radar-Guided AAM: 
+
+Num Radar-Guided AAM: 
+
+
+f FOIA Exemption (b)(6 
+
+
+le T S] 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 003 
+Approved for Release to AARO 
+
+
+° Type of IR-Guided AAM: 
+
+e Num IR-Guided AAM: 
+
+e Gun Name or Designator: 
+
+¢ Num Gun Rounds: 
+
+e Air-to-Ground Wpn to Include Num of Each: - 
+¢ TGT Pod Name or Designator: AN/DAS-4 
+
+e Additional Avionics: AH/GMESH/SANTA FE 
+
+e Data Link: LINK 16 
+
+e Gentext: 
+
+
+Timeline 
+
+
+Takeoff 
+
+
+(b)(1)1.4a 
+
+
+e Callsign: 
+e Number of Aircraft: 1 
+
+e Asset Type (Aircragt)}1.4a, (b)(1)1.49 
+
+e Aircraft Tail Numben(s)r.4a, (b)(1)1.49 
+
+¢ Takeoff Location (ICAO Code): LGLR 
+¢ Takeoff Time DTG: 250109:00ZJAN24 
+e Mode 3 (IFF Codes): 4055 
+
+e Gentext/Additional Details: 
+
+e Mission Canceled: 
+
+
+Landing 
+
+
+e Last Land Location (ICAO Code): LGLR 
+
+¢ Last Land Time: 252149:00ZJAN24 
+
+e Last Engine Shutdown Time: 252159:00ZJAN24 
+¢ Total Mission Time: 20 hours 40 minutes 
+
+e Gentext/Additional Details: 
+
+
+On Station 
+
+
+¢ Time On Station DTG: 250635:00ZJAN24 
+e Callsign: (b)(1)1.4a 
+
+¢ JTAR Number: - 
+
+e Killbox (Location): - 
+
+e Mission Type: ISR 
+
+¢ JTAC Callsign: (b)(1)1.4a 
+
+e Gentext/Additional Details: 
+
+¢ Did not Arrive On Station: 
+
+
+i FOIA Exemption (b)(6 
+
+
+Ga eee 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 004 
+Approved for Release to AARO 
+
+
+Off Station 
+
+
+¢ Time Off Station DTG: 251504:00ZJAN24 
+¢ Total Time On Station: 8 hours 29 minutes 
+e Gentext/Additional Details: 
+
+
+ISR 
+
+
+Time-on Station DTG: 250635:00ZJAN24 
+Time-off Station DTG: 251504:00ZJAN24 
+Aircraft Callsign: (b)(1)1.4a 
+
+Msn Type: AREC 
+
+Primary Sensor: FMV 
+
+Sensors Available: BLASPHEMY 
+Tasking Type: Planned 
+
+Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): DATA MASKED 
+BE Number (if NTISR): - 
+
+Tasked Start Point: 36RXV 19)(1)1.48\(1)1.4a 
+Activity Description: ISR 
+
+FMV or Image File Name (if NTISR): - 
+EEIs Observed: Yes 
+
+Number of EEIs: 1 
+
+Global Campaign Plan: 
+
+
+GENTEXT/ISR 
+
+
+* Gentext: @2GRsS etree 
+
+UPON ARRIVAL TO THE SP AT 06357Z, ®)'44 OBSERVED NO EEI RELATED ACTIVITY. FROM 
+0635Z- 1353Z, ®')44CQNDUCTED POL AND OBSERVED NSTR. FROM 1353Z-1500Z, ©0143 
+CONDUCTED A 1X STOP FOLLOW ON 1X ADM IN A SILVER SUV. AT 1400Z, ®?'"*? OBSERVED 
+A LARGE WHITE BOX BEING TRANSFERRED FROM BLACK SUV TO WHITE VAN. 
+
+
+eRe eas Sea ae 
+
+
+ISR ASSET UTILIZATION 
+
+
+e Supported Unit: 
+e Supported Operation: 
+
+
+e Precoord Time: - 
+e Precoord Effectiveness: - 
+
+
+WEATHER 
+
+
+e Weather: (UNCLASSIFIED) 
+
+
+i FOIA Exemption (b)(6 
+
+
+ea eee eee 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 005 
+Approved for Release to AARO 
+
+
+CLEAR WX 
+(UNCLASSIFIED) 
+
+
+EFFECTIVENESS 
+
+
+e Tasker: 
+
+e Intel Gap Filled?: Yes 
+
+e Gentext: (UNCLASSIFIED) 
+SATISFACTORY 
+(UNCLASSIFIED) 
+
+
+UAP 
+
+
+¢ Initial Contact DTG: 250509:00ZJAN24 
+UAP Event Type: UAP Incident 
+UAP Maneuverability Observations: NONE 
+¢ UAP Response to Observer Actions: NONE 
+e MDS Type / Asset Type;{.4a, (b)(1)1.49 
+e Tail Numbers fa, (b)(1)1.49 
+e Friendly Aircraft Location: 35SQT@9\(1)1.48)(1)1.ha 
+¢ Friendly Aircraft Altitude/Depth: FL250 
+e Friendly Aircraft Trajectory: 162 
+e Observer Assessment of UAP: Benign 
+e Friendly Aircraft Speed: 176 KTS 
+e Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: NO 
+¢ Third-party Observers and/or Reporters: NONE 
+e Friendly Aircraft State: 
+¢ Training Range (If applicable): - 
+e Operational Range: - 
+e UAP Physical State: Solid 
+¢ Number of UAP Sighted: 
+e UAP Propulsion Means: UNK 
+¢ UAP Payload: 
+e UAP Under Intelligent Control (yes/no; if yes, describe): UNK 
+e UAP Signatures: SWIR WHT 
+e UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): NO 
+¢ UAP RF Frequency: - 
+e UAP RF Duration: - 
+¢ UAP Event Serial Number: 250509ZJAN2024-CENTCOM 001 
+e UAP Effects on Persons: NO 
+e UAP Objects/Material Recovered (yes/no; if yes, describe): NO 
+e UAP Effects on Equipment: NONE 
+NUR B), 130b, (b)(6) 
+
+
+i FOIA Exemption (b)(6 
+
+
+e] 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 006 
+Approved for Release to AARO 
+
+
+e Rank/Grade: SENIOR AIRMAN/E-4 
+
+
+° Email: 
+
+* Phone Number (VOSIP/SEE}IA Exemptibn (b)(6) 
+
+¢ Observer Engagement of UAP (yes/no; if yes, describe): NONE 
+
+e First Coordinate: 35SQT44\(1)1.4a\(4)1.ba 
+
+e First Seen Radius: 20 
+
+e Last Accuracy: Estimated 
+
+e Last Coordinate: 35SPT@8\(1)1.44j(1)1 ha 
+
+e Last Seen Radius: 20 
+
+e Kinetic Altitude Accuracy: Estimated 
+
+e Kinetic Altitude: FL200 
+
+e Kinetic Depth Accuracy: Estimated 
+
+e Kinetic Depth: - 
+
+e Kinetic Velocity Accuracy: Estimated 
+
+e Kinetic Velocity: 
+
+e Kinetic Trajectory Accuracy: Estimated 
+
+e Kinetic Trajectory: W 
+
+UAP Date of DoD Acquisition: 250509:00ZJAN24 
+
+e UAP Reaction to Observation, Interrogation, Engagement (yes/no; if yes, describe): NO 
+e UAP Anomalous Characteristics/ Behaviors: MAINTAINED STEADY FLIGHT PATH, 
+INCREASED AND DECREASED ALTITUDE PROFILE, DID NOT CHANGE TRAJECTORY 
+e First Accuracy: Estimated 
+
+e Call Sign: (6)(1)1.4a 
+
+e UAP First Seen Location: 
+
+e UAP Last Seen Location: 
+
+e UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+
+
+GENTEXT/UAP 
+
+
+¢ UAP Description (e.g., size, shape, color, markings, recognizable features): ROUND DIAMOND 
+SHAPE WITH STRAIGHT, NON MANUEVERABLE "TAIL" 
+
+e Gentext (UAP Event Description): GS@GRE Ran Ona 
+
+AT 0509Z, pen OBSERVED 1X UAP WHILE IN TRANSIT. UPON INITIAL OBSERVATION, THE 
+UAP WAS FLYING AT A SPEED OF APPROX 434 KNOTS. THE UAP APPEARED DIAMOND IN 
+SHAPE WITH A NON-MANUEVERING PROBE AT THE BOTTOM. THE UAP ONLY APPEARED 
+ON THE SWIR CAMERA. THE EVENT LASTED APPROX 2 MINUTES ENDING AT 0511Z, 
+WITHOUT ANY OTHER INCIDENT OCCURING. 
+
+
+pene nen Geshe las ice 
+
+
+i FOIA Exemption (b)(6 
+
+
+Rae ae eee 
+USCENTCOM MDR 25-0100 thru 25-0103 / JS-250710-TM8S 10/28/25 007 
+Approved for Release to AARO 
+
+

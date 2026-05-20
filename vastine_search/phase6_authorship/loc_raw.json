@@ -1,0 +1,182 @@
+{
+  "breadcrumbs": [
+    {
+      "Library of Congress": "https://www.loc.gov"
+    },
+    {
+      "Search": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22"
+    }
+  ],
+  "expert_resources": null,
+  "facet_trail": [
+    {
+      "facet": "searchTerms",
+      "field": "searchTerms",
+      "superset": "https://www.loc.gov/search/?c=50&fo=json",
+      "value": "\"john e. vastine\" or \"john edward vastine\""
+    },
+    {
+      "facet": "Available Online",
+      "field": "digitized",
+      "superset": "https://www.loc.gov/search/?all=true&c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22",
+      "value": "digitized"
+    }
+  ],
+  "facet_views": {
+    "calendar": "https://www.loc.gov/search/?c=50&fo=json&fs=calendar&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22",
+    "chart": "https://www.loc.gov/search/?c=50&fo=json&fs=chart&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22",
+    "current": "list",
+    "list": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22"
+  },
+  "facets": [],
+  "form_facets": {},
+  "options": {
+    "access_group": [
+      ""
+    ],
+    "access_group_raw": "",
+    "all": null,
+    "api_version": "1",
+    "app_context": null,
+    "application_version": "$Revision$",
+    "attribute": null,
+    "attribute!": null,
+    "attribute_map": null,
+    "cache_tags": [],
+    "callback": null,
+    "clip": null,
+    "clip_image_width": null,
+    "clip_rotation": null,
+    "content_filter": null,
+    "content_replacement": "",
+    "count": 50,
+    "dates": null,
+    "default_count": 25,
+    "delimiter": null,
+    "digital_id": null,
+    "display_level": null,
+    "distance": null,
+    "downloadOption": null,
+    "duration": 3.7407169342041016,
+    "embed": [],
+    "embed!": [],
+    "error_response_status": null,
+    "excludeTerms": null,
+    "facetLimits": "",
+    "facetPrefix": null,
+    "facet_count": null,
+    "facet_style": null,
+    "field": null,
+    "format": "json",
+    "host": "www.loc.gov",
+    "ical": false,
+    "id": null,
+    "iiif": false,
+    "index": null,
+    "inputEncoding": "UTF-8",
+    "item": null,
+    "items": null,
+    "keys": null,
+    "language": null,
+    "latlong": null,
+    "method": "GET",
+    "newSearch": null,
+    "new_clip_url": false,
+    "onsite": false,
+    "operator": null,
+    "outputEncoding": "UTF-8",
+    "page_campaigns": [],
+    "path_info": "/search/",
+    "port": "443",
+    "proxypath": null,
+    "query": "\"john e. vastine\" or \"john edward vastine\"",
+    "query_string": "c=50&fo=json&q=%22John+E.+Vastine%22+OR+%22John+Edward+Vastine%22",
+    "redirect_proxy": false,
+    "redirect_to_item": null,
+    "referer": "",
+    "region": "",
+    "release_id": 123456789,
+    "request_host": "www.loc.gov",
+    "request_params": {
+      "c": [
+        "50"
+      ],
+      "fo": [
+        "json"
+      ],
+      "q": "\"John E. Vastine\" OR \"John Edward Vastine\""
+    },
+    "request_url": "https://www.loc.gov/search/?c=50&fo=json&q=%22John+E.+Vastine%22+OR+%22John+Edward+Vastine%22",
+    "resource": "",
+    "resource_sequence": null,
+    "scheme": "https",
+    "searchIn": null,
+    "searchTerms": "\"john e. vastine\" or \"john edward vastine\"",
+    "segments": null,
+    "site_id": null,
+    "site_type": null,
+    "solrQuery": "",
+    "sortBy": null,
+    "sortOrder": null,
+    "startPage": null,
+    "style": null,
+    "suggested": null,
+    "target": null,
+    "template": "search/base",
+    "timestamp": 1779291516.5088072,
+    "type": "search",
+    "tz_aware": null,
+    "unionFacets": "",
+    "url": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22",
+    "webcast_permalink": null
+  },
+  "pagination": {
+    "current": 1,
+    "first": null,
+    "from": 0,
+    "last": null,
+    "next": null,
+    "of": 0,
+    "page_list": [
+      {
+        "number": 1,
+        "url": null
+      }
+    ],
+    "perpage": 50,
+    "perpage_options": [
+      25,
+      50,
+      100,
+      150
+    ],
+    "previous": null,
+    "results": "0 - 0",
+    "to": 0,
+    "total": 1
+  },
+  "results": [],
+  "search": {
+    "dates": null,
+    "facet_limits": "",
+    "field": null,
+    "hits": 0,
+    "in": null,
+    "query": "\"john e. vastine\" or \"john edward vastine\"",
+    "recommended": 0,
+    "site": {},
+    "sort_by": null,
+    "type": "search",
+    "union_facets": "",
+    "url": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22"
+  },
+  "timestamp": 1779291520249,
+  "views": {
+    "brief": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22&st=brief",
+    "current": "list",
+    "gallery": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22&st=gallery",
+    "grid": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22&st=grid",
+    "list": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22",
+    "slideshow": "https://www.loc.gov/search/?c=50&fo=json&q=%22john+e.+vastine%22+or+%22john+edward+vastine%22&st=slideshow"
+  }
+}

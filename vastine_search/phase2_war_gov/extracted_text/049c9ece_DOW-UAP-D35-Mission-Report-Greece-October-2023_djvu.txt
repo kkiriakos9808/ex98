@@ -1,0 +1,538 @@
+Misrep 9337873 
+
+Narrative 
+
+ee Se, TEESE 
+
+AT 1504Z[ 14a [TOOK OFF FROM LGLR. AT 1515Z,[/1.4a JHANDED OVER FROM 
+
+
+THE LRE.| 1.4a [PROCEEDED TO FRAGGED TASKING TO SUPPORT DATA MASKED. 
+
+
+AT 1618Z,[4.4a |WAS 7-LINED TO SUPPORT DATA MASKED. [1.4a ARRIVED ON-STATION AT 
+2018Z, CHECKED IN WITH DATA MASKED, AND PERFORMED FMV/SIGINT COLLECTION AT 
+36S YC 4d1.4a] 571.4d (SEE ISR 1). 
+
+
+AT 0811Z,[71.4a JOBSERVED 1X POSS UAP (SEE UAP 1). 
+AT 0542Z[ 14a JRETURNED TO BASE. AT 1035Z,[1.4a | ED BACK TO THE LRE. AT 1105Z, 
+
+
+[44a JLANDED AT LGLR. FULL MOTION VIDEO WAS EXPLOITED BY GET. 20:01 MISSION 
+HOURS, 09:24 FMV HOURS, 1X FMV TASKINGS PROSECUTED. 
+
+
+eB ise Na E> Seiad ee CF eI] 
+GRD Mission Narrative 
+Admin 
+
+CLASSIFICATION 
+
+
+* Classification: MESEIS 
+
+° Associated Caveats: EEE 
+
+¢ Classification Source (MS or Classification Guide ID): MS 
+* Declassification Date (YYYYMMDD): 20481028 
+
+
+OPERATION 
+
+
+by u O 
+. Domain: AIR 
+
+
+* Operations Center: 603rd 
+e Major Command (MAJCOM): AFSOC 
+e Combatant Command (COCOM): USCENTCOM 
+
+
+3.5c, (b)(6 
+
+
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 001 
+
+
+MSGID 
+
+
+¢ Report Type: MISREP 
+¢ Originator (Unit or Squadron): 33 SOS 
+e Submit Date: 
+
+
+MSNID 
+e Tasking Order (ATO){ 14a | 
+
+
+e Mission Type: ISR 
+
+e ATO Mission Number]_1.4a | 
+
++ Country Tasked: US - UNITED STATES 
+e Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+FOC 
+
+
+e 
+
+
+Rank: AIC 
+
+Full Namey{50, (b)(3), 130b, (b)(@) 
+
+Unit: 56 SOIS 
+
+Wing: 27 SOW 
+
+Phone Number:[_3.5c, (bX6) | 
+
+Emai 35, sd 
+Service: Air Force 
+
+Operations Center: 609 AOC Det | 
+
+
+e 
+
+
+QC 
+
+Rank: SrA 
+
+Full Names, (b)3), 130b, (bf) 
+
+Unit: Unavailable 
+
+Wing: 27 SOW 
+
+Phone Number: 5c, (by(6) 
+
+Email:| 3.5,(b)6) 
+
+
+Service: Air Force 
+Operations Center: 609 CAOC 
+
+
+APPROVER 
+
+
+e Rank: AIC 
+
+
+e Full Name:}3.5c, (b)(3), 130b, (b)(6) 
+
+
+e Unit: Unavailable 
+
+
+3.5c, (b)(6 
+
+
+SSS SSS 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 002 
+
+
+Wing: Other 
+Phone Number: 
+Emall{ 356, T 
+
+
+Service: Air Force 
+Operations Center: 603 AOC 
+
+
+INGEST 
+
+
+Rank: 
+
+Full Name: 
+
+Unit: 
+
+Wing: 
+
+Phone Number: 
+Email: 
+
+Service: 
+Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+USCENTCOM MDR 26-0019 
+
+
+Aircraft Callsign{ 14a |] 
+
+
+Radar Name or Destination: 
+Radar Software Load or Mission Data: 
+
+
+Radar Warning Receiver (RWR) Name or Designator: 
+
+
+RWR Software Load or Mission Data: 
+MWS Name or Designator: 
+
+MWS Software Load or Mission Data: 
+IRCM Name or Designator: 
+
+IRCM Software Load or Mission Data: 
+ECM Name or Designator: 
+
+ECM Software Load or Mission Data: 
+CMD Name or Designator: 
+
+Chaff Designator: 
+
+Num Chaff or Cartridges: 
+
+Flare Designator: 
+
+Num Flares: 
+
+Towed Decoy Name or Designator: 
+Towed Decoy Software Load or Mission Data: 
+Num Towed Decoys: 
+
+Type of Radar-Guided AAM: 
+
+Num Radar-Guided AAM: 
+
+
+Approved for Release to AARO 
+
+
+01/26/26 003 
+
+
+e Type of IR-Guided AAM: 
+
+e Num IR-Guided AAM: 
+
++ Gun Name or Designator: 
+
+* Num Gun Rounds: 
+
+* Air-to-Ground Wpn to Include Num of Each: 2XAGM-114R9E 2XAGM-114R2 
++ TGT Pod Name or Designator: AN/DAS-4 
+
+Additional Avionics: AH/GMESH 
+
+¢ Data Link: LINK 16 
+
+Gentext: 
+
+
+Timeline 
+
+
+Takeoff 
+
+
+Callsign:[__ 14a __| 
+
+Number of Aircraft: 1 
+
+Asset Type (Aircraft):} 4a, 1.4 
+
+Aircraft Tail Number(s) 
+
+Takeoff Location (ICAO Code): LGLR 
+Takeoff Time DTG: 281504:00ZO0CT23 
+Mode 3 (IFF Codes): 34055 
+Gentext/Additional Details: 
+
+Mission Canceled: 
+
+
+Landing 
+
+
+¢ Last Land Location (ICAO Code): LGLR 
+
+e Last Land Time: 291105:00ZOCT23 
+
+* Last Engine Shutdown Time: 291115:00ZOCT23 
+e Total Mission Time: 20 hours 1 minute 
+
+* Gentext/Additional Details: 
+
+
+On Station 
+
+
+e Time On Station DTG: 282018:00Z0CT23 
+e Callsign 14a |] 
+
++ JTAR Number: - 
+
+* Killbox (Location): - 
+
+e Mission Type: ISR 
+
+e JTAC Callsign:[ 14a _| 
+
+e Gentext/Additional Details: 
+
+e Did not Arrive On Station: On 
+
+
+3.5c, (b)(6 
+
+
+ae E aa] 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 004 
+
+
+Off Station 
+
+
++ Time Off Station DTG: 290542:00Z0CT23 
+* Total Time On Station: 9 hours 24 minutes 
+* Gentext/Additional Details: 
+
+
+ISR 
+
+
+Time-on Station DTG: 282018:00ZO0CT23 
+Time-off Station DTG: 290542:00Z0CT23 
+Aircraft Callsign:|__14a__| 
+
+Msn Type: AREC 
+
+Primary Sensor: FMV 
+
+Sensors Available: G-MESH 
+
+Tasking Type: Planned 
+
+
+BE Number (if NTISR): - 
+
+Tasked Start Point: 365 YC 4QL4q 5T14al 
+Activity Description: TARGET DEVELOPMENT 
+FMV or Image File Name (if NTISR): - 
+
+EEIs Observed: No 
+
+Number of EEIs: 
+
+Global Campaign Plan: 
+
+
+GENTEXT/ISR 
+
+
+* Gentext: 
+
+
+Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): DATA MASKED 
+
+
+UPON ARRIVAL TO THE SP AT 2018Z,[1.4a JOBSERVED NO EEI RELATED ACTVITY. FROM 
+2019Z TO 2243Z,[ 14a ]CONDUCTED POL ON SEVERAL ASSOCIATED COIS, NO EEI RELATED 
+ACTIVITY OBSERVED. AT a (En ree 6X VEHICLES ON PARKING GARAGE 
+
+
+ROOFTOP AND NO PERSONNEL 
+PESERP TSS OER) 
+
+
+ISR ASSET UTILIZATION 
+
+
+« Supported Unit: DATA MASKED 
+
+
+* Supported Operation 14 č | 
+
+
+* Precoord Time: - 
++ Precoord Effectiveness: - 
+
+
+WEATHER 
+*« Weather: (UNCLASSIFIED) 
+
+
+D 
+| 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 
+
+
+CONDUCTED POL GON COI UNTIL RTB AT 05422. 
+
+
+01/26/26 005 
+
+
+CLEAR WX 
+(UNCLASSIFIED) 
+
+
+EFFECTIVENESS 
+
+
+¢ Tasker: 
+
+e Intel Gap Filled?: Yes 
+
+e Gentext: (UNCLASSIFIED) 
+SATISFACTORY 
+(UNCLASSIFIED) 
+
+
+UAP 
+
+
+Initial Contact DTG: 29081 1:00ZO0CT23 
+
+UAP Event Type: UAP Incident 
+
+UAP Maneuverability Observations: NONE 
+
+UAP Response to Observer Actions: NONE 
+
+MDS Type / Asset Typed 1.4a, 1.49] 
+
+Tail Number 
+
+Friendly Aircraft Location: 35SMV3 {14a {1 4al 
+
+Friendly Aircraft Altitude/Depth: - 
+
+Friendly Aircraft Trajectory: - 
+
+Observer Assessment of UAP: Benign 
+
+Friendly Aircraft Speed: - 
+
+Observation Interrogation of UAP (yes/no; if yes list sensor(s) and returns):: - 
+Third-party Observers and/or Reporters: - 
+
+Friendly Aircraft State: 
+
+Training Range (If applicable): - 
+
+Operational Range: 
+
+UAP Physical State: Solid 
+
+Number of UAP Sighted: 
+
+UAP Propulsion Means: UNK 
+
+UAP Payload: 
+
+UAP Under Intelligent Control (yes/no; if yes, describe): NO 
+UAP Signatures: NONE 
+
+UAP Advanced Capabilities And/Or Materials (yes/no; if yes, describe): UNK 
+UAP RF Frequency: UNK 
+
+UAP RF Duration: UNK 
+
+UAP Event Serial Number: - 
+
+UAP Effects on Persons: NO 
+
+UAP Objects/Material Recovered (yes/no; if yes, describe): NO 
+UAP Effects on Equipment: NONE 
+
+Full Name: - 
+
+
+3.5c, (b)(6 
+
+
+e 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 006 
+
+
+e Rank/Grade: - 
+
+e Email: - 
+
+¢ Phone Number (VOSIP/STE): - 
+
+e Observer Engagement of UAP (yes/no; if yes, describe): NO 
+e First Coordinate: 35SMV3 {L40 dL4a] 
+
+¢ First Seen Radius: 5 
+
+¢ Last Accuracy: Estimated 
+
+e Last Coordinate: 35SMV3414ap41.4al 
+
+e Last Seen Radius: 5 
+
+e Kinetic Altitude Accuracy: Estimated 
+
+e Kinetic Altitude: - 
+
+e Kinetic Depth Accuracy: Estimated 
+
+e Kinetic Depth: - 
+
+e Kinetic Velocity Accuracy: Estimated 
+
+e Kinetic Velocity: 30 MPH 
+
+e Kinetic Trajectory Accuracy: Estimated 
+
+e Kinetic Trajectory: - 
+
+e UAP Date of DoD Acquisition: 290811:00ZOCT23 
+
++ UAP Reaction to Observation, Interrogation, Engagement (yes/no; if yes, describe): UNK 
+e UAP Anomalous Characteristics/ Behaviors: - 
+e First Accuracy: Estimated 
+
+e Call Sign:[__ 14a __| 
+
++ UAP First Seen Location: 
+
+° UAP Last Seen Location: 
+
+e UAP Altitude, Depth, Velocity, and Trajectory (indicate estimated or measured): 
+
+
+GENTEXT/UAP 
+
+
+> UAP Description (e.g., size, shape, color, markings, recognizable features): SEEMINGLY 
+CIRCULAR, TOO SMALL TO MAKE OUT DETAILS 
+
+e Gentext (UAP Event Description): GRRE 
+AT 0811Z,[ 14a | WAS RTB WHEN THEY SPOTTED A UAP FLYING JUST ABOVE 
+THE SURFACE OF THE OCEAN WATER. THE UAP FLEW STRAIGHT ABOVE THE OCEAN 
+TOWARDS LANDS. AT 08112Z,[1.4a JLOST THE UAP FROM THEIR FEED. 
+
+ee eee) 
+
+
+3.5c, (b)(6 
+
+
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 007 
+
+

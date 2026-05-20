@@ -1,0 +1,5 @@
+# Don't commit downloaded source PDFs (large; reproducible from URLs in
+# RESULTS.md / SEARCH_LOG.md). Extracted text and metadata are kept.
+phase1_blackvault/pdfs/
+phase2_war_gov/pdfs/
+phase1_blackvault/_index.html

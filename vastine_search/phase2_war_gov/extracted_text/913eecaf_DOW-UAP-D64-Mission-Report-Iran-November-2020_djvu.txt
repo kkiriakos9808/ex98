@@ -1,0 +1,540 @@
+Misrep 5039166 
+
+
+Narrative 
+
+
+N AT ocosd| wa Fook OFF FROM OKAS. AT 06182 14a HANDED 
+LRE, 
+
+
+939Z TO 0153z| 14a 
+
+
+OVER FROM THE 
+FROM 1015Z TO 
+
+
+GULF, STRAIT OF HORMUZ AND GULF OF OMAN. SEE ISR LINE 1. AT 1012. 
+
+
+SUPPORTED NAVCENT FOR OPERATION| binda JIVO ARABIAN 
+
+
+14a 
+
+
+RECEIVED A GUARDCALL. SEE GUARDCALL LINE 1. AT 2143Z] 1.44 [OBSERVED A UAP. 
+
+
+SEE OBS LINE 1. AT 2148: jBSERVED A UAP. SEE OBS LINE 2. AT 01 
+CLEARED TO RTB. AT 021 HANDED BACK TO THE LRE. AT 02502, 
+
+
+12Z] 1.4a | WAS 
+14a |LANDED AT 
+
+
+OKAS. FMV WAS EXPLOITED BY DGS1. 20.42 MISSION HOURS, 18.55 IMINT HOURS, | IMINT 
+
+
+TASKING PROSECUTED, 16.2) 4.4a Hours, I| 140 [ASKING PROSECU 
+‘TASKINGS PROSECUTED 
+
+Admin 
+
+CLASSIFICATION 
+
+
+* Classification: DE 
+
++ Associated Caveats: M 
+
+* Classification Source (MS or Classification Guide ID): MULTIPLE SOURCES 
+* Declassification Date (YYYYMMDD): 20450301 
+
+
+OPERATION 
+
+
+* Operation: (WAA 
++ Domain: AIR 
+
+* Operations Center: 609th 
+
++ Major Command (MAJCOM): ACC 
+
+* Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
++ Report Type: MISREP 
+* Originator (Unit or Squadron): 482ATKS 
+* Submit Date (Auto-generated): 
+
+
+MSNID 
+
+
+aSc. hys) 
+
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO+PA applies 
+
+
+TED, 2 TOTAL 
+
+
+03/16/26 000001 
+
+
++ Tasking Order (ATO): EX 
+
++ Mission Type: AREC 
+
+* ATO Mission Number: y1)7,43 
+
++ Country Tasked: US - UNITED STATES 
+* Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+* Rank: SrA 
+
++ Full Names Gap tab) 
+
+* Unit: 482 ATKS 
+
+* Wing: 432 AEW 
+
+* Phone Number: [ 35c ya) | 
+
+. Email: sc, (bye) ] 
+« Service: Air Force 
+
+* Operations Center: Other 
+
+
+Qc 
+
+* Rank: Cir 
+
+* Full Name:( gsc ima) J 
+* Unit: 12 AF PAROC 
+
+= Wing: Other 
+
++ Phone Number: [350 (ya) | 
+
+
+. Email: [ BSc, (bye) J 
+« Service: Air Force 
+
+
+« Operations Center: Other 
+
+
+APPROVER 
+
+
+« Rank: TSgt 
+
++ Full Names Go pia) Wn.) 
+
+* Unit: Unavailable 
+
+« Wing: 379 AEW 
+
++ Phone Numbygs FOIA Exemationb\8) 
+
+* Email: Zc bia) ] 
+= Service: Air Force 
+
+* Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+5c. (bis) 
+
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO+PA applies 
+
+
+03/16/26 000002 
+
+
+* Rank: 
+
++ Full Name: 
+
+© Unit: 
+
++ Wing: 
+
++ Phone Number: 
+
+* Email: 
+
+* Service: 
+
++ Operations Center: 
+
+
+ACEQUIP 
+
+
+ACEQUIP 
+
+
+Aircraft Callsign] 140 | 
+
+
+Radar Name or Destination: - 
+
+Radar Software Load or Mission Data: - 
+Radar Warning Receiver (RWR) Name or Designator: - 
+RWR Software Load or Mission Data: - 
+
+MWS Name or Designator: - 
+
+MWS Software Load or Mission Data: - 
+
+IRCM Name or Designator: - 
+
+IRCM Software Load or Mission Data: - 
+
+ECM Name or Designator: - 
+
+ECM Software Load or Mission Data: - 
+
+CMD Name or Designator: - 
+
+Chaff Designator: - 
+
+Num Chaff or Cartridges: - 
+
+Flare Designator: - 
+
+Num Flares: - 
+
+Towed Decoy Name or Designator: - 
+
+Towed Decoy Software Load or Mission Data: - 
+Num Towed Decoys: - 
+
+Type of Radar-Guided AAM: - 
+
+Num Radar-Guided AAM: - 
+
+Type of IR-Guided AAM: - 
+
+Num IR-Guided AAM: - 
+
+Gun Name or Designator: - 
+
+Num Gun Rounds; - 
+
+Air-to-Ground Wpn to Include Num of Each: 1.4(a) 
+TGT Pod Name or Designator; ANDAS4 
+Additional Avionics: AH_GMESH_VORTEX 
+Data Link: - 
+
+
+aati 
+
+
+= 
+
+
+i 
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO+PA applies 
+
+
+03/16/26 000003 
+
+
++ Gentext: - 
+
+
+Timeline 
+
+
+Landing 
+
+
+* Last Land Location (ICAO Code): OKAS 
+
+* Last Land Time: 030250:00ZNOV20 
+
+- Last Engine Shutdown Time: 030300:00ZNOV20 
++ Total Mission Time: 20 hours 42 minutes 
+
+* Gentext/Additional Details: - 
+
+
+Takeoff 
+
+
+Callsign E 
+Number of Aircraft: | 
+Asset Type (Aircrags} {i da, bid)1.49 
+Aircraft Tail Numberés)3 {7,4a,db4)1.49 
+Takeoff Location (ICAO Code): OKAS 
+Takeoff Time DTG: 020608:00ZNOV20 
+Mode 3 (IFF Codes): - 
+Gentext/Additional Details: - 
+
++ Mission Canceled: 
+
+
+On Station 
+
+
++ Time On Station DTG: 020618:00ZNOV20 
+* Callsign: 4a 
+« JTAR Number: 
++ Killbox (Location): - 
+
++ Mission Type: AREC 
+
++ JTAC Callsign: - 
+
++ Gentext/Additional Details: - 
+* Did not Arrive On Station: 
+
+
+ISR 
+
+
++ Time-on Station DTG: 021015:00ZNOV20 
++ Time-off Station DTG: 030115:00ZNOV20 
++ Aircraft Cailsign; 44a 
+«= Msn Type: ARE 
++ Primary Sensor: ANDAS4 
+
+
+5s BNE 
+a a 
+
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO+ PA applies 03/16/26 000004 
+
+
+e Sensors Available: AH\GMESH 
+* Tasking Type: PLANNED 
+
++ Tasking or Request Number (JTAR#, AEM#, PRI#, or TIC#): - 
+* BE Number (if NTISR): - 
+
++ Tasked Start Point: 39RUP2#@u RAG He 
++ Activity Description: [SR 
+
++ FMV or Image File Name (if NTISR): - 
+
+
+GENTEXT/ISR 
+
+
+TO TAKE OFF. PRECOORD WAS SATISFACTORY. AT 1015Z, 
+NAVCENT FOR OPERATION [yada TO CHARA 
+
+
+NAVCENT 24 HOURS PRIOR 
+ARRIVED ON STATION ISO 
+ERIZE TRIN\IRGCN VESSELS, 
+
+
+UAS ACTIVITY, ACTIVITY OUTSIDE OF PORTS, AND TO ESTABLISH PATTERN OF LIFE. AT 
+10122] 14a RECEIVED A GUARDCALL. SEE GUARDCALULINE 1, FROM 10152 TO 19102, 
+
+
+14a 
+
+
+[OBSERVED A UAP. SEE OBS LINE 1. AT 21482Z) 
+
+
+IDENTIFICATION OF UUV WAS FOUND. FROM 2210Z TO 0 
+
+
+|CONDUCTED SCANS IAW THE TARGET DECK IN ARABIAN GULF (AG). AT 2143Z, 
+OBSERVED A SECOND UAP. SEE 
+
+
+OBS LINE 2, FROM 19102 TO 22102,[ 1.4a CONDUCTED ue WATER SCANS ISO UUV, NO 
+
+
+IAW THE TARGET DECK IN THE ARABIAN GULF (AG). AT 
+TASKING AND RETURNED TO BASE (RTB) 
+
+
+ISR ASSET UTILIZATION 
+
+
+* Snpported Unit; NAVCENT 
+
+
++ Supported Operation: OPERATION pwysa | 
+* Precoord Time: 24 HOURS 
+
+
+* Precoord Effectiveness: SATISFACTORY 
+
+
+WEATHER 
++ Weather: (U) HAZE PRECLUDED IMINT COLLECTION 
+
+
+EFFECTIVENESS 
+
+
+* Tasker: 
++ Intel Gap Filled?: No 
++ Gentext: - 
+
+
+Off Station 
+
+
++ Time Off Station DTG: 0301 13:00ZNOV20 
+* Total Time On Station: 18 hours 55 minutes 
+
+
+13Z[_ 1.48 LONDUCTED SCANS 
+3122, | 14a | /AS CLEARED OFF 
+
+
+Bbc (bis) 
+
+
+SS 
+
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO+PA applies 03/16/26 000005 
+I 
+
+
+GUARDCALL 
+
+
+GUARDCALL DTG: OOZNOV20 
+Aircraft Calisign [ pa 
+Ground Station Calig L ete | 
+
+
+Aircraft Location: 39RUNGJ y Aika 
+Aircraft Heading: M 068 
+
+Aircraft Altitude: FL 210 
+
+Aircraft Airspeed: - 
+
+Number of Calls Noted from the Same Agency: | 
+Guardcall Tone: PROFESSSIONAL. 
+
+
+GENTEXT/GUARDCALL 
+
+
++ Gentext: [NNN AT 1012Z JAS HAILED ON GUARD [guagFREQ BY IRANIAN AIR 
+DEFENSE. ORDERS GIVEN: STANDARD CAL! RESPONDED WITH STANDARD 
+RESPONSE 1. NO IMPACT TO THE MISSION 
+
+
+OBSERVATION 
+
+
+* Observation DTG: 022143:00ZNOV20 
+Aircraft Callsign: 
+
+Aircraft Location: 39RWK {apa Ma 
+Aircraft Heading: 110 T 
+
+Aircraft Altitude: FL220 
+
+Aircraft Airspeed: 105 KIAS 
+
+Relative Bearing or Clock Position: - 
+Range: - 
+
+Killbox & Keypad: - 
+
+Observed Activity Location: 39RWK B fant ka 
+Observed Activity Description: UAP 
+Method of Observation; FMV 
+
+
+GENTEXT/OBSERVATION 
+
+
++ Gentext: I) AT 2143Z, BSERVED 1X UNIDENTIFIED AERIAL PHENOMENON 
+TVO 39RWK58{7 8a WALTITUDE UNKNOWN WITH A BEARING OF 080 T. 
+
+
+WEATHER 
+° Weather; 
+OBSERVATION 
+I 3c. ha 
+ESS 
+
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FQUQ+PA applies 03/16/26 000006 
+
+
+* Observation DTG: 022148:00ZNOV20 
++ Aircraft Callsign: 14a 
+* Aircraft Location: 39RWK 9f alii ke 
+
+° Aircraft Heading: 110 F 
+
++ Aircraft Altitude: FL220 
+
++ Aircraft Airspeed: 107 KIAS 
+
+* Relative Bearing or Clock Position: - 
+
++ Range: - 
+
+* Killbox & Keypad: - 
+
+* Observed Activity Location: 39RWK@I Maha 
+Observed Activity Description: UAP 
+
+Method of Observation: FMV 
+
+
+GENTEXT/OBSERVATION 
+
+
++ Gentext: NEN AT 21482] 4 paserven AN ADDITIONAL UAP TRAVELING NW IVO 
+
+
+39RWK GOID Jo 
+
+
+WEATHER 
++ Weather: 
+
+
+Lot 
+
+
+= 
+
+
+USCENTCOM MDR 26-0028 Approved for Release to AARO - FOUO+PA applies 
+I 
+
+
+03/16/26 000007 
+
+

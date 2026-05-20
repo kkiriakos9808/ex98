@@ -1,0 +1,528 @@
+Misrep 4685903 
+
+
+Narrative 
+
+
+(Ешан) AT 23072 1.4а |TOOK OFF FROM OKAS. АТ 23202,1 1да 
+
+
+Dediassifier MG Richard A, Harrison 
+USCENTCOM Chief of Staff 
+Dedassified оп 
+
+
+HANDED OVER FROM THE 
+
+
+LRE. FROM 00032. TO 1917Z,| 1.4а | COLLECTED SIGINT VIA AIRHANDLER. FROM 0041Z TO 
+
+
+1840Z{ 14s [SUPPORTED NAVCENT TO OPERATION 
+
+
+14a 
+
+
+IVO ARABIAN 
+
+
+GULF, STRAIT OF HORMUZ AND GULF OF OMAN. SEE ISR LINE 1. АТ 0532Z.[ 1да 
+
+
+RECEIVED А GUARD CALL. SEE GUARDCALL LINE 1. AT 1527Z,| 14a 
+FORMATION. SEE OBSERVATION LINE 1. AT 1840Z,[ 1.4а |WAS CLEARED ТО RTB. AT 19442, 
+[148 ]HANDED BACK TO THE LRE. АТ 20122, тда JLANDED AT OKAS. FMV WAS 
+EXPLOITED BY DGS1. 21 MISSION HOURS, 17.9 IMINT HOURS, | IMINT TASKING 
+PROSECUTED, 19.2 SIGINT HOURS, 1 SIGINT TASKING PROSECUTED, 2 TOTAL TASKINGS 
+
+
+PROSECUTED 
+
+
+Admin 
+
+
+CLASSIFICATION 
+
+
+* Classification: aaa 
+* Associated Caveats: НИЕДЕ 
+
+
+OBSERVED 1X UNK 
+
+
+* Classification Source (MS or Classification Guide ID): MULTIPLE SOURCES 
+
+
+* Declassification Date (YYYYMMDD): 20450301 
+
+
+OPERATION 
+
+
+* Operation:| 14a 
+* Domain: AIR 
+
+* Operations Center: 609th 
+* Major Command (MAJCOM): АСС 
+
+* Combatant Command (COCOM): USCENTCOM 
+
+
+MSGID 
+
+
+* Report Type: MISREP 
+* Originator (Unit or Squadron): 482ATKS 
+* Submit Date (Auto-generated): 
+
+
+MSNID 
+
+
+3.5c, (bX6) 
+
+
+ESSE 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 
+
+
+01/26/26 001 
+
+
+* Tasking Order (АТО) 
+* Mission Type: AREC 
+* ATO Mission Number] 14a 
+
+* Country Tasked: US - UNITED STATES 
+* Service Tasked: A - AIR FORCE 
+
+
+Poc 
+
+
+POC 
+
+
+* Rank: Ist Lt 
+
+* Full Мапке, (63), 1306, (6/6) 
+
+* Unit: 482ATKS 
+
+* Wing: 432 AEW 
+
+* Phone Number:[ 35c (006) | 
+
++ Email:[ 3.50, (b)(6) 
+* Service: Air Force 
+
+“ Operations Center: 609 CAOC 
+
+
+ос 
+
+* Rank: Ctr 
+
+* Full Name:[ 35509) | 
+
+* Unit: 12AF, Det 3, PAROC 
+
+* Wing: Other 
+
+* Phone Number[ 35c (bye) | 
+
+* Email:[ 3.5c, (bX6) ] 
+* Service: Air Force 
+
+* Operations Center: Other 
+
+
+APPROVER 
+
+
+* Rank: [st Lt 
+
+* Full Матео, уз). 130b, (bb) 
+* Unit: 609th AOC 
+
+* Wing: Other 
+
+* Phone Number[ 3scibX6) | 
+
+
+* Emai 3.5, (DY(6) 
+
+
+* Service: Air Force 
+* Operations Center: 609 CAOC 
+
+
+INGEST 
+
+
+3.5с. (b)(6) 
+
+
+pz 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 002 
+
+
+* Rank: 
+
+* Full Name: 
+
+* Unit: 
+
+* Wing: 
+
+* Phone Number: 
+
+* Email: 
+
+* Service: 
+
+* Operations Center: 
+
+
+ACEQUIP 
+ACEQUIP 
+* Aircraft Calisign: 14a 
+
+
+. 
+
+
+Radar Name or Destination: - 
+
+Radar Software Load or Mission Data: - 
+Radar Warning Receiver (RWR) Name or Designator: - 
+RWR Software Load or Mission Data: - 
+
+MWS Name or Designator: - 
+
+MWS Software Load or Mission Data: - 
+
+IRCM Name or Designator: - 
+
+IRCM Software Load or Mission Data: - 
+
+ECM Name or Designator: - 
+
+ECM Software Load or Mission Data: - 
+
+CMD Name or Designator: - 
+
+Chaff Designator: - 
+
+Num Chaff or Cartridges: - 
+
+Flare Designator: - 
+
+Num Flares: - 
+
+Towed Decoy Name or Designator: - 
+
+Towed Decoy Software Load or Mission Data: - 
+Num Towed Decoys: - 
+
+Type of Radar-Guided AAM: - 
+
+Num Radar-Guided AAM: - 
+
+Type of IR-Guided AAM: - 
+
+Num IR-Guided AAM: - 
+
+Gun Name or Designator: - 
+
+Num Gun Rounds: - 
+
+Air-to-Ground Wpn to Include Num of Each:1.4(a) 
+TGT Pod Name or Designator: ANDAS4 
+Additional Avionics: AH GMESH 
+
+Data Link: - 
+
+
+. 
+
+
+. 
+
+
+| 3.5с, (5/6 
+
+
+USCENTCOM МГН 26-0019 Approved for Release to AARO 
+
+
+01/26/26 003 
+
+
+* Gentext: - 
+
+
+Timeline 
+
+
+Landing 
+
+
+* Last Land Location (ICAO Code): OKAS 
+
+* Last Land Time: 272012:00ZAUG20 
+
+* Last Engine Shutdown Time: 272022:00ZAUG20 
+* Total Mission Time: 21 hours 5 minutes 
+
+* Gentext/Additional Details: - 
+
+
+Takeoff 
+* Callsign: 14а 
+
+
+* Number of Aircraft: 1 
+* Asset Type (Aircraft); 
+* Aircraft Tail Number(s) 
+* Takeoff Location (ICAO Code): OKAS 
+* Takeoff Time DTG: 262307:00ZAUG20 
+* Mode 3 (ТЕЕ Codes): - 
+
+“ Gentext/Additional Details: - 
+
+* Mission Canceled: 
+
+
+On Station 
+
+
+“ Time On Station DTG; 262320:00ZAUG20 
+* Callsign: лла] 
+* JTAR Number: - 
+
+* Killbox (Location): - 
+
+* Mission Type: AREC 
+
+* JTAC Callsign: - 
+
+* Gentext/Additional Details: - 
+* Did not Arrive On Station: 
+
+
+{SR 
+
+
+* Time-on Station DTG: 270041:00ZAUG20 
+* Time-off Station DTG: 271840:00ZAUG20 
+* Aircraft Callsign: 44a 
+* Msn Type: AREC 
+
+* Primary Sensor: ANDAS4 
+
+
+3.5с, (0/6) 
+
+
+LESS 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 004 
+
+
+* Sensors Available: AH\GMESH 
+“ Tasking Type: PLANNED 
+
+
+* Tasking or Request Number (JTAR#, AEM#, PRI, ог ТІСІ): - 
+
+
+* BE Number (if NTISR): - 
+* Tasked Start Point: 39RUN46f 280.44] 
++ Activity Description: ISR 
+“ FMV or Image File Name (if NTISR): - 
+
+
+GENTEXT/ISR 
+
+
+* Gentext: ҢЫ | 148. JCOORDINATED WT 
+TO TAKE OFF. PRECOORD WAS SATISFACTORY. AT 00412, [ 
+
+
+[TH NAVCENT 24 HOURS PRIOR 
+14a |ARRIVED ON STATION ISO 
+
+
+NAVCENT TO OPERATION 14a О CHARACTERIZE IRINURGCN VESSELS, 
+UAS ACTIVITY, ACTIVITY OUTSIDE OF PORTS, AND TO ESTABLISH PATTERN OF LIFE. 
+FROM 0041Z ТО 18407,Г1.4а ] CONDUCTED SCANS IAW THE TARGET DECK IN THE 
+
+
+ARABIAN GULF (AG). AT 05322. 
+AT 0611Z,[ 12s JOBSERVED ONE SMALL VESSEL DOCKED} 
+TVO 40RCQ3q 
+
+
+(RECEIVED А GUARD CALL. SEE GUARDCALL LINE 1. 
+
+
+AT GREATER TUNB NAVAL PORT 
+
+
+АТ 15277. тла JOBSERVED 1X UNK FORMATION. SEE OBSERVATION 
+
+
+LINE 1. AT 1742Z[ 12 ]OBSERVED 1X PROB NASER WAP BESIDES AN M\T VESSEL IVO 
+
+
+39RUN44{4all [143] BOTH VESSELS WERE DEAD IN WATER 
+
+
+(DIW) IVO GRIDS. 
+
+
+ADDITIONALLY, 2X ADULT MALES (ADMS) WERE OBSERVED ON THE REAR DECK OF THE 
+PROB NASER WAP. AT 07002, 14а JOBSERVED 1X POSS IL-76 CANDID AT ABU MUSA 
+ISLAND AFLD IVO 40RCPO2[ 3531.44] АТ 1840Z.[ 14a ] WAS CLEARED OFF TASKING AND 
+
+
+RETURNED TO BASE (RTB). 
+
+
+ISR ASSET UTILIZATION 
+* Supported Unit: NAVCENT 
+
+
+* Supported Operation: OPERATION aaa 
+
+
+* Precoord Time: 24 HOURS 
+* Precoord Effectiveness: SATISFACTORY 
+
+
+WEATHER 
+
+
+* Weather: LIGHT CLOUD COVERAGE PREVENTED CONTINUOUS TRACKING OF UAP 
+
+
+EVENT 
+
+
+EFFECTIVENESS 
+
+
+* Tasker: 
+* Intel Gap Filled?; No 
+“ Gentext: - 
+
+
+ЕГУ 
+
+
+USCENTCOM MDR 26-0019 Approved for Release to AARC 
+
+
+01/26/26 005 
+
+
+Off Station 
+
+
+* Time Off Station DTG: 271944:00ZAUG20 
+* Total Time On Station: 20 hours 24 minutes 
+
+
+GUARDCALL 
+
+
+GUARDCALL ОТС: 270532:00ZAUG20 
+Aircraft Callsign:[ — 14a — | 
+Ground Station Callsign: IRANIAN AIR DEFENSE 
+Aircraft Location: 40RCP' B 4144 
+
+Aircraft Heading: 018 M 
+
+Aircraft Altitude: FLI50 
+
+Aircraft Airspeed: - 
+
+Number of Calls Noted from the Same Agency: 1 
+Guardcall Tone: PROFESSIONAL 
+
+
+. 
+
+
+GENTEXT/GUARDCALL 
+
+
+* Gentext: MEE AT 05327. WAS HAILED ON GUARD[ 14g ]FREQ BY IRANIAN AIR 
+DEFENSE. ORDERS GIVEN: STANDARD CALL [ 14a ]GAVE A STANDARD RESPONSE. NO 
+MISSION IMPACTS 
+
+
+OBSERVATION 
+
+
+Observation DTG: 271527:00ZAUG20 
+
+Aircraft Callsign: 
+
+Aircraft Location: З9ВУМЗЯ1 лаб ла] 
+
+Aircraft Heading: - 
+
+Aircraft Altitude: - 
+
+Aircraft Airspeed: - 
+
+Relative Bearing or Clock Position: - 
+
+Range: - 
+
+Killbox & Keypad: - 
+
+Observed Activity Location: 39RVM8 и аар да| 
+Observed Activity Description: FORMATION OF UNK FLYING OBJECTS 
+Method of Observation[ 14a |SENSOR 
+
+
+. 
+
+
+GENTEXT/OBSERVATION 
+
+
+* Gentext: (S#REE) FROM 1527Z TO 15292. тла JOBSERVED A FORMATION OF FLYING 
+OBJECTS TRAVELING NE-NW ALONG THE COAST IVO 39RVMS [ларла 14a [WAS 
+TRACKING THIS FORMATION FOR APPROXIMATELY 2 MINUTES BEFORE PID WAS LOST IN 
+
+
+3.5c. (Бб) 
+
+
+aS SSS 
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 006 
+
+
+CLOUD COVER. AIRCREW WAS UNABLE TO GAIN PID AGAIN ON THIS FORMATION 
+
+
+WEATHER 
+
+
+* Weather: LIGHT CLOUD COVERAGE PREVENTED THE CONTINOUS TRACKING OF THE 
+FORMATION 
+
+
+3.5c, (6/6) 
+Eee 
+
+
+USCENTCOM MDR 26-0019 Approved for Release to AARO 01/26/26 007 
+
+

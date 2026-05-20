@@ -1,0 +1,12 @@
+GENTEXT/UAP 
+
+
+• ОАР Description (e.g., size, shape, color, markings, recognizable features): (PEREIRO 
+re AT 16537. EJ OBS 2X ROUND WHITE HOT UAPS 
+DYNAMIC SOUTH AT APPROX 240NM/HOUR IVO 35SQT3423692957. 
+
+
+• Gentext (ОАР Event Description): CESADO АТ 16537, 
+¡MIE OBS 2X UAPS DYNAMIC SOUTH AT APPROX 240NM/HOUR IVO 358QT3423692957. 
+
+
